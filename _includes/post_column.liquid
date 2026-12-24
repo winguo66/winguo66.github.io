@@ -1,0 +1,15 @@
+{% comment %} One column of the post list. Posts with `column: talks` go right, the rest left. {% endcomment %}
+<ul class="post-column">
+  {% for post in include.posts %}
+    <li>
+      {% if post.thumbnail %}
+        <a class="post-cover" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.thumbnail | relative_url }}" loading="lazy" alt=""></a>
+      {% endif %}
+      <div>
+        <h4><a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a></h4>
+        <p>{{ post.description }}</p>
+        <p class="post-meta">{{ post.date | date: '%B %d, %Y' }}</p>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

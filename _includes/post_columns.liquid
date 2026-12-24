@@ -1,0 +1,79 @@
+{% comment %} All posts in two columns, shown on the home page. Old links to /blog/ land here. {% endcomment %}
+{% assign talk_posts = site.posts | where: "column", "talks" %}
+{% assign tech_posts = site.posts | where_exp: "post", "post.column != 'talks'" %}
+
+<style>
+  .post-columns {
+    display: grid;
+    gap: 0 2rem;
+  }
+  @media (min-width: 768px) {
+    .post-columns {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: auto repeat(var(--rows), 1fr); /* same height for every row, so both columns line up */
+    }
+    .post-columns section {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: 1 / -1;
+    }
+    .post-columns .post-column {
+      display: contents;
+    }
+  }
+  .post-columns section > h3 {
+    margin: 1rem 0 0;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    font-size: 1.35rem;
+  }
+  .post-column {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .post-column li {
+    display: flex;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .post-column .post-cover {
+    flex: 0 0 132px;
+  }
+  .post-column img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  .post-column h4 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  .post-column p {
+    margin: 0 0 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+  .post-column .post-meta {
+    margin: 0;
+    color: var(--global-text-color-light);
+    font-size: 0.8rem;
+  }
+</style>
+{% assign rows = tech_posts.size | at_least: talk_posts.size %}
+<h2 id="content">content</h2>
+<div class="post-columns" style="--rows: {{ rows }}">
+  <section>
+    <h3>tech</h3>
+    {% include post_column.liquid posts=tech_posts %}
+  </section>
+  <section>
+    <h3>interviews &amp; life</h3>
+    {% include post_column.liquid posts=talk_posts %}
+  </section>
+</div>

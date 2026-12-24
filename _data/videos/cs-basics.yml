@@ -1,0 +1,14 @@
+# One line per video. "start" is the one shown in the player first.
+# "parts" is for videos with several parts (分 P) on Bilibili.
+start: BV1dt4y1m7F5
+videos:
+  - { id: BV11E41157kg, date: 2020-03-14, seconds: 3513, cover: fd3e22b1379c, parts: 5, title: "数据结构" }
+  - { id: BV1zE411c7Dd, date: 2020-03-22, seconds: 3078, cover: 7ffb72e2990e, parts: 2, title: "手把手 java 实现生产消费线程模型" }
+  - { id: BV1mK4y1C7SE, date: 2020-04-01, seconds: 592, cover: c147a2752888, title: "带你10分钟入门Anycasting" }
+  - { id: BV1dt4y1m7F5, date: 2020-04-04, seconds: 6957, cover: 3605c5b50ce4, parts: 7, title: "两小时讲完操作系统总复习" }
+  - { id: BV1Bi4y147f1, date: 2020-05-18, seconds: 12743, cover: a3df8974d920, parts: 23, title: "[郭郭]精讲各类排序算法" }
+  - { id: BV1Nt4y1v7Qt, date: 2020-11-13, seconds: 1056, cover: 8ce2b34dce5e, title: "【手写CPU处理器】支持17种汇编指令" }
+  - { id: BV1VK4y1D7Tn, date: 2021-03-05, seconds: 316, cover: eff77d14f1c2, title: "【面试高频】在浏览器输入内容 按下 enter 发生了什么" }
+  - { id: BV1aZ4y1P7fs, date: 2021-03-06, seconds: 1706, cover: 87899b6f02f7, parts: 2, title: "【彻底搞懂C指针】Malloc 和 Free 的具体实现" }
+  - { id: BV1cv411h7fU, date: 2021-04-06, seconds: 434, cover: 57e91c7082f4, title: "在 linux 搭建 PostgreSQL 环境以及c++连接配置" }
+  - { id: BV1GV411H7dq, date: 2021-04-15, seconds: 1277, cover: 79662af2c8f3, parts: 2, title: "【JavaFX】零基础10分钟 掌握前端设计到代码" }

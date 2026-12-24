@@ -1,0 +1,33 @@
+# Timeline on the about page, shown in this order. Rendered by _includes/timeline.liquid.
+# Logos live in assets/img/logos/. Chinese names go in _data/i18n.yml.
+# `branch: true` forks the entry off the one before it, for things done at the same time.
+# `from` (and `to` for a branch) set the lengths, which are to scale; the line ends today.
+# `when` is the text shown.
+# `color` is the colour of the line and ring. `current: true` highlights where you are now.
+- name: ECUST
+  full_name: East China University of Science and Technology
+  when: 2016 – 2020
+  from: 2016-09
+  logo: ecust.png
+  color: "#0b6fb3"
+- name: Duke
+  full_name: Duke University
+  when: 2020 – 2022
+  from: 2020-08
+  logo: duke.png
+  color: "#012169"
+- name: Google
+  full_name: Google
+  when: 2022.06 –
+  from: 2022-06
+  logo: google.png
+  color: "#4285f4"
+  current: true
+- name: Stanford GSB
+  full_name: Stanford LEAD Business Program, Graduate School of Business
+  when: 2025.09 – 2026.08
+  from: 2025-09
+  to: 2026-08
+  logo: stanford.png
+  color: "#8c1515"
+  branch: true

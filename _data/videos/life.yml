@@ -1,0 +1,20 @@
+# One line per video. "start" is the one shown in the player first.
+start: BV1Aa411K7pY
+videos:
+  - { id: BV1bU4y1M7GY, date: 2021-11-13, seconds: 70, cover: 8a2c4accb2ff, title: "【谷歌 Google】 入职前小礼物开箱视频" }
+  - { id: BV1WY41147uy, date: 2021-11-21, seconds: 431, cover: 09a69469999f, title: "北美毕业就年薪百万？谷歌脸书面试难吗？不想国内卷如何润？一个视频答疑解惑！" }
+  - { id: BV13L411M7Lr, date: 2021-11-27, seconds: 644, cover: 1b0329530983, title: "生化环材如何自救？转计算机需要学习哪些课程？一个视频详细了解！" }
+  - { id: BV1K44y1g785, date: 2022-05-12, seconds: 467, cover: 9a3d8fb35a11, title: "美国杜克大学 毕业典礼vlog" }
+  - { id: BV1Aa411K7pY, date: 2022-08-07, seconds: 305, cover: 57ff1221cd00, title: "硅谷｜谷歌程序员的一天 vlog" }
+  - { id: BV1wK411C7rg, date: 2023-01-14, seconds: 440, cover: 6bc27dc12fba, title: "谷歌学姐｜美国留学工作一个视频全分享！" }
+  - { id: BV1aD4y1n7ZM, date: 2023-01-22, seconds: 223, cover: 0c5d2878b65d, title: "美国硅谷裁员10万人｜我的一些思考" }
+  - { id: BV1Wx4y1j7w9, date: 2023-02-05, seconds: 525, cover: 1df87b2b778a, title: "谷歌学姐｜程序员职场一个视频全分享！" }
+  - { id: BV1Gs4y1e7qv, date: 2023-02-12, seconds: 241, cover: 00e30f1a0346, title: "ChatGPT太智能了吧｜程序员的好日子到头了！" }
+  - { id: BV17X4y1Z7GK, date: 2023-03-18, seconds: 580, cover: d3471d2f31de, title: "硅谷夹缝中求生的谷歌工程师和产品经理，竟然也开始沉迷搞副业、读MBA" }
+  - { id: BV17M411L7mp, date: 2023-04-16, seconds: 144, cover: 1cc00179c899, title: "震撼！GPT 彻底改变了我的学习方式" }
+  - { id: BV1h14y1Q7tm, date: 2023-07-22, seconds: 122, cover: 3e528c4713af, title: "来美国两年，我失去了所有朋友" }
+  - { id: BV1US421N7yg, date: 2024-02-18, seconds: 57, cover: 3a481d2cde53, title: "脸书工程师 | 职场第一印象有多重要" }
+  - { id: BV11H4y1n77S, date: 2024-04-02, seconds: 42, cover: 488ea0d0dd89, title: "H1B还是脸书offer" }
+  - { id: BV1Hs421g7gt, date: 2024-06-01, seconds: 121, cover: 28b608117649, title: "如何应对常态化裁员？" }
+  - { id: BV1hn4y1f7kZ, date: 2024-07-20, seconds: 163, cover: 5c34d05fbd5d, title: "我们终将被人工智能取代？" }
+  - { id: BV1yUPXeREnm, date: 2025-02-03, seconds: 143, cover: 5fba3c9b6359, title: "Deepseek突破这两个瓶颈｜AI将全面取代人类" }

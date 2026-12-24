@@ -1,0 +1,85 @@
+# English -> Chinese for text that comes from the theme, tags/categories, or _data/cv.yml.
+# The key must match the English text on the page exactly (including upper/lower case).
+# Page, post, project and news titles are NOT listed here: use title_zh / description_zh
+# in their front matter instead.
+
+# About page
+experience: 经历
+content: 内容制作
+Page index: 页面目录
+ECUST: 华东理工大学
+East China University of Science and Technology: 华东理工大学
+Duke: 杜克大学
+Duke University: 杜克大学
+Stanford GSB: 斯坦福商学院
+Stanford LEAD Business Program, Graduate School of Business: 斯坦福商学院 LEAD 项目
+latest posts: 最新文章
+selected publications: 精选论文
+No news so far...: 暂无动态
+No posts so far...: 暂无文章
+
+# Tags and categories
+misc: 杂项
+work: 作品
+videos: 视频
+tech: 技术
+interviews & life: 访谈与生活
+courses: 课程
+interviews: 求职面试
+stories: 故事
+
+# Blog
+notes and writing: 笔记与写作
+an archive of posts from this year: 这一年的文章归档
+an archive of posts in this category: 这个分类下的文章归档
+an archive of posts with this tag: 这个标签下的文章归档
+Enjoy Reading This Article?: 喜欢这篇文章吗？
+"Here are some more articles you might like to read next:": 接下来还可以读读这些：
+References: 参考文献
+
+# CV
+Contact Information: 联系信息
+Name: 姓名
+Professional Title: 职业
+Builder · Video creator: 做东西的人 · 视频创作者
+Professional Summary: 个人简介
+I build things and make videos about technology, AI, and ideas.: 我做东西，也做视频，聊科技、AI 和各种想法。
+Interests: 兴趣
+"Technology:": 科技：
+AI, software, video: AI、软件、视频
+Projects: 项目
+Personal website: 个人网站
+This site, built with Jekyll and al-folio and hosted on GitHub Pages.: 就是这个网站，用 Jekyll 和 al-folio 搭建，托管在 GitHub Pages 上。
+
+# Tooltips, placeholders and screen-reader labels
+(current): （当前页）
+Toggle navigation: 展开或收起菜单
+Search: 搜索
+Open search: 打开搜索
+Change theme: 切换主题
+Change color theme: 切换颜色主题
+Table of contents: 目录
+Blog page navigation: 博客翻页
+Back to top: 回到顶部
+Type to filter: 输入以筛选
+Github username: GitHub
+Rss icon: RSS 订阅
+
+# Search box
+Type to start searching: 输入关键词开始搜索
+to select: 选择
+to navigate: 移动
+to close: 关闭
+move to parent: 返回上级
+Navigation: 导航
+Posts: 文章
+News: 动态
+Socials: 社交账号
+Theme: 主题
+RSS Feed: RSS 订阅
+Change theme to light: 切换到浅色主题
+Change the theme of the site to Light: 把网站切换为浅色
+Change theme to dark: 切换到深色主题
+Change the theme of the site to Dark: 把网站切换为深色
+Use system default theme: 跟随系统主题
+Change the theme of the site to System Default: 让网站主题跟随系统设置

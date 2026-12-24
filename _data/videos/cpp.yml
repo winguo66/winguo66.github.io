@@ -1,0 +1,124 @@
+# One line per video. "start" is the one shown in the player first.
+playlist: https://space.bilibili.com/479038960/lists/997541?type=season
+start: BV1B8411K71w
+videos:
+  - { id: BV1B8411K71w, date: 2023-01-08, seconds: 41, cover: a6f66244df88, title: "一个视频彻底掌握c++ 0 课程介绍" }
+  - { id: BV1x24y1e7K2, date: 2023-01-08, seconds: 722, cover: f7a25b5aced6, title: "1-1 基础介绍" }
+  - { id: BV1mG4y1L7cG, date: 2023-01-08, seconds: 419, cover: eaf451885c97, title: "2-1 基础类型" }
+  - { id: BV1DD4y1V7uW, date: 2023-01-08, seconds: 792, cover: f446abf11872, title: "2-2 变量类型" }
+  - { id: BV1SK411y7Yq, date: 2023-01-08, seconds: 487, cover: 3adb9b65c7b7, title: "2-3 复合类型 引用" }
+  - { id: BV1Rg411W7bb, date: 2023-01-08, seconds: 334, cover: 2f0ef46d1ed8, title: "2-3 复合类型 指针" }
+  - { id: BV1V24y1e7mH, date: 2023-01-08, seconds: 857, cover: 7cd58a53bb38, title: "2-4 const彻底理解" }
+  - { id: BV1g8411K7mW, date: 2023-01-08, seconds: 182, cover: 3adb9b65c7b7, title: "2-5 类型别名" }
+  - { id: BV1Dd4y1j7QL, date: 2023-01-09, seconds: 602, cover: a6f66244df88, title: "3-1 命名空间" }
+  - { id: BV1SY411C71J, date: 2023-01-09, seconds: 569, cover: a6f66244df88, title: "3-2 字符串的应用" }
+  - { id: BV1o14y1M7A8, date: 2023-01-09, seconds: 386, cover: 369f415a7fea, title: "3-3 vector应用" }
+  - { id: BV1q8411P7W5, date: 2023-01-09, seconds: 408, cover: 33c8cd10ecdc, title: "3-4 迭代器" }
+  - { id: BV14Y411y7hX, date: 2023-01-11, seconds: 394, cover: 33c8cd10ecdc, title: "4-1 表达式介绍" }
+  - { id: BV1984y187si, date: 2023-01-11, seconds: 765, cover: a6f66244df88, title: "4-2 关联性和优先级" }
+  - { id: BV1DP4y1r7XX, date: 2023-01-13, seconds: 347, cover: f7a25b5aced6, title: "5-1 常见语句类型" }
+  - { id: BV1CG4y1A7eD, date: 2023-01-13, seconds: 279, cover: f7a25b5aced6, title: "5-2 异常处理" }
+  - { id: BV17x4y1u7qd, date: 2023-01-16, seconds: 526, cover: 7cd58a53bb38, title: "6-1 函数基础" }
+  - { id: BV1gv4y1C722, date: 2023-01-16, seconds: 395, cover: 0abefd4284d7, title: "6-2-1 函数参数传递" }
+  - { id: BV1d84y1h794, date: 2023-01-16, seconds: 302, cover: b2404b321c2a, title: "6-2-2 常量参数" }
+  - { id: BV1hA411o7ZB, date: 2023-01-16, seconds: 348, cover: a75884aac028, title: "6-2-3 可变参数长度" }
+  - { id: BV1Y8411A7ss, date: 2023-01-16, seconds: 243, cover: d80d385ad40f, title: "6-3 函数返回值" }
+  - { id: BV1wM411t7wG, date: 2023-01-19, seconds: 334, cover: d1e1968546c7, title: "6-4 重载函数" }
+  - { id: BV1Tx4y1g7mM, date: 2023-01-19, seconds: 294, cover: 096c1270e298, title: "6-5 函数特性" }
+  - { id: BV1QY4y1Z7cs, date: 2023-01-19, seconds: 319, cover: 7fda09590807, title: "6-6 函数匹配" }
+  - { id: BV16x4y1u7X8, date: 2023-01-19, seconds: 184, cover: 535fe2390e44, title: "6-7 函数指针" }
+  - { id: BV1JG4y1F7jz, date: 2023-01-20, seconds: 448, cover: 89a33276d6df, title: "7-1 类的基本认识" }
+  - { id: BV1eR4y1a7Pf, date: 2023-01-20, seconds: 448, cover: adc6432cfe60, title: "7-2 类的权限控制" }
+  - { id: BV1QP4y167U8, date: 2023-01-20, seconds: 537, cover: adc6432cfe60, title: "7-3-1 可变变量和返回引用" }
+  - { id: BV1cD4y1p7NE, date: 2023-01-20, seconds: 167, cover: d1e1968546c7, title: "7-3-2 常函数和非常函数" }
+  - { id: BV1ZM41147dD, date: 2023-01-20, seconds: 571, cover: 096c1270e298, title: "7-3-3 友类定义" }
+  - { id: BV1eT41127kr, date: 2023-01-25, seconds: 177, cover: 1fbfdb493333, title: "7-4 类的作用范围" }
+  - { id: BV16A411d75u, date: 2023-01-25, seconds: 254, cover: 114bbb859935, title: "7-5-1 初始化列表" }
+  - { id: BV1rD4y1n7q2, date: 2023-01-25, seconds: 728, cover: 485fded021c3, title: "7-5-2 委托构造器和explicit" }
+  - { id: BV1MD4y1H7Tc, date: 2023-01-25, seconds: 406, cover: 14ecbeeda737, title: "7-6 静态成员变量和方法" }
+  - { id: BV13y4y197yp, date: 2023-01-25, seconds: 376, cover: e401661748f7, title: "8 文件操作" }
+  - { id: BV1E84y177yY, date: 2023-01-27, seconds: 325, cover: d80d385ad40f, title: "9-1 连续容器" }
+  - { id: BV1fM411q7aM, date: 2023-01-27, seconds: 502, cover: 114bbb859935, title: "9-2 迭代器的应用" }
+  - { id: BV1zx4y177Gf, date: 2023-01-27, seconds: 360, cover: 731bebe317d2, title: "9-3-1 vector迭代器的使用" }
+  - { id: BV1GM411B7ju, date: 2023-01-27, seconds: 521, cover: 485fded021c3, title: "9-3-2 forward list 的应用" }
+  - { id: BV15D4y1J7n3, date: 2023-01-27, seconds: 809, cover: 67de3870b10f, title: "9-3-3 迭代器的无效化" }
+  - { id: BV1LA411C7B9, date: 2023-01-27, seconds: 459, cover: 485fded021c3, title: "9-4 vector 是如何增长的" }
+  - { id: BV1xy4y197SC, date: 2023-01-27, seconds: 421, cover: 114bbb859935, title: "9-5 字符串的应用" }
+  - { id: BV1DY4y1o7S8, date: 2023-01-27, seconds: 218, cover: d80d385ad40f, title: "9-6 容器适应器" }
+  - { id: BV1sG4y1D7xk, date: 2023-02-01, seconds: 500, cover: 68d5a33353f8, title: "10-1&2 通用算法" }
+  - { id: BV1Ne4y1N73E, date: 2023-02-01, seconds: 816, cover: d80d385ad40f, title: "10-3 lambda 精讲" }
+  - { id: BV1v3411973i, date: 2023-02-01, seconds: 257, cover: abc22cdf1ee4, title: "10-4&6 容器迭代器和算法结合" }
+  - { id: BV1VA41167KZ, date: 2023-02-06, seconds: 503, cover: 1fbfdb493333, title: "11-1 map&set初接触" }
+  - { id: BV1HM4y1X7b2, date: 2023-02-08, seconds: 521, cover: b2404b321c2a, title: "11-2 pair和自定义比较map" }
+  - { id: BV1Vd4y1H7Kr, date: 2023-02-06, seconds: 669, cover: 1fbfdb493333, title: "11-3 map常用方法剖析" }
+  - { id: BV1ts4y1Y7rE, date: 2023-02-06, seconds: 340, cover: 485fded021c3, title: "11-4 无序容器" }
+  - { id: BV1hj411N7pj, date: 2023-02-13, seconds: 688, cover: f94075ae2023, title: "12-1-1 shared ptr用法剖析" }
+  - { id: BV1JR4y1i7tF, date: 2023-02-13, seconds: 330, cover: 3933504faf35, title: "12-1-2 深浅拷贝剖析" }
+  - { id: BV1JM4y1S7RP, date: 2023-02-13, seconds: 142, cover: 485fded021c3, title: "12-1-3 悬空指针剖析" }
+  - { id: BV1xA411z7pf, date: 2023-02-13, seconds: 381, cover: 485fded021c3, title: "12-1-4 智能指针的好处" }
+  - { id: BV1rY411i7Jg, date: 2023-02-13, seconds: 697, cover: abc22cdf1ee4, title: "12-1-5 unique ptr 剖析" }
+  - { id: BV1Kx4y157kJ, date: 2023-02-13, seconds: 93, cover: 485fded021c3, title: "12-1-6 weak ptr 虚指针" }
+  - { id: BV1pv4y1x7NT, date: 2023-02-16, seconds: 250, cover: 656e91f9e23e, title: "12-2 动态数组" }
+  - { id: BV1tG4y1P7vo, date: 2023-02-16, seconds: 684, cover: 0abefd4284d7, title: "13-1-1 拷贝构造精讲" }
+  - { id: BV1jG4y1P7Gn, date: 2023-02-16, seconds: 444, cover: 485fded021c3, title: "13-1-2 拷贝分配和析构函数" }
+  - { id: BV1A14y1F7V6, date: 2023-02-16, seconds: 180, cover: 485fded021c3, title: "13-1-3 delete和default" }
+  - { id: BV1Ne4y1A7A7, date: 2023-02-16, seconds: 437, cover: 485fded021c3, title: "13-1-4 仿共享指针实现" }
+  - { id: BV1oM411w7EC, date: 2023-02-18, seconds: 397, cover: 652b7d7ae7d8, title: "13-3 Swap精讲" }
+  - { id: BV1m24y1p75f, date: 2023-02-18, seconds: 688, cover: 485fded021c3, title: "13-6 移动构造" }
+  - { id: BV1wR4y1q7vi, date: 2023-02-18, seconds: 431, cover: 67de3870b10f, title: "14-1 重载运算符" }
+  - { id: BV1vM4y1f73X, date: 2023-02-18, seconds: 461, cover: 485fded021c3, title: "14-2 输入输出重载" }
+  - { id: BV19A411U7Pg, date: 2023-02-18, seconds: 374, cover: 485fded021c3, title: "14-3 重载等于不等于" }
+  - { id: BV1b14y1F7Vs, date: 2023-02-18, seconds: 226, cover: 485fded021c3, title: "14-4 operator= 精讲" }
+  - { id: BV1tY411Y7J5, date: 2023-02-20, seconds: 338, cover: 68d5a33353f8, title: "14-5 Subscript 操作符" }
+  - { id: BV1Xg4y1p722, date: 2023-02-20, seconds: 250, cover: 485fded021c3, title: "14-6 前缀加加和后缀加加" }
+  - { id: BV13j411P7Du, date: 2023-02-20, seconds: 269, cover: 485fded021c3, title: "14-7 成员权限" }
+  - { id: BV1hM411A74X, date: 2023-02-20, seconds: 437, cover: 485fded021c3, title: "14-8 重载括号" }
+  - { id: BV12A411273d, date: 2023-02-20, seconds: 531, cover: 485fded021c3, title: "15-1 虚函数+动态绑定" }
+  - { id: BV1YD4y1G7p1, date: 2023-02-23, seconds: 914, cover: 3933504faf35, title: "15-2 基类和衍生类" }
+  - { id: BV1rY4y1m7FH, date: 2023-02-23, seconds: 256, cover: 485fded021c3, title: "15-3&4 虚函数和抽象类" }
+  - { id: BV1p54y1A7rg, date: 2023-02-23, seconds: 288, cover: 485fded021c3, title: "15-5 类的权限控制" }
+  - { id: BV1Yo4y1v7iG, date: 2023-02-24, seconds: 165, cover: 485fded021c3, title: "15-5-2 struct 和 class区别" }
+  - { id: BV1hj411F7XH, date: 2023-02-27, seconds: 262, cover: 485fded021c3, title: "15-6 类的作用范围" }
+  - { id: BV17D4y137D4, date: 2023-02-28, seconds: 370, cover: f94075ae2023, title: "15-7 构造和析构结构" }
+  - { id: BV1tY4y127id, date: 2023-03-01, seconds: 254, cover: 485fded021c3, title: "15-8 容器继承" }
+  - { id: BV1WX4y1X7hg, date: 2023-03-02, seconds: 417, cover: 485fded021c3, title: "16-1-1 模版初识" }
+  - { id: BV1Ao4y1k7iP, date: 2023-03-05, seconds: 399, cover: 39017d01f1bc, title: "16-1-2 模版实例化" }
+  - { id: BV16X4y1U7Fz, date: 2023-03-05, seconds: 557, cover: 485fded021c3, title: "16-1-3 类模版" }
+  - { id: BV1sD4y1M7Bc, date: 2023-03-05, seconds: 290, cover: 485fded021c3, title: "16-1-4 模版参数" }
+  - { id: BV1iX4y1U7zJ, date: 2023-03-08, seconds: 232, cover: 485fded021c3, title: "16-1-5 模版类嵌套" }
+  - { id: BV1984y1w7bP, date: 2023-03-12, seconds: 209, cover: 485fded021c3, title: "16-1-6 模版实例化注意" }
+  - { id: BV1A8411F7VN, date: 2023-03-13, seconds: 531, cover: 485fded021c3, title: "16-2-1 模版类型推断" }
+  - { id: BV1dk4y187TV, date: 2023-03-14, seconds: 536, cover: 485fded021c3, title: "16-2-2 右值转换左值" }
+  - { id: BV1RP411f7QF, date: 2023-03-12, seconds: 326, cover: 104466266ec1, title: "16-2-3 forward和右值" }
+  - { id: BV1ix4y1N74b, date: 2023-03-17, seconds: 231, cover: e77c21fd7cab, title: "16-3 模版重载" }
+  - { id: BV1qs4y1p7Rt, date: 2023-03-21, seconds: 297, cover: 485fded021c3, title: "16-4 可变参数模版" }
+  - { id: BV1Hs4y1n76U, date: 2023-03-22, seconds: 887, cover: 485fded021c3, title: "16-5 模版Specializations" }
+  - { id: BV1G84y137Uj, date: 2023-03-24, seconds: 401, cover: 485fded021c3, title: "18-1 异常管理" }
+  - { id: BV1d8411S7bd, date: 2023-07-09, seconds: 579, cover: f7a25b5aced6, title: "18-2 namespace命名空间介绍" }
+  - { id: BV1Hu411j7Hx, date: 2023-07-10, seconds: 748, cover: f7a25b5aced6, title: "18-2-2 命名空间的代码规范" }
+  - { id: BV15F41117bR, date: 2023-08-18, seconds: 667, cover: 46345bde0e67, title: "item 1-1 模版类型推断" }
+  - { id: BV1E14y1i7gv, date: 2023-08-19, seconds: 308, cover: 93e081d5106c, title: "item 1-2 模版类型推断" }
+  - { id: BV1xX4y1W7Fo, date: 2023-08-20, seconds: 412, cover: 93e081d5106c, title: "item 1-3 模版类型推断" }
+  - { id: BV1Hr4y1o71u, date: 2023-08-21, seconds: 318, cover: 93e081d5106c, title: "item 2-1 Auto 类型推断" }
+  - { id: BV18G411o7CE, date: 2023-08-22, seconds: 631, cover: f7a25b5aced6, title: "item 3&4 decltype 的应用" }
+  - { id: BV1T84y1Z7o3, date: 2023-08-23, seconds: 689, cover: f7a25b5aced6, title: "item 5 auto 的妙处" }
+  - { id: BV1W8411Q7jH, date: 2023-08-27, seconds: 715, cover: f7a25b5aced6, title: "Item 6&7 () {} 的不同点" }
+  - { id: BV1b14y1y7tF, date: 2023-08-30, seconds: 159, cover: f7a25b5aced6, title: "item 8 使用 nullptr 而不是NULL" }
+  - { id: BV1Vz4y1K7dK, date: 2023-08-31, seconds: 458, cover: f7a25b5aced6, title: "item 9 Prefer Alias Declarations to typedefs" }
+  - { id: BV1QN4y1R7h9, date: 2023-09-01, seconds: 336, cover: f7a25b5aced6, title: "item 10 scope enum真不错" }
+  - { id: BV1Yz4y1K78B, date: 2023-09-03, seconds: 283, cover: f7a25b5aced6, title: "Item 11 最好使用 delete 而不是 private" }
+  - { id: BV1Kj41117mg, date: 2023-09-04, seconds: 549, cover: f7a25b5aced6, title: "item 12 override 的重要性" }
+  - { id: BV12j411y7JX, date: 2023-09-05, seconds: 204, cover: f7a25b5aced6, title: "item 13 能用 const 就用" }
+  - { id: BV1Dp4y177TH, date: 2023-09-06, seconds: 236, cover: f7a25b5aced6, title: "Item 14 noexcept的好处" }
+  - { id: BV1d8411B731, date: 2023-09-09, seconds: 237, cover: f7a25b5aced6, title: "Item 15 constexpr 灵活性" }
+  - { id: BV1o14y167JT, date: 2023-09-10, seconds: 377, cover: f7a25b5aced6, title: "Item 16 const 函数最好 thread safe" }
+  - { id: BV1xw411i7Cr, date: 2023-09-13, seconds: 758, cover: f7a25b5aced6, title: "item 17 Rule of Five" }
+  - { id: BV1ru4y167Ar, date: 2023-09-14, seconds: 1060, cover: f7a25b5aced6, title: "item 18 unique ptr" }
+  - { id: BV1Pm4y1N7Ns, date: 2023-09-15, seconds: 503, cover: f7a25b5aced6, title: "Item 19 shared ptr 精讲" }
+  - { id: BV1Xk4y1c7Pi, date: 2023-09-17, seconds: 92, cover: f7a25b5aced6, title: "Item 20 虚指针" }
+  - { id: BV1u8411q7F5, date: 2023-09-18, seconds: 433, cover: f7a25b5aced6, title: "Item 21 偏向使用 std::make unique & make share" }
+  - { id: BV1Ph4y1e7Gn, date: 2023-09-19, seconds: 480, cover: f7a25b5aced6, title: "item 23 move 不做move" }
+  - { id: BV17u411c71H, date: 2023-09-20, seconds: 502, cover: f7a25b5aced6, title: "item 24 universal reference 和右值引用" }
+  - { id: BV18w411i7y7, date: 2023-09-21, seconds: 634, cover: f7a25b5aced6, title: "item 25 使用 move 对右值 forward 对 universal" }
+  - { id: BV1Hh4y1A7iZ, date: 2023-09-22, seconds: 433, cover: f7a25b5aced6, title: "item 26 overload 通用引用 强扭的瓜不甜" }
+  - { id: BV1S94y1H7p5, date: 2023-09-24, seconds: 320, cover: f7a25b5aced6, title: "Item 28 Reference Collapse" }

@@ -1,0 +1,59 @@
+{% comment %}
+  Index at the left edge of the home page. Hidden when the window is too narrow to have a margin.
+  The entry for the section being read is highlighted.
+{% endcomment %}
+<style>
+  .page-index {
+    display: none;
+  }
+  #experience,
+  #content {
+    scroll-margin-top: 5rem; /* clear the fixed menu */
+  }
+  @media (min-width: 1200px) {
+    .page-index {
+      position: fixed;
+      top: 8rem;
+      left: 1.5rem;
+      display: block;
+      width: 6.75rem;
+    }
+    .page-index a {
+      display: block;
+      padding: 0.35rem 0 0.35rem 0.8rem;
+      border-left: 2px solid var(--global-divider-color);
+      color: var(--global-text-color-light);
+      font-size: 0.95rem;
+      line-height: 1.4;
+      text-decoration: none;
+    }
+    .page-index a:hover,
+    .page-index a[aria-current] {
+      border-left-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+    }
+  }
+</style>
+<nav class="page-index" aria-label="Page index">
+  <a href="#top" aria-current="true">about</a>
+  <a href="#experience">experience</a>
+  <a href="#content">content</a>
+</nav>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const links = [...document.querySelectorAll(".page-index a")];
+    const update = () => {
+      const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      let current = links[0];
+      links.slice(1).forEach((link) => {
+        const top = document.querySelector(link.hash).getBoundingClientRect().top;
+        if (top < 120) current = link;
+      });
+      if (atEnd && window.scrollY > 0) current = links[links.length - 1];
+      links.forEach((link) => (link === current ? link.setAttribute("aria-current", "true") : link.removeAttribute("aria-current")));
+    };
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script>

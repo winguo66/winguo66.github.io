@@ -1,0 +1,13 @@
+# One line per video. "start" is the one shown in the player first.
+playlist: https://space.bilibili.com/479038960/lists/176003?type=season
+start: BV1Ku41197SJ
+videos:
+  - { id: BV1Ku41197SJ, date: 2022-02-07, seconds: 256, cover: 2985e4951069, title: "0 整体介绍" }
+  - { id: BV1G44y1W7UF, date: 2022-02-07, seconds: 46, cover: 5820d68d84e4, title: "lab1 远程调用过程 概述" }
+  - { id: BV1xr4y1h7Xp, date: 2022-02-07, seconds: 164, cover: 521bd4c671f4, title: "lab1 RPC远程调用概念讲解" }
+  - { id: BV1mF411J7tH, date: 2022-02-07, seconds: 767, cover: 22821dcd3f54, title: "lab1 远程调用 核心实现" }
+  - { id: BV1fS4y1k7Lw, date: 2022-02-07, seconds: 393, cover: 48a8ce2f3ed0, title: "lab2 视图服务器实现 view server" }
+  - { id: BV1zi4y1Z7Cv, date: 2022-02-07, seconds: 554, cover: a07b3e0f38e3, title: "lab2 主从服务器的实现 Primary / Backup" }
+  - { id: BV1A3411J74b, date: 2022-02-07, seconds: 199, cover: 427c746eb0ca, title: "lab2 Debug 打日志 主从服务器的实现" }
+  - { id: BV1GP4y1u78s, date: 2022-03-15, seconds: 2139, cover: a17c18efc014, title: "【一致性协议 Consensus】Paxos & Raft 快速掌握 分布式系统" }
+  - { id: BV1K44y1T7XN, date: 2022-03-15, seconds: 1150, cover: 2f65a5e41dbe, title: "【MIT 6824 实验3 lab3 实现细节】Paxos 细节精讲 分布式实验" }

@@ -1,0 +1,81 @@
+{% comment %}
+  English / 中文 switch. Included in <head> so the saved language is applied before the first paint.
+  The table below maps English text to Chinese: _data/i18n.yml plus every *_zh front matter field.
+  Logic lives in assets/js/i18n.js. Styles are inline because they must apply before first paint
+  and because PurgeCSS would drop the selectors that depend on runtime attributes.
+{% endcomment %}
+<style>
+  html:not([data-lang="zh"]) .lang-zh,
+  html[data-lang="zh"] .lang-en {
+    display: none !important;
+  }
+  /* The theme colors every <span>; keep the color of the surrounding text (e.g. the footer). */
+  .lang-en,
+  .lang-zh {
+    color: inherit;
+  }
+  /* Keep Chinese dates such as 2026年12月21日 on one line. */
+  html[data-lang="zh"] :is(.news, .archive) th {
+    word-break: keep-all;
+  }
+  #lang-toggle {
+    flex: none;
+    min-width: 2.75rem;
+    height: 2rem;
+    margin-left: auto;
+    padding: 0 0.5rem;
+    border: 0;
+    background-color: inherit;
+    color: var(--global-text-color);
+    font: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  #lang-toggle:hover {
+    color: var(--global-hover-color);
+  }
+  #lang-toggle:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+  @media (max-width: 575.98px) {
+    #lang-toggle {
+      height: 2.75rem;
+    }
+    .navbar .navbar-toggler-main {
+      margin-left: 0;
+    }
+  }
+  @media (min-width: 576px) {
+    #lang-toggle {
+      order: 1;
+      margin-left: 0;
+    }
+  }
+</style>
+{% assign i18n_docs = site.pages | concat: site.documents %}
+<script>
+  window.siteI18n = {
+    zh: {
+      {% for entry in site.data.i18n %}{{ entry[0] | jsonify }}: {{ entry[1] | jsonify }},
+      {% endfor %}
+      {% for doc in i18n_docs %}
+        {% if doc.title and doc.title_zh %}{{ doc.title | jsonify }}: {{ doc.title_zh | jsonify }},{% endif %}
+        {% if doc.description and doc.description_zh %}{{ doc.description | jsonify }}: {{ doc.description_zh | jsonify }},{% endif %}
+        {% if doc.subtitle and doc.subtitle_zh %}{{ doc.subtitle | jsonify }}: {{ doc.subtitle_zh | jsonify }},{% endif %}
+      {% endfor %}
+    },
+    // One-line news items appear in search as a single string holding both languages; split them.
+    news: {
+      {% for item in site.news %}
+        {% if item.inline and item.content contains 'lang-zh' %}
+          {% assign item_text = item.content | newline_to_br | replace: '<br />', ' ' | strip_html | strip_newlines | escape | strip %}
+          {% assign item_en = item.content | split: '<span class="lang-zh">' | first | strip_html | strip_newlines | strip %}
+          {% assign item_zh = item.content | split: '<span class="lang-zh">' | last | split: '</span>' | first | strip_html | strip_newlines | strip %}
+          {{ item_text | slugify | prepend: 'news-' | jsonify }}: { en: {{ item_en | jsonify }}, zh: {{ item_zh | jsonify }} },
+        {% endif %}
+      {% endfor %}
+    },
+  };
+</script>
+<script src="{{ '/assets/js/i18n.js' | relative_url | bust_file_cache }}"></script>

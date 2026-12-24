@@ -1,0 +1,28 @@
+# One line per video. "start" is the one shown in the player first.
+start: BV1hp4y1x7MH
+videos:
+  - { id: BV1hp4y1x7MH, date: 2021-01-18, seconds: 938, cover: fc78778f0c7f, title: "【字节一面】 LRU Cache 实现剖析" }
+  - { id: BV1dA411T7Ui, date: 2021-02-17, seconds: 409, cover: 65347367c0e2, title: "【郭郭】如何写好互联网大厂简历" }
+  - { id: BV1pP4y1Y7HM, date: 2021-09-12, seconds: 6825, cover: 2ad30a3e1746, title: "【模拟面试】北美程序员找工模拟面试_0911" }
+  - { id: BV1yf4y1J7sH, date: 2021-09-13, seconds: 6410, cover: bd85545d1d4f, title: "【模拟面试】北美程序员找工模拟面试_0912" }
+  - { id: BV1sQ4y1r7hL, date: 2021-09-19, seconds: 6683, cover: e6f68659b776, title: "【模拟面试 Mock】北美程序员 找工作 模拟面试 0917" }
+  - { id: BV1b64y187uQ, date: 2021-10-03, seconds: 4941, cover: aaafda87f492, title: "【模拟面试 Mock】北美程序员 找工作 technical round coding" }
+  - { id: BV19h411n7uF, date: 2021-10-03, seconds: 4027, cover: 60586ab67c91, title: "【模拟面试 Mock】北美程序员 找工作 technical round coding 1003" }
+  - { id: BV1o3411y7d6, date: 2021-10-04, seconds: 3069, cover: 4ed4e9726fbb, title: "【脸书facebook模拟面试】北美程序员 找工作 technical round coding" }
+  - { id: BV1af4y1c7Kv, date: 2021-10-06, seconds: 1595, cover: b2c0f6bc6d6e, title: "【行为面试 behavior question】北美找工作 模拟面试 大厂程序员" }
+  - { id: BV1xf4y1g7sa, date: 2021-10-16, seconds: 2779, cover: bdb35afd80cf, title: "【脸书 facebook 模拟面试】北美程序员 找工作 virtual onsite simulation" }
+  - { id: BV1PQ4y1S7rj, date: 2021-10-24, seconds: 2261, cover: 006889990b51, title: "【模拟面试 Mock】北美程序员 找工作 technical round coding 1023" }
+  - { id: BV1YP4y1b79Z, date: 2021-10-25, seconds: 2485, cover: 73e6c2d44b4f, title: "【谷歌 Google 模拟面试】北美程序员 找工作 virtual onsite simulation" }
+  - { id: BV1vL411g7Li, date: 2021-10-27, seconds: 2699, cover: e62be3f8e548, title: "【脸书 facebook 模拟面试】北美程序员 找工作 virtual onsite simulation" }
+  - { id: BV1kQ4y1q75E, date: 2021-10-28, seconds: 2808, cover: 10416eb006a4, title: "【模拟面试 Mock】北美程序员 找工作 technical round coding 1028" }
+  - { id: BV18F411e77d, date: 2021-10-30, seconds: 2522, cover: 504b8396fb5e, title: "【脸书模拟面试 Facebook Mock】北美程序员 第一轮 Phone Screening" }
+  - { id: BV1ML41137Dt, date: 2021-11-03, seconds: 1899, cover: 9b185e490f6c, title: "【中文字幕 程序员找工作 行为面试】behavior interview 北美大厂程序员模拟面试" }
+  - { id: BV1Mg411N7MX, date: 2021-11-18, seconds: 2582, cover: 36ae2d62c595, title: "【元宇宙  Meta facebook 模拟面试】北美程序员 找工作 coding 技术面试 virtual onsite simulation" }
+  - { id: BV1M34y1o7sY, date: 2021-11-19, seconds: 2830, cover: ae3119b707b9, title: "【元宇宙  Meta 模拟面试】北美程序员 找工作 技术面试 virtual onsite simulation" }
+  - { id: BV1RU4y1K7hZ, date: 2021-11-24, seconds: 2203, cover: 0bbadf93e0dc, title: "【带字幕 行为面试 Behavior interview】亚马逊 Amazon 14 军规 北美大厂程序员模拟面试" }
+  - { id: BV1Mr4y1D7oD, date: 2021-12-10, seconds: 2953, cover: fcdaa43e25b2, title: "【谷歌 Google 行为面试 behavior question】北美找工作 模拟面试 大厂程序员" }
+  - { id: BV1jL4y1H7cY, date: 2021-12-12, seconds: 2707, cover: 65a19a1e9bd5, title: "【元宇宙 Meta 模拟面试 facebook 脸书】北美程序员 找工作 技术面试 virtual onsite simulation" }
+  - { id: BV13S4y1171Q, date: 2022-02-05, seconds: 3067, cover: 28138dbc75d0, title: "【元宇宙 Meta 模拟面试 facebook 脸书】北美程序员 找工作 技术面试 virtual onsite" }
+  - { id: BV1kq4y1x7hT, date: 2022-02-26, seconds: 2979, cover: 70fffc8d7092, title: "【谷歌 Google 模拟面试】北美程序员 找工作 virtual onsite simulation" }
+  - { id: BV19a411W7Cc, date: 2022-06-29, seconds: 271, cover: 3fd8709d5243, title: "互联网秋招要准备什么 | 如何快速拿offer" }
+  - { id: BV1Zg411b761, date: 2022-10-17, seconds: 63, cover: 416dd9fe8910, title: "【HR 面试】如何回答你的缺点是什么？ 这样回答帮我涨薪50％！" }

@@ -1,0 +1,57 @@
+{% comment %}
+  One player plus a list of episodes. Usage: {% raw %}{% include video_series.liquid series="cpp" %}{% endraw %}
+  reads _data/videos/cpp.yml. Nothing is loaded from Bilibili until a visitor presses play.
+  Logic lives in assets/js/video-series.js. Styles are inline so PurgeCSS keeps them.
+{% endcomment %}
+{% assign series = site.data.videos[include.series] %}
+{% assign first = series.videos | where: 'id', series.start | first %}
+<style>
+  .video-series { margin: 1.5rem 0; }
+  .video-series .vs-player { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #16181d; }
+  .video-series .vs-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video-series .vs-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .video-series .vs-list img { flex: none; width: 7rem; height: auto; aspect-ratio: 16 / 9; border-radius: 4px; object-fit: cover; }
+  .video-series .vs-start { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; width: 100%; padding: 1.5rem; border: 0; background: rgb(0 0 0 / 0.15); color: #fff; font: inherit; font-size: 1.1rem; line-height: 1.4; text-align: center; cursor: pointer; }
+  .video-series .vs-start svg { width: 3.75rem; height: 3.75rem; flex: none; border-radius: 50%; background: rgb(0 0 0 / 0.6); }
+  .video-series .vs-start:hover svg { opacity: 0.85; }
+  .video-series .vs-start:focus-visible { outline: 3px solid var(--global-theme-color); outline-offset: -3px; }
+  .video-series .vs-parts:not([hidden]) { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
+  .video-series .vs-parts button { min-width: 2.75rem; height: 2.25rem; padding: 0 0.6rem; border: 1px solid var(--global-divider-color); border-radius: 6px; background: none; color: var(--global-text-color); font: inherit; font-size: 0.85rem; cursor: pointer; }
+  .video-series .vs-parts button:hover, .video-series .vs-parts button[aria-current] { border-color: var(--global-theme-color); color: var(--global-theme-color); }
+  .video-series .vs-parts button:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
+  .video-series .vs-bar { display: flex; justify-content: space-between; gap: 1rem; margin: 0.75rem 0 0.5rem; font-size: 0.9rem; }
+  .video-series .vs-list { max-height: 34rem; margin: 0; padding: 0; overflow-y: auto; list-style: none; border-top: 1px solid var(--global-divider-color); border-bottom: 1px solid var(--global-divider-color); }
+  .video-series .vs-list li { margin: 0; padding: 0; }
+  .video-series .vs-list li + li { border-top: 1px solid var(--global-divider-color); }
+  .video-series .vs-list a { display: flex; align-items: center; gap: 1rem; padding: 0.55rem 0.75rem; color: var(--global-text-color); font-size: 0.95rem; line-height: 1.45; text-decoration: none; }
+  .video-series .vs-list a:hover, .video-series .vs-list a[aria-current] { color: var(--global-theme-color); }
+  .video-series .vs-list a[aria-current] { font-weight: 600; }
+  .video-series .vs-list a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: -2px; }
+  .video-series .vs-title { flex: 1; min-width: 0; color: inherit; overflow-wrap: anywhere; }
+  .video-series .vs-meta { flex: none; color: var(--global-text-color-light); font-size: 0.8rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+  @media (max-width: 575.98px) {
+    .video-series .vs-date { display: none; }
+    .video-series .vs-list a { gap: 0.6rem; padding: 0.6rem 0.25rem; }
+    .video-series .vs-list img { width: 5.5rem; }
+  }
+</style>
+<div class="video-series">
+  <div class="vs-player">
+    <img class="vs-poster" src="{{ include.series | prepend: '/assets/video-covers/' | append: '.webp' | relative_url }}" alt="">
+    <button type="button" class="vs-start" data-bvid="{{ first.id }}" aria-label="{{ first.title | escape }}">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 19v22l18-11z" fill="currentColor"/></svg>
+    </button>
+  </div>
+  <div class="vs-parts" hidden></div>
+  <div class="vs-bar">
+    <span><span class="lang-en">{{ series.videos | size }} videos</span><span class="lang-zh">共 {{ series.videos | size }} 个视频</span></span>
+    <a class="vs-open" href="{{ series.playlist | default: 'https://space.bilibili.com/479038960' }}" target="_blank" rel="noopener"><span class="lang-en">Open on Bilibili</span><span class="lang-zh">在 B 站打开</span></a>
+  </div>
+  <ol class="vs-list" lang="zh-CN">
+    {% for v in series.videos %}
+      {% assign s = v.seconds | modulo: 60 %}
+      <li><a href="https://www.bilibili.com/video/{{ v.id }}" target="_blank" rel="noopener" data-bvid="{{ v.id }}"{% if v.parts %} data-parts="{{ v.parts }}"{% endif %}{% if v.id == first.id %} aria-current="true"{% endif %}><img src="{{ v.cover | prepend: '/assets/video-covers/' | append: '.webp' | relative_url }}" loading="lazy" width="320" height="180" alt=""><span class="vs-title">{{ v.title | escape }}</span><span class="vs-meta"><span class="vs-date" style="color: inherit">{{ v.date }} &middot; </span>{{ v.seconds | divided_by: 60 }}:{% if s < 10 %}0{% endif %}{{ s }}</span></a></li>
+    {% endfor %}
+  </ol>
+</div>
+<script defer src="{{ '/assets/js/video-series.js' | relative_url | bust_file_cache }}"></script>

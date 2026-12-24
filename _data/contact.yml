@@ -1,0 +1,4 @@
+# Contact form (_pages/contact.md). Submissions are forwarded to my inbox by https://web3forms.com.
+# access_key is an alias for the inbox and is meant to be public. The address itself never appears on the site.
+endpoint: https://api.web3forms.com/submit
+access_key: e2b5556f-57ab-4398-bc85-d1d45bb75a8b

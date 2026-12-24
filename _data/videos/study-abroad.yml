@@ -1,0 +1,8 @@
+# One line per video. "start" is the one shown in the player first.
+playlist: https://space.bilibili.com/479038960/lists/801658?type=season
+start: BV1nA4y1S7pe
+videos:
+  - { id: BV1nA4y1S7pe, date: 2022-05-08, seconds: 554, cover: b6015b035834, title: "10分钟全面提升英语口语" }
+  - { id: BV1pT411P73v, date: 2022-10-04, seconds: 299, cover: 362ea296b601, title: "超级干货！杜克学长分享如何申请国外研究生！第一辑绩点 托福 雅思 GRE" }
+  - { id: BV1SK411S7v8, date: 2022-10-23, seconds: 219, cover: d31acc5ed65e, title: "绝了！个人陈述应该这样写！ 留学文书撰写全攻略" }
+  - { id: BV1Ri421Q75J, date: 2024-05-12, seconds: 82, cover: c3452b16b71c, title: "【留学专业】软件工程全面解析" }

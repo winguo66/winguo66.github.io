@@ -1,0 +1,202 @@
+{% comment %}
+  Experience timeline for the about page: a coloured line with logo stops, like a metro map.
+  Entries with `branch: true` fork off the line of the entry before them.
+  Lengths are to scale: --from and --span are percentages of the time from the first entry to today.
+  Horizontal, vertical on phones.
+  Entries come from _data/timeline.yml.
+{% endcomment %}
+<style>
+  .timeline {
+    --timeline-node: 42px;
+    --timeline-ring: 5px;
+    --timeline-line: 8px;
+    position: relative;
+    list-style: none;
+    margin: 1rem 0 2.5rem;
+    padding: 0;
+  }
+  .timeline li {
+    --stop: var(--stop-color);
+    --main: var(--main-color);
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 0;
+  }
+  /* Brand colours can be too dark to see on the dark background. */
+  html[data-theme="dark"] .timeline li {
+    --stop: color-mix(in srgb, var(--stop-color) 65%, #fff);
+    --main: color-mix(in srgb, var(--main-color) 65%, #fff);
+  }
+  .timeline li:not(.timeline-branch)::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    background: var(--main);
+  }
+  .timeline-fork {
+    position: absolute;
+    overflow: visible;
+    fill: none;
+    stroke: var(--stop);
+    stroke-width: var(--timeline-line);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .timeline-node {
+    position: relative;
+    z-index: 2;
+    flex: none;
+    display: flex;
+    width: var(--timeline-node);
+    height: var(--timeline-node);
+    padding: 8px;
+    border-radius: 50%;
+    background: #fff; /* logos are drawn for a light background, also in dark mode */
+    box-shadow: 0 0 0 var(--timeline-ring) var(--stop);
+  }
+  .timeline-node img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .timeline-where {
+    font-weight: 500;
+    line-height: 1.35;
+  }
+  .timeline-when {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.45;
+    white-space: nowrap;
+  }
+  .timeline-current .timeline-when {
+    color: var(--global-theme-color);
+    font-weight: 500;
+  }
+  @media (min-width: 576px) {
+    .timeline {
+      --main-y: 92px; /* height of the main line */
+      --fork-y: 84px; /* how far a branch drops below it */
+      display: flex;
+      height: calc(var(--main-y) + var(--fork-y) + 90px);
+    }
+    .timeline li {
+      width: calc(var(--span) * 1%);
+      flex-direction: column;
+      height: calc(var(--main-y) + var(--timeline-node));
+      padding-top: calc(var(--main-y) - var(--timeline-node) / 2);
+    }
+    .timeline li::before {
+      top: calc(var(--main-y) - var(--timeline-line) / 2);
+      right: 0;
+      left: 0;
+      height: var(--timeline-line);
+    }
+    .timeline li:first-child::before {
+      border-radius: 4px 0 0 4px;
+    }
+    .timeline li.timeline-end::before {
+      border-radius: 0 4px 4px 0;
+    }
+    .timeline-label {
+      position: absolute;
+      right: 0;
+      bottom: calc(100% - var(--main-y) + 36px);
+      left: 0;
+      text-align: center;
+    }
+    .timeline li.timeline-branch {
+      position: absolute;
+      top: 0;
+      left: calc(var(--from) * 1%);
+      height: 100%;
+      padding-top: calc(var(--main-y) + var(--fork-y) - var(--timeline-node) / 2);
+    }
+    .timeline-branch .timeline-label {
+      top: calc(var(--main-y) + var(--fork-y) + 36px);
+      right: auto;
+      bottom: auto;
+      /* centred under the logo, but at least 60px from the right end of the timeline */
+      left: min(50%, calc((100 - var(--from)) / var(--span) * 100% - 60px));
+      transform: translateX(-50%);
+    }
+    .timeline-fork {
+      top: var(--main-y);
+      left: 0;
+      width: 100%;
+      height: var(--fork-y);
+    }
+    .timeline-fork-phone {
+      display: none;
+    }
+  }
+  @media (max-width: 575.98px) {
+    .timeline {
+      height: 640px;
+    }
+    .timeline li {
+      gap: 1.4rem;
+      height: calc(var(--span) * 1%);
+      padding-left: var(--timeline-ring);
+    }
+    .timeline li::before {
+      top: 0;
+      bottom: 0;
+      left: calc(var(--timeline-ring) + (var(--timeline-node) - var(--timeline-line)) / 2);
+      width: var(--timeline-line);
+    }
+    .timeline li:first-child::before {
+      border-radius: 4px 4px 0 0;
+    }
+    .timeline li.timeline-end::before {
+      border-radius: 0 0 4px 4px;
+    }
+    .timeline li.timeline-branch {
+      position: absolute;
+      top: calc(var(--from) * 1%);
+      padding-left: 67px;
+    }
+    .timeline-fork {
+      top: 0;
+      left: 26px;
+      width: 62px;
+      height: 100%;
+    }
+    .timeline-fork-wide {
+      display: none;
+    }
+  }
+</style>
+<h2 id="experience">experience</h2>
+<ol class="timeline">
+  {% assign now = site.time | date: '%Y' | times: 12 %}{% assign month = site.time | date: '%m' | plus: 0 %}{% assign now = now | plus: month %}
+  {% assign stops = site.data.timeline | where_exp: 'item', 'item.branch != true' %}
+  {% assign ym = stops.first.from | split: '-' %}{% assign start = ym[0] | times: 12 | plus: ym[1] %}
+  {% assign total = now | minus: start | times: 1.0 %}
+  {% assign stop_index = 0 %}
+  {% for item in site.data.timeline %}
+    {% assign ym = item.from | split: '-' %}{% assign from = ym[0] | times: 12 | plus: ym[1] %}
+    {% assign end = now %}
+    {% if item.branch %}
+      {% if item.to %}{% assign ym = item.to | split: '-' %}{% assign end = ym[0] | times: 12 | plus: ym[1] | plus: 1 %}{% endif %}
+    {% else %}
+      {% assign stop_index = stop_index | plus: 1 %}
+      {% if stops[stop_index] %}{% assign ym = stops[stop_index].from | split: '-' %}{% assign end = ym[0] | times: 12 | plus: ym[1] %}{% endif %}
+    {% endif %}
+    {% assign color = item.color | default: '#828282' %}
+    {% unless item.branch %}{% assign main_color = color %}{% endunless %}
+    <li class="{% if item.current %}timeline-current{% endif %}{% if item.branch %} timeline-branch{% elsif end == now %} timeline-end{% endif %}" style="--from: {{ from | minus: start | times: 100 | divided_by: total | round: 2 }}; --span: {{ end | minus: from | times: 100 | divided_by: total | round: 2 }}; --stop-color: {{ color }}; --main-color: {{ main_color }}" title="{{ item.full_name }}">
+      {% if item.branch %}
+        <svg class="timeline-fork timeline-fork-wide" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L50 100 H100" vector-effect="non-scaling-stroke" /></svg>
+        <svg class="timeline-fork timeline-fork-phone" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L100 50 V100" vector-effect="non-scaling-stroke" /></svg>
+      {% endif %}
+      <div class="timeline-node"><img src="{{ item.logo | prepend: '/assets/img/logos/' | relative_url }}" alt=""></div>
+      <div class="timeline-label">
+        <div class="timeline-where">{{ item.name }}</div>
+        <div class="timeline-when">{{ item.when }}</div>
+      </div>
+    </li>
+  {% endfor %}
+</ol>

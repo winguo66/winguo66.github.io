@@ -1,0 +1,63 @@
+# One line per video. "start" is the one shown in the player first.
+playlist: https://space.bilibili.com/479038960/lists/1174842?type=season
+start: BV1Qo4y1z7n5
+videos:
+  - { id: BV1Qo4y1z7n5, date: 2023-03-06, seconds: 31, cover: 86b9a198b27d, title: "0 介绍 设计数据密集型应用" }
+  - { id: BV1Z24y1t7SY, date: 2023-03-06, seconds: 51, cover: 86b9a198b27d, title: "1-1 基础介绍" }
+  - { id: BV1Zg4y1E7AR, date: 2023-03-07, seconds: 342, cover: 86b9a198b27d, title: "1-2 可靠性 Reliability" }
+  - { id: BV12v4y1b7RV, date: 2023-03-08, seconds: 508, cover: 4b367538c55c, title: "1-3 可拓展性 Scalability+微博例子" }
+  - { id: BV1gM411g7bc, date: 2023-03-25, seconds: 236, cover: e05853d5c7ab, title: "1-4 可扩展性概念补充" }
+  - { id: BV1rg4y1W7Jg, date: 2023-03-26, seconds: 130, cover: 86b9a198b27d, title: "1-5 可维护性" }
+  - { id: BV1j84y1g733, date: 2023-03-27, seconds: 438, cover: 86b9a198b27d, title: "2-1 数据模型" }
+  - { id: BV1Vg4y137LJ, date: 2023-03-28, seconds: 324, cover: 86b9a198b27d, title: "2-2 代码解释SQL&NoSQL" }
+  - { id: BV1ga4y1M7Uq, date: 2023-04-01, seconds: 494, cover: 86b9a198b27d, title: "3-1 哈希表和追加日志" }
+  - { id: BV1Lk4y1q7n8, date: 2023-04-02, seconds: 705, cover: 86b9a198b27d, title: "3-2 SSTable + LSMT" }
+  - { id: BV1Xg4y1u7KN, date: 2023-04-03, seconds: 74, cover: 86b9a198b27d, title: "3-3 SSTable如何查询" }
+  - { id: BV1hc41157zm, date: 2023-04-04, seconds: 491, cover: 86b9a198b27d, title: "3-4 B树介绍" }
+  - { id: BV1ck4y1i76Y, date: 2023-04-07, seconds: 341, cover: 86b9a198b27d, title: "3-5 B树和B+树区别" }
+  - { id: BV1jk4y1v72V, date: 2023-04-09, seconds: 249, cover: 86b9a198b27d, title: "3-6 B树和LSMT对比" }
+  - { id: BV1JN411P7zd, date: 2023-04-08, seconds: 302, cover: 86b9a198b27d, title: "3-7 聚簇索引与非聚簇索引" }
+  - { id: BV1Wm4y1B7ui, date: 2023-04-11, seconds: 371, cover: 86b9a198b27d, title: "3-8 内存数据库" }
+  - { id: BV1iT411p7w7, date: 2023-04-19, seconds: 380, cover: 48066a1c9c43, title: "3-9数据仓库data warehouse" }
+  - { id: BV1eT411W7q2, date: 2023-04-12, seconds: 285, cover: 6f46fcaa42c0, title: "3-9 明星架构| 事实表" }
+  - { id: BV1MM4y1y7uE, date: 2023-04-15, seconds: 404, cover: 48066a1c9c43, title: "3-10 数仓交易分析" }
+  - { id: BV1yM411V7Se, date: 2023-04-23, seconds: 191, cover: 54cfe56b5556, title: "4-1 前后兼容性" }
+  - { id: BV12s4y1d7qx, date: 2023-04-24, seconds: 268, cover: 54cfe56b5556, title: "4-2 内存传输与网络传输" }
+  - { id: BV14V4y1o7Gb, date: 2023-04-25, seconds: 527, cover: 54cfe56b5556, title: "4-3 Java序列化与JSON对比" }
+  - { id: BV1tc411H7Hi, date: 2023-04-28, seconds: 602, cover: 54cfe56b5556, title: "4-4 二进制编码Protobuf" }
+  - { id: BV18V4y1k7zz, date: 2023-05-04, seconds: 187, cover: 54cfe56b5556, title: "4-5 数据库数据流" }
+  - { id: BV1Po4y147HC, date: 2023-05-10, seconds: 278, cover: 54cfe56b5556, title: "5-1 为什么用分布式系统" }
+  - { id: BV1Gg4y1L73g, date: 2023-05-11, seconds: 332, cover: 54cfe56b5556, title: "5-2 分布式系统举例" }
+  - { id: BV1gh4y1b73u, date: 2023-05-12, seconds: 128, cover: 54cfe56b5556, title: "5-3 CAP不可能三角" }
+  - { id: BV1o24y1T71U, date: 2023-05-13, seconds: 600, cover: 54cfe56b5556, title: "5-4 单个leader的常见错误" }
+  - { id: BV1bg4y1V7mn, date: 2023-05-16, seconds: 399, cover: 54cfe56b5556, title: "5-5 多个leader" }
+  - { id: BV1Fh411w7yx, date: 2023-05-15, seconds: 553, cover: 54cfe56b5556, title: "5-6 多个leader场景和问题" }
+  - { id: BV19h4y147KK, date: 2023-05-18, seconds: 417, cover: 54cfe56b5556, title: "5-7 Multi Leader Gossip" }
+  - { id: BV1NV4y1k77i, date: 2023-05-19, seconds: 245, cover: 54cfe56b5556, title: "5-8 Leaderless Replication" }
+  - { id: BV14k4y1L7ru, date: 2023-05-21, seconds: 137, cover: 54cfe56b5556, title: "5-9 Quorum" }
+  - { id: BV1Ss4y1B7sY, date: 2023-05-22, seconds: 133, cover: 54cfe56b5556, title: "5-10 Quorum 存在的问题" }
+  - { id: BV16s4y1q7h7, date: 2023-05-24, seconds: 235, cover: 54cfe56b5556, title: "5-11 因果关系" }
+  - { id: BV1SM4y1q7WH, date: 2023-05-24, seconds: 431, cover: 54cfe56b5556, title: "6-1 Partition的两种方式" }
+  - { id: BV1Uo4y1G7kL, date: 2023-05-25, seconds: 293, cover: 54cfe56b5556, title: "6-2 二级索引的Partition方式" }
+  - { id: BV1rT41147GM, date: 2023-05-26, seconds: 493, cover: 54cfe56b5556, title: "6-3 常见取模的弊端" }
+  - { id: BV1Tu41147xw, date: 2023-05-27, seconds: 289, cover: 54cfe56b5556, title: "6-4 一致哈希的弊端和改进" }
+  - { id: BV1nT41147We, date: 2023-05-28, seconds: 245, cover: 54cfe56b5556, title: "6-5 客户端服务器交流三种解决方案" }
+  - { id: BV1rM4y1q7x1, date: 2023-05-29, seconds: 220, cover: 54cfe56b5556, title: "7-1 Transaction的定义" }
+  - { id: BV15m4y1t7Qp, date: 2023-05-30, seconds: 293, cover: 54cfe56b5556, title: "7-2 ACID 原则" }
+  - { id: BV1zh411F7n5, date: 2023-05-31, seconds: 193, cover: 54cfe56b5556, title: "7-3 数据库隔离级别整体介绍" }
+  - { id: BV1Go4y137vf, date: 2023-06-01, seconds: 464, cover: 54cfe56b5556, title: "7-4 数据库弱隔离级别 Read Committed" }
+  - { id: BV1os4y1v7ai, date: 2023-06-02, seconds: 472, cover: 54cfe56b5556, title: "7-5 数据库弱隔离级别之可重复读" }
+  - { id: BV1DW4y197nC, date: 2023-06-04, seconds: 512, cover: 54cfe56b5556, title: "7-6 数据库弱隔离存在的问题" }
+  - { id: BV1TV4y1z7tk, date: 2023-06-05, seconds: 135, cover: 54cfe56b5556, title: "7-7 数据库强隔离级别实现" }
+  - { id: BV1kW4y197gA, date: 2023-06-06, seconds: 312, cover: 54cfe56b5556, title: "7-8 数据库强隔离级别应用" }
+  - { id: BV1KX4y1h7MT, date: 2023-06-09, seconds: 304, cover: 54cfe56b5556, title: "7-9 数据库隔离机制Summary" }
+  - { id: BV1o14y1U75k, date: 2023-06-09, seconds: 260, cover: 54cfe56b5556, title: "8-1 分布式系统中会碰到的问题" }
+  - { id: BV13u411Y7AV, date: 2023-06-09, seconds: 138, cover: 54cfe56b5556, title: "8-2 Quorum的重要性" }
+  - { id: BV1qc411u7aL, date: 2023-06-09, seconds: 144, cover: 54cfe56b5556, title: "8-3 麦当劳和分布式系统" }
+  - { id: BV1k94y1k7eY, date: 2023-08-13, seconds: 346, cover: 48066a1c9c43, title: "8-4 如何检测节点断开" }
+  - { id: BV1Tp4y1g7pB, date: 2023-08-14, seconds: 238, cover: 48066a1c9c43, title: "8-5 电话线路和网络传输" }
+  - { id: BV1H94y1k7R2, date: 2023-08-15, seconds: 293, cover: 48066a1c9c43, title: "8-6 拜占庭问题" }
+  - { id: BV11z4y1K7jE, date: 2023-09-06, seconds: 537, cover: 54cfe56b5556, title: "9-1 CAP 理论" }
+  - { id: BV1sH4y1Q7wY, date: 2023-09-08, seconds: 490, cover: 54cfe56b5556, title: "9-2 一致性算法 2PC" }
+  - { id: BV18m4y15753, date: 2023-09-24, seconds: 573, cover: 54cfe56b5556, title: "10-1 Unix 角度的批处理系统" }
+  - { id: BV1dm4y157fk, date: 2023-09-25, seconds: 750, cover: 54cfe56b5556, title: "10-2 MapReduce 详解" }
