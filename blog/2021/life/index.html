@@ -1,0 +1,309 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> life as a programmer in the US | Win Guo </title> <meta name="author" content="Win Guo"> <meta name="description" content="vlogs and thoughts on Silicon Valley, layoffs, AI and life abroad"> <meta name="keywords" content="Win Guo, personal website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%8C%B1&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://winguo66.github.io/blog/2021/life/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <style>
+  html:not([data-lang="zh"]) .lang-zh,
+  html[data-lang="zh"] .lang-en {
+    display: none !important;
+  }
+  /* The theme colors every <span>; keep the color of the surrounding text (e.g. the footer). */
+  .lang-en,
+  .lang-zh {
+    color: inherit;
+  }
+  /* Keep Chinese dates such as 2026年12月21日 on one line. */
+  html[data-lang="zh"] :is(.news, .archive) th {
+    word-break: keep-all;
+  }
+  #lang-toggle {
+    flex: none;
+    min-width: 2.75rem;
+    height: 2rem;
+    margin-left: auto;
+    padding: 0 0.5rem;
+    border: 0;
+    background-color: inherit;
+    color: var(--global-text-color);
+    font: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  #lang-toggle:hover {
+    color: var(--global-hover-color);
+  }
+  #lang-toggle:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+  @media (max-width: 575.98px) {
+    #lang-toggle {
+      height: 2.75rem;
+    }
+    .navbar .navbar-toggler-main {
+      margin-left: 0;
+    }
+  }
+  @media (min-width: 576px) {
+    #lang-toggle {
+      order: 1;
+      margin-left: 0;
+    }
+  }
+</style> <script>
+  window.siteI18n = {
+    zh: {
+      "experience": "经历",
+      "content": "内容制作",
+      "Page index": "页面目录",
+      "ECUST": "华东理工大学",
+      "East China University of Science and Technology": "华东理工大学",
+      "Duke": "杜克大学",
+      "Duke University": "杜克大学",
+      "Stanford GSB": "斯坦福商学院",
+      "Stanford LEAD Business Program, Graduate School of Business": "斯坦福商学院 LEAD 项目",
+      "latest posts": "最新文章",
+      "selected publications": "精选论文",
+      "No news so far...": "暂无动态",
+      "No posts so far...": "暂无文章",
+      "misc": "杂项",
+      "work": "作品",
+      "videos": "视频",
+      "tech": "技术",
+      "interviews \u0026 life": "访谈与生活",
+      "courses": "课程",
+      "interviews": "求职面试",
+      "stories": "故事",
+      "notes and writing": "笔记与写作",
+      "an archive of posts from this year": "这一年的文章归档",
+      "an archive of posts in this category": "这个分类下的文章归档",
+      "an archive of posts with this tag": "这个标签下的文章归档",
+      "Enjoy Reading This Article?": "喜欢这篇文章吗？",
+      "Here are some more articles you might like to read next:": "接下来还可以读读这些：",
+      "References": "参考文献",
+      "Contact Information": "联系信息",
+      "Name": "姓名",
+      "Professional Title": "职业",
+      "Builder · Video creator": "做东西的人 · 视频创作者",
+      "Professional Summary": "个人简介",
+      "I build things and make videos about technology, AI, and ideas.": "我做东西，也做视频，聊科技、AI 和各种想法。",
+      "Interests": "兴趣",
+      "Technology:": "科技：",
+      "AI, software, video": "AI、软件、视频",
+      "Projects": "项目",
+      "Personal website": "个人网站",
+      "This site, built with Jekyll and al-folio and hosted on GitHub Pages.": "就是这个网站，用 Jekyll 和 al-folio 搭建，托管在 GitHub Pages 上。",
+      "(current)": "（当前页）",
+      "Toggle navigation": "展开或收起菜单",
+      "Search": "搜索",
+      "Open search": "打开搜索",
+      "Change theme": "切换主题",
+      "Change color theme": "切换颜色主题",
+      "Table of contents": "目录",
+      "Blog page navigation": "博客翻页",
+      "Back to top": "回到顶部",
+      "Type to filter": "输入以筛选",
+      "Github username": "GitHub",
+      "Rss icon": "RSS 订阅",
+      "Type to start searching": "输入关键词开始搜索",
+      "to select": "选择",
+      "to navigate": "移动",
+      "to close": "关闭",
+      "move to parent": "返回上级",
+      "Navigation": "导航",
+      "Posts": "文章",
+      "News": "动态",
+      "Socials": "社交账号",
+      "Theme": "主题",
+      "RSS Feed": "RSS 订阅",
+      "Change theme to light": "切换到浅色主题",
+      "Change the theme of the site to Light": "把网站切换为浅色",
+      "Change theme to dark": "切换到深色主题",
+      "Change the theme of the site to Dark": "把网站切换为深色",
+      "Use system default theme": "跟随系统主题",
+      "Change the theme of the site to System Default": "让网站主题跟随系统设置",
+      
+      
+        "Page not found": "页面不存在",
+        "Looks like there has been a mistake. Nothing exists here.": "好像出了点问题，这里什么都没有。",
+        
+      
+        "about": "关于",
+        
+        
+      
+        
+        
+        
+      
+        "contact": "联系我",
+        "questions, ideas, or just hello": "有问题、想法，或者只是打个招呼",
+        
+      
+        "news": "动态",
+        
+        
+      
+        "projects": "项目",
+        "things I have built": "我做过的东西",
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        "computer science basics": "计算机基础单讲",
+        "operating systems, sorting, C pointers and more, one topic per video": "操作系统、排序、C 指针等，一个视频讲一个主题",
+        
+      
+        "LeetCode by topic": "LeetCode 专题精讲",
+        "one topic per video: DP, backtracking, binary search, monotonic stacks": "按专题刷题：动态规划、回溯、二分、单调栈",
+        
+      
+        "mock interviews and job hunting": "模拟面试与求职",
+        "recorded coding and behavioral mock interviews, plus résumé and offer tips": "技术面、行为面的模拟面试录像，以及简历和求职经验",
+        
+      
+        "CSAPP labs, explained": "CSAPP 实验精讲",
+        "the labs from Computer Systems: A Programmer’s Perspective": "《深入理解计算机系统》配套实验讲解",
+        
+      
+        "life as a programmer in the US": "程序员在美国",
+        "vlogs and thoughts on Silicon Valley, layoffs, AI and life abroad": "关于硅谷、裁员、AI 和海外生活的 vlog 与思考",
+        
+      
+        "distributed systems labs (MIT 6.824)": "分布式系统实验精讲（MIT 6.824）",
+        "RPC, primary/backup and Paxos, lab by lab": "从 RPC、主从复制到 Paxos，逐个实验讲解",
+        
+      
+        "applying to grad school abroad": "留学申请",
+        "test scores, personal statements, spoken English and choosing a major": "绩点与语言考试、个人陈述、英语口语和选专业",
+        
+      
+        "database systems labs (CMU 15-445)": "数据库系统实验精讲（CMU 15-445）",
+        "the BusTub projects, from the buffer pool to extendible hashing": "缓冲池、可扩展哈希等项目，逐个讲解",
+        
+      
+        "reading C++ Primer": "精读 C++ Primer",
+        "C++ Primer chapter by chapter, then Effective Modern C++ item by item": "逐章精读 C++ Primer，再逐条讲 Effective Modern C++",
+        
+      
+        "reading Designing Data-Intensive Applications": "精读《数据密集型应用系统设计》",
+        "DDIA in short videos, for system design": "用短视频讲完 DDIA 的核心内容，系统设计必读",
+        
+      
+        "Guo Show: conversations": "郭郭 Show：人物对谈",
+        "long conversations with engineers, designers, lawyers and PhDs": "和工程师、设计师、律师、博士们的长谈",
+        
+      
+        "computer networking labs (Stanford CS 144)": "计算机网络实验精讲（斯坦福 CS 144）",
+        "building a TCP stack, from byte stream to router": "从字节流到路由器，一步步实现 TCP 协议栈",
+        
+      
+        "operating systems labs (MIT 6.S081)": "操作系统实验精讲（MIT 6.S081）",
+        "the xv6 labs: system calls, page tables, copy-on-write, mmap": "xv6 实验：系统调用、页表、写时复制、mmap",
+        
+      
+        "Site Launch": "网站上线",
+        
+        
+      
+        "edit studio": "剪辑工作台",
+        "a local video editor where you review and an AI agent does the cutting": "和 AI 一起剪视频：我审稿、看片，AI 动手剪",
+        
+      
+    },
+    // One-line news items appear in search as a single string holding both languages; split them.
+    news: {
+      
+        
+          
+          
+          
+          "news-launched-my-personal-website-个人网站上线了": { en: "Launched my personal website. 🌱", zh: "个人网站上线了。🌱" },
+        
+      
+    },
+  };
+</script> <script src="/assets/js/i18n.js?v=18387415521ad87c57a4bec5c0ab660b"></script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Win</span> Guo </a> <button id="lang-toggle" type="button" lang="zh-CN" title="切换到中文" aria-label="切换到中文">中文</button> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">contact </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">life as a programmer in the US</h1> <p class="post-meta"> Created on November 13, 2021 </p> <p class="post-tags"> <a href="/blog/2021"> <i class="fa-solid fa-calendar fa-sm"></i> 2021 </a>   ·   <a href="/blog/tag/videos"> <i class="fa-solid fa-hashtag fa-sm"></i> videos</a>   ·   <a href="/blog/category/stories"> <i class="fa-solid fa-tag fa-sm"></i> stories</a> </p> </header> <article class="post-content"> <div id="markdown-content"> <div class="lang-en"> <p>Vlogs and thoughts on Silicon Valley, layoffs, AI and life abroad. The videos are in Chinese.</p> </div> <div class="lang-zh"> <p>关于硅谷、裁员、AI 和海外生活的 vlog 与思考。</p> </div> <style>
+  .video-series { margin: 1.5rem 0; }
+  .video-series .vs-player { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #16181d; }
+  .video-series .vs-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video-series .vs-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .video-series .vs-list img { flex: none; width: 7rem; height: auto; aspect-ratio: 16 / 9; border-radius: 4px; object-fit: cover; }
+  .video-series .vs-start { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; width: 100%; padding: 1.5rem; border: 0; background: rgb(0 0 0 / 0.15); color: #fff; font: inherit; font-size: 1.1rem; line-height: 1.4; text-align: center; cursor: pointer; }
+  .video-series .vs-start svg { width: 3.75rem; height: 3.75rem; flex: none; border-radius: 50%; background: rgb(0 0 0 / 0.6); }
+  .video-series .vs-start:hover svg { opacity: 0.85; }
+  .video-series .vs-start:focus-visible { outline: 3px solid var(--global-theme-color); outline-offset: -3px; }
+  .video-series .vs-parts:not([hidden]) { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
+  .video-series .vs-parts button { min-width: 2.75rem; height: 2.25rem; padding: 0 0.6rem; border: 1px solid var(--global-divider-color); border-radius: 6px; background: none; color: var(--global-text-color); font: inherit; font-size: 0.85rem; cursor: pointer; }
+  .video-series .vs-parts button:hover, .video-series .vs-parts button[aria-current] { border-color: var(--global-theme-color); color: var(--global-theme-color); }
+  .video-series .vs-parts button:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
+  .video-series .vs-bar { display: flex; justify-content: space-between; gap: 1rem; margin: 0.75rem 0 0.5rem; font-size: 0.9rem; }
+  .video-series .vs-list { max-height: 34rem; margin: 0; padding: 0; overflow-y: auto; list-style: none; border-top: 1px solid var(--global-divider-color); border-bottom: 1px solid var(--global-divider-color); }
+  .video-series .vs-list li { margin: 0; padding: 0; }
+  .video-series .vs-list li + li { border-top: 1px solid var(--global-divider-color); }
+  .video-series .vs-list a { display: flex; align-items: center; gap: 1rem; padding: 0.55rem 0.75rem; color: var(--global-text-color); font-size: 0.95rem; line-height: 1.45; text-decoration: none; }
+  .video-series .vs-list a:hover, .video-series .vs-list a[aria-current] { color: var(--global-theme-color); }
+  .video-series .vs-list a[aria-current] { font-weight: 600; }
+  .video-series .vs-list a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: -2px; }
+  .video-series .vs-title { flex: 1; min-width: 0; color: inherit; overflow-wrap: anywhere; }
+  .video-series .vs-meta { flex: none; color: var(--global-text-color-light); font-size: 0.8rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+  @media (max-width: 575.98px) {
+    .video-series .vs-date { display: none; }
+    .video-series .vs-list a { gap: 0.6rem; padding: 0.6rem 0.25rem; }
+    .video-series .vs-list img { width: 5.5rem; }
+  }
+</style> <div class="video-series"> <div class="vs-player"> <img class="vs-poster" src="/assets/video-covers/life.webp" alt=""> <button type="button" class="vs-start" data-bvid="BV1Aa411K7pY" aria-label="硅谷｜谷歌程序员的一天 vlog"> <svg viewbox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M24 19v22l18-11z" fill="currentColor"></path></svg> </button> </div> <div class="vs-parts" hidden=""></div> <div class="vs-bar"> <span><span class="lang-en">17 videos</span><span class="lang-zh">共 17 个视频</span></span> <a class="vs-open" href="https://space.bilibili.com/479038960" target="_blank" rel="noopener"><span class="lang-en">Open on Bilibili</span><span class="lang-zh">在 B 站打开</span></a> </div> <ol class="vs-list" lang="zh-CN"> <li><a href="https://www.bilibili.com/video/BV1bU4y1M7GY" target="_blank" rel="noopener" data-bvid="BV1bU4y1M7GY"><img src="/assets/video-covers/8a2c4accb2ff.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">【谷歌 Google】 入职前小礼物开箱视频</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2021-11-13 · </span>1:10</span></a></li> <li><a href="https://www.bilibili.com/video/BV1WY41147uy" target="_blank" rel="noopener" data-bvid="BV1WY41147uy"><img src="/assets/video-covers/09a69469999f.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">北美毕业就年薪百万？谷歌脸书面试难吗？不想国内卷如何润？一个视频答疑解惑！</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2021-11-21 · </span>7:11</span></a></li> <li><a href="https://www.bilibili.com/video/BV13L411M7Lr" target="_blank" rel="noopener" data-bvid="BV13L411M7Lr"><img src="/assets/video-covers/1b0329530983.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">生化环材如何自救？转计算机需要学习哪些课程？一个视频详细了解！</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2021-11-27 · </span>10:44</span></a></li> <li><a href="https://www.bilibili.com/video/BV1K44y1g785" target="_blank" rel="noopener" data-bvid="BV1K44y1g785"><img src="/assets/video-covers/9a3d8fb35a11.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">美国杜克大学 毕业典礼vlog</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2022-05-12 · </span>7:47</span></a></li> <li><a href="https://www.bilibili.com/video/BV1Aa411K7pY" target="_blank" rel="noopener" data-bvid="BV1Aa411K7pY" aria-current="true"><img src="/assets/video-covers/57ff1221cd00.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">硅谷｜谷歌程序员的一天 vlog</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2022-08-07 · </span>5:05</span></a></li> <li><a href="https://www.bilibili.com/video/BV1wK411C7rg" target="_blank" rel="noopener" data-bvid="BV1wK411C7rg"><img src="/assets/video-covers/6bc27dc12fba.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">谷歌学姐｜美国留学工作一个视频全分享！</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2023-01-14 · </span>7:20</span></a></li> <li><a href="https://www.bilibili.com/video/BV1aD4y1n7ZM" target="_blank" rel="noopener" data-bvid="BV1aD4y1n7ZM"><img src="/assets/video-covers/0c5d2878b65d.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">美国硅谷裁员10万人｜我的一些思考</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2023-01-22 · </span>3:43</span></a></li> <li><a href="https://www.bilibili.com/video/BV1Wx4y1j7w9" target="_blank" rel="noopener" data-bvid="BV1Wx4y1j7w9"><img src="/assets/video-covers/1df87b2b778a.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">谷歌学姐｜程序员职场一个视频全分享！</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2023-02-05 · </span>8:45</span></a></li> <li><a href="https://www.bilibili.com/video/BV1Gs4y1e7qv" target="_blank" rel="noopener" data-bvid="BV1Gs4y1e7qv"><img src="/assets/video-covers/00e30f1a0346.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">ChatGPT太智能了吧｜程序员的好日子到头了！</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2023-02-12 · </span>4:01</span></a></li> <li><a href="https://www.bilibili.com/video/BV17X4y1Z7GK" target="_blank" rel="noopener" data-bvid="BV17X4y1Z7GK"><img src="/assets/video-covers/d3471d2f31de.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">硅谷夹缝中求生的谷歌工程师和产品经理，竟然也开始沉迷搞副业、读MBA</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2023-03-18 · </span>9:40</span></a></li> <li><a href="https://www.bilibili.com/video/BV17M411L7mp" target="_blank" rel="noopener" data-bvid="BV17M411L7mp"><img src="/assets/video-covers/1cc00179c899.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">震撼！GPT 彻底改变了我的学习方式</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2023-04-16 · </span>2:24</span></a></li> <li><a href="https://www.bilibili.com/video/BV1h14y1Q7tm" target="_blank" rel="noopener" data-bvid="BV1h14y1Q7tm"><img src="/assets/video-covers/3e528c4713af.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">来美国两年，我失去了所有朋友</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2023-07-22 · </span>2:02</span></a></li> <li><a href="https://www.bilibili.com/video/BV1US421N7yg" target="_blank" rel="noopener" data-bvid="BV1US421N7yg"><img src="/assets/video-covers/3a481d2cde53.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">脸书工程师 | 职场第一印象有多重要</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2024-02-18 · </span>0:57</span></a></li> <li><a href="https://www.bilibili.com/video/BV11H4y1n77S" target="_blank" rel="noopener" data-bvid="BV11H4y1n77S"><img src="/assets/video-covers/488ea0d0dd89.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">H1B还是脸书offer</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2024-04-02 · </span>0:42</span></a></li> <li><a href="https://www.bilibili.com/video/BV1Hs421g7gt" target="_blank" rel="noopener" data-bvid="BV1Hs421g7gt"><img src="/assets/video-covers/28b608117649.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">如何应对常态化裁员？</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2024-06-01 · </span>2:01</span></a></li> <li><a href="https://www.bilibili.com/video/BV1hn4y1f7kZ" target="_blank" rel="noopener" data-bvid="BV1hn4y1f7kZ"><img src="/assets/video-covers/5c34d05fbd5d.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">我们终将被人工智能取代？</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2024-07-20 · </span>2:43</span></a></li> <li><a href="https://www.bilibili.com/video/BV1yUPXeREnm" target="_blank" rel="noopener" data-bvid="BV1yUPXeREnm"><img src="/assets/video-covers/5fba3c9b6359.webp" loading="lazy" width="320" height="180" alt=""><span class="vs-title">Deepseek突破这两个瓶颈｜AI将全面取代人类</span><span class="vs-meta"><span class="vs-date" style="color: inherit">2025-02-03 · </span>2:23</span></a></li> </ol> </div> <script defer src="/assets/js/video-series.js?v=cfc272f9aad727b74597575c5a71369a"></script> </div> </article> <br> <hr> <br> <h2 class="text-3xl font-semibold mb-4 mt-12">Enjoy Reading This Article?</h2> <p class="mb-2">Here are some more articles you might like to read next:</p> <ul class="list-disc pl-7 my-3 space-y-2 marker:text-[var(--global-theme-color)]"> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2023/operating-systems/">operating systems labs (MIT 6.S081)</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2023/networking/">computer networking labs (Stanford CS 144)</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2023/guo-show/">Guo Show: conversations</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2023/ddia/">reading Designing Data-Intensive Applications</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2023/cpp/">reading C++ Primer</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2022/database/">database systems labs (CMU 15-445)</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2022/study-abroad/">applying to grad school abroad</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2022/distributed-systems/">distributed systems labs (MIT 6.824)</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2021/csapp/">CSAPP labs, explained</a> </li> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2021/interviews/">mock interviews and job hunting</a> </li> </ul> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Win Guo. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> </body> </html>

@@ -1,0 +1,553 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Win Guo </title> <meta name="author" content="Win Guo"> <meta name="description" content="Win Guo — personal website. "> <meta name="keywords" content="Win Guo, personal website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%8C%B1&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://winguo66.github.io/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <style>
+  html:not([data-lang="zh"]) .lang-zh,
+  html[data-lang="zh"] .lang-en {
+    display: none !important;
+  }
+  /* The theme colors every <span>; keep the color of the surrounding text (e.g. the footer). */
+  .lang-en,
+  .lang-zh {
+    color: inherit;
+  }
+  /* Keep Chinese dates such as 2026年12月21日 on one line. */
+  html[data-lang="zh"] :is(.news, .archive) th {
+    word-break: keep-all;
+  }
+  #lang-toggle {
+    flex: none;
+    min-width: 2.75rem;
+    height: 2rem;
+    margin-left: auto;
+    padding: 0 0.5rem;
+    border: 0;
+    background-color: inherit;
+    color: var(--global-text-color);
+    font: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  #lang-toggle:hover {
+    color: var(--global-hover-color);
+  }
+  #lang-toggle:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+  @media (max-width: 575.98px) {
+    #lang-toggle {
+      height: 2.75rem;
+    }
+    .navbar .navbar-toggler-main {
+      margin-left: 0;
+    }
+  }
+  @media (min-width: 576px) {
+    #lang-toggle {
+      order: 1;
+      margin-left: 0;
+    }
+  }
+</style> <script>
+  window.siteI18n = {
+    zh: {
+      "experience": "经历",
+      "content": "内容制作",
+      "Page index": "页面目录",
+      "ECUST": "华东理工大学",
+      "East China University of Science and Technology": "华东理工大学",
+      "Duke": "杜克大学",
+      "Duke University": "杜克大学",
+      "Stanford GSB": "斯坦福商学院",
+      "Stanford LEAD Business Program, Graduate School of Business": "斯坦福商学院 LEAD 项目",
+      "latest posts": "最新文章",
+      "selected publications": "精选论文",
+      "No news so far...": "暂无动态",
+      "No posts so far...": "暂无文章",
+      "misc": "杂项",
+      "work": "作品",
+      "videos": "视频",
+      "tech": "技术",
+      "interviews \u0026 life": "访谈与生活",
+      "courses": "课程",
+      "interviews": "求职面试",
+      "stories": "故事",
+      "notes and writing": "笔记与写作",
+      "an archive of posts from this year": "这一年的文章归档",
+      "an archive of posts in this category": "这个分类下的文章归档",
+      "an archive of posts with this tag": "这个标签下的文章归档",
+      "Enjoy Reading This Article?": "喜欢这篇文章吗？",
+      "Here are some more articles you might like to read next:": "接下来还可以读读这些：",
+      "References": "参考文献",
+      "Contact Information": "联系信息",
+      "Name": "姓名",
+      "Professional Title": "职业",
+      "Builder · Video creator": "做东西的人 · 视频创作者",
+      "Professional Summary": "个人简介",
+      "I build things and make videos about technology, AI, and ideas.": "我做东西，也做视频，聊科技、AI 和各种想法。",
+      "Interests": "兴趣",
+      "Technology:": "科技：",
+      "AI, software, video": "AI、软件、视频",
+      "Projects": "项目",
+      "Personal website": "个人网站",
+      "This site, built with Jekyll and al-folio and hosted on GitHub Pages.": "就是这个网站，用 Jekyll 和 al-folio 搭建，托管在 GitHub Pages 上。",
+      "(current)": "（当前页）",
+      "Toggle navigation": "展开或收起菜单",
+      "Search": "搜索",
+      "Open search": "打开搜索",
+      "Change theme": "切换主题",
+      "Change color theme": "切换颜色主题",
+      "Table of contents": "目录",
+      "Blog page navigation": "博客翻页",
+      "Back to top": "回到顶部",
+      "Type to filter": "输入以筛选",
+      "Github username": "GitHub",
+      "Rss icon": "RSS 订阅",
+      "Type to start searching": "输入关键词开始搜索",
+      "to select": "选择",
+      "to navigate": "移动",
+      "to close": "关闭",
+      "move to parent": "返回上级",
+      "Navigation": "导航",
+      "Posts": "文章",
+      "News": "动态",
+      "Socials": "社交账号",
+      "Theme": "主题",
+      "RSS Feed": "RSS 订阅",
+      "Change theme to light": "切换到浅色主题",
+      "Change the theme of the site to Light": "把网站切换为浅色",
+      "Change theme to dark": "切换到深色主题",
+      "Change the theme of the site to Dark": "把网站切换为深色",
+      "Use system default theme": "跟随系统主题",
+      "Change the theme of the site to System Default": "让网站主题跟随系统设置",
+      
+      
+        "Page not found": "页面不存在",
+        "Looks like there has been a mistake. Nothing exists here.": "好像出了点问题，这里什么都没有。",
+        
+      
+        "about": "关于",
+        
+        
+      
+        
+        
+        
+      
+        "contact": "联系我",
+        "questions, ideas, or just hello": "有问题、想法，或者只是打个招呼",
+        
+      
+        "news": "动态",
+        
+        
+      
+        "projects": "项目",
+        "things I have built": "我做过的东西",
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        "computer science basics": "计算机基础单讲",
+        "operating systems, sorting, C pointers and more, one topic per video": "操作系统、排序、C 指针等，一个视频讲一个主题",
+        
+      
+        "LeetCode by topic": "LeetCode 专题精讲",
+        "one topic per video: DP, backtracking, binary search, monotonic stacks": "按专题刷题：动态规划、回溯、二分、单调栈",
+        
+      
+        "mock interviews and job hunting": "模拟面试与求职",
+        "recorded coding and behavioral mock interviews, plus résumé and offer tips": "技术面、行为面的模拟面试录像，以及简历和求职经验",
+        
+      
+        "CSAPP labs, explained": "CSAPP 实验精讲",
+        "the labs from Computer Systems: A Programmer’s Perspective": "《深入理解计算机系统》配套实验讲解",
+        
+      
+        "life as a programmer in the US": "程序员在美国",
+        "vlogs and thoughts on Silicon Valley, layoffs, AI and life abroad": "关于硅谷、裁员、AI 和海外生活的 vlog 与思考",
+        
+      
+        "distributed systems labs (MIT 6.824)": "分布式系统实验精讲（MIT 6.824）",
+        "RPC, primary/backup and Paxos, lab by lab": "从 RPC、主从复制到 Paxos，逐个实验讲解",
+        
+      
+        "applying to grad school abroad": "留学申请",
+        "test scores, personal statements, spoken English and choosing a major": "绩点与语言考试、个人陈述、英语口语和选专业",
+        
+      
+        "database systems labs (CMU 15-445)": "数据库系统实验精讲（CMU 15-445）",
+        "the BusTub projects, from the buffer pool to extendible hashing": "缓冲池、可扩展哈希等项目，逐个讲解",
+        
+      
+        "reading C++ Primer": "精读 C++ Primer",
+        "C++ Primer chapter by chapter, then Effective Modern C++ item by item": "逐章精读 C++ Primer，再逐条讲 Effective Modern C++",
+        
+      
+        "reading Designing Data-Intensive Applications": "精读《数据密集型应用系统设计》",
+        "DDIA in short videos, for system design": "用短视频讲完 DDIA 的核心内容，系统设计必读",
+        
+      
+        "Guo Show: conversations": "郭郭 Show：人物对谈",
+        "long conversations with engineers, designers, lawyers and PhDs": "和工程师、设计师、律师、博士们的长谈",
+        
+      
+        "computer networking labs (Stanford CS 144)": "计算机网络实验精讲（斯坦福 CS 144）",
+        "building a TCP stack, from byte stream to router": "从字节流到路由器，一步步实现 TCP 协议栈",
+        
+      
+        "operating systems labs (MIT 6.S081)": "操作系统实验精讲（MIT 6.S081）",
+        "the xv6 labs: system calls, page tables, copy-on-write, mmap": "xv6 实验：系统调用、页表、写时复制、mmap",
+        
+      
+        "Site Launch": "网站上线",
+        
+        
+      
+        "edit studio": "剪辑工作台",
+        "a local video editor where you review and an AI agent does the cutting": "和 AI 一起剪视频：我审稿、看片，AI 动手剪",
+        
+      
+    },
+    // One-line news items appear in search as a single string holding both languages; split them.
+    news: {
+      
+        
+          
+          
+          
+          "news-launched-my-personal-website-个人网站上线了": { en: "Launched my personal website. 🌱", zh: "个人网站上线了。🌱" },
+        
+      
+    },
+  };
+</script> <script src="/assets/js/i18n.js?v=18387415521ad87c57a4bec5c0ab660b"></script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button id="lang-toggle" type="button" lang="zh-CN" title="切换到中文" aria-label="切换到中文">中文</button> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">contact </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <style>
+  .page-index {
+    display: none;
+  }
+  #experience,
+  #content {
+    scroll-margin-top: 5rem; /* clear the fixed menu */
+  }
+  @media (min-width: 1200px) {
+    .page-index {
+      position: fixed;
+      top: 8rem;
+      left: 1.5rem;
+      display: block;
+      width: 6.75rem;
+    }
+    .page-index a {
+      display: block;
+      padding: 0.35rem 0 0.35rem 0.8rem;
+      border-left: 2px solid var(--global-divider-color);
+      color: var(--global-text-color-light);
+      font-size: 0.95rem;
+      line-height: 1.4;
+      text-decoration: none;
+    }
+    .page-index a:hover,
+    .page-index a[aria-current] {
+      border-left-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+    }
+  }
+</style> <nav class="page-index" aria-label="Page index"> <a href="#top" aria-current="true">about</a> <a href="#experience">experience</a> <a href="#content">content</a> </nav> <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const links = [...document.querySelectorAll(".page-index a")];
+    const update = () => {
+      const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      let current = links[0];
+      links.slice(1).forEach((link) => {
+        const top = document.querySelector(link.hash).getBoundingClientRect().top;
+        if (top < 120) current = link;
+      });
+      if (atEnd && window.scrollY > 0) current = links[links.length - 1];
+      links.forEach((link) => (link === current ? link.setAttribute("aria-current", "true") : link.removeAttribute("aria-current")));
+    };
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Win</span> Guo </h1> <p class="desc"></p> </header> <article> <div class="profile float-right"> </div> <div class="clearfix"> <div class="lang-en"> <p>Builder at Google, passionate about AI, tech, and coding.<br> Big on execution. I turn ideas into reality.<br> Off the clock, I’m into sharp suits, cameras, and heavy lifts.</p> </div> <div class="lang-zh"> <p>在谷歌做工程师，热爱 AI、科技与编程。<br> 行动派，擅长把想法变成现实。<br> 工作之外，痴迷西装、摄影器材和大重量训练。</p> </div> </div> <style>
+  .timeline {
+    --timeline-node: 42px;
+    --timeline-ring: 5px;
+    --timeline-line: 8px;
+    position: relative;
+    list-style: none;
+    margin: 1rem 0 2.5rem;
+    padding: 0;
+  }
+  .timeline li {
+    --stop: var(--stop-color);
+    --main: var(--main-color);
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 0;
+  }
+  /* Brand colours can be too dark to see on the dark background. */
+  html[data-theme="dark"] .timeline li {
+    --stop: color-mix(in srgb, var(--stop-color) 65%, #fff);
+    --main: color-mix(in srgb, var(--main-color) 65%, #fff);
+  }
+  .timeline li:not(.timeline-branch)::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    background: var(--main);
+  }
+  .timeline-fork {
+    position: absolute;
+    overflow: visible;
+    fill: none;
+    stroke: var(--stop);
+    stroke-width: var(--timeline-line);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .timeline-node {
+    position: relative;
+    z-index: 2;
+    flex: none;
+    display: flex;
+    width: var(--timeline-node);
+    height: var(--timeline-node);
+    padding: 8px;
+    border-radius: 50%;
+    background: #fff; /* logos are drawn for a light background, also in dark mode */
+    box-shadow: 0 0 0 var(--timeline-ring) var(--stop);
+  }
+  .timeline-node img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .timeline-where {
+    font-weight: 500;
+    line-height: 1.35;
+  }
+  .timeline-when {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.45;
+    white-space: nowrap;
+  }
+  .timeline-current .timeline-when {
+    color: var(--global-theme-color);
+    font-weight: 500;
+  }
+  @media (min-width: 576px) {
+    .timeline {
+      --main-y: 92px; /* height of the main line */
+      --fork-y: 84px; /* how far a branch drops below it */
+      display: flex;
+      height: calc(var(--main-y) + var(--fork-y) + 90px);
+    }
+    .timeline li {
+      width: calc(var(--span) * 1%);
+      flex-direction: column;
+      height: calc(var(--main-y) + var(--timeline-node));
+      padding-top: calc(var(--main-y) - var(--timeline-node) / 2);
+    }
+    .timeline li::before {
+      top: calc(var(--main-y) - var(--timeline-line) / 2);
+      right: 0;
+      left: 0;
+      height: var(--timeline-line);
+    }
+    .timeline li:first-child::before {
+      border-radius: 4px 0 0 4px;
+    }
+    .timeline li.timeline-end::before {
+      border-radius: 0 4px 4px 0;
+    }
+    .timeline-label {
+      position: absolute;
+      right: 0;
+      bottom: calc(100% - var(--main-y) + 36px);
+      left: 0;
+      text-align: center;
+    }
+    .timeline li.timeline-branch {
+      position: absolute;
+      top: 0;
+      left: calc(var(--from) * 1%);
+      height: 100%;
+      padding-top: calc(var(--main-y) + var(--fork-y) - var(--timeline-node) / 2);
+    }
+    .timeline-branch .timeline-label {
+      top: calc(var(--main-y) + var(--fork-y) + 36px);
+      right: auto;
+      bottom: auto;
+      /* centred under the logo, but at least 60px from the right end of the timeline */
+      left: min(50%, calc((100 - var(--from)) / var(--span) * 100% - 60px));
+      transform: translateX(-50%);
+    }
+    .timeline-fork {
+      top: var(--main-y);
+      left: 0;
+      width: 100%;
+      height: var(--fork-y);
+    }
+    .timeline-fork-phone {
+      display: none;
+    }
+  }
+  @media (max-width: 575.98px) {
+    .timeline {
+      height: 640px;
+    }
+    .timeline li {
+      gap: 1.4rem;
+      height: calc(var(--span) * 1%);
+      padding-left: var(--timeline-ring);
+    }
+    .timeline li::before {
+      top: 0;
+      bottom: 0;
+      left: calc(var(--timeline-ring) + (var(--timeline-node) - var(--timeline-line)) / 2);
+      width: var(--timeline-line);
+    }
+    .timeline li:first-child::before {
+      border-radius: 4px 4px 0 0;
+    }
+    .timeline li.timeline-end::before {
+      border-radius: 0 0 4px 4px;
+    }
+    .timeline li.timeline-branch {
+      position: absolute;
+      top: calc(var(--from) * 1%);
+      padding-left: 67px;
+    }
+    .timeline-fork {
+      top: 0;
+      left: 26px;
+      width: 62px;
+      height: 100%;
+    }
+    .timeline-fork-wide {
+      display: none;
+    }
+  }
+</style> <h2 id="experience">experience</h2> <ol class="timeline"> <li class="" style="--from: 0.0; --span: 38.21; --stop-color: #0b6fb3; --main-color: #0b6fb3" title="East China University of Science and Technology"> <div class="timeline-node"><img src="/assets/img/logos/ecust.png" alt=""></div> <div class="timeline-label"> <div class="timeline-where">ECUST</div> <div class="timeline-when">2016 – 2020</div> </div> </li> <li class="" style="--from: 38.21; --span: 17.89; --stop-color: #012169; --main-color: #012169" title="Duke University"> <div class="timeline-node"><img src="/assets/img/logos/duke.png" alt=""></div> <div class="timeline-label"> <div class="timeline-where">Duke</div> <div class="timeline-when">2020 – 2022</div> </div> </li> <li class="timeline-current timeline-end" style="--from: 56.1; --span: 43.9; --stop-color: #4285f4; --main-color: #4285f4" title="Google"> <div class="timeline-node"><img src="/assets/img/logos/google.png" alt=""></div> <div class="timeline-label"> <div class="timeline-where">Google</div> <div class="timeline-when">2022.06 –</div> </div> </li> <li class=" timeline-branch" style="--from: 87.8; --span: 9.76; --stop-color: #8c1515; --main-color: #4285f4" title="Stanford LEAD Business Program, Graduate School of Business"> <svg class="timeline-fork timeline-fork-wide" viewbox="0 0 100 100" preserveaspectratio="none" aria-hidden="true"><path d="M0 0 L50 100 H100" vector-effect="non-scaling-stroke"></path></svg> <svg class="timeline-fork timeline-fork-phone" viewbox="0 0 100 100" preserveaspectratio="none" aria-hidden="true"><path d="M0 0 L100 50 V100" vector-effect="non-scaling-stroke"></path></svg> <div class="timeline-node"><img src="/assets/img/logos/stanford.png" alt=""></div> <div class="timeline-label"> <div class="timeline-where">Stanford GSB</div> <div class="timeline-when">2025.09 – 2026.08</div> </div> </li> </ol> <style>
+  .post-columns {
+    display: grid;
+    gap: 0 2rem;
+  }
+  @media (min-width: 768px) {
+    .post-columns {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: auto repeat(var(--rows), 1fr); /* same height for every row, so both columns line up */
+    }
+    .post-columns section {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: 1 / -1;
+    }
+    .post-columns .post-column {
+      display: contents;
+    }
+  }
+  .post-columns section > h3 {
+    margin: 1rem 0 0;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    font-size: 1.35rem;
+  }
+  .post-column {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .post-column li {
+    display: flex;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .post-column .post-cover {
+    flex: 0 0 132px;
+  }
+  .post-column img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  .post-column h4 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  .post-column p {
+    margin: 0 0 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+  .post-column .post-meta {
+    margin: 0;
+    color: var(--global-text-color-light);
+    font-size: 0.8rem;
+  }
+</style> <h2 id="content">content</h2> <div class="post-columns" style="--rows: 9"> <section> <h3>tech</h3> <ul class="post-column"> <li> <a class="post-cover" href="/blog/2023/operating-systems/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/operating-systems.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2023/operating-systems/">operating systems labs (MIT 6.S081)</a></h4> <p>the xv6 labs: system calls, page tables, copy-on-write, mmap</p> <p class="post-meta">December 15, 2023</p> </div> </li> <li> <a class="post-cover" href="/blog/2023/networking/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/networking.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2023/networking/">computer networking labs (Stanford CS 144)</a></h4> <p>building a TCP stack, from byte stream to router</p> <p class="post-meta">November 26, 2023</p> </div> </li> <li> <a class="post-cover" href="/blog/2023/ddia/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/ddia.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2023/ddia/">reading Designing Data-Intensive Applications</a></h4> <p>DDIA in short videos, for system design</p> <p class="post-meta">March 06, 2023</p> </div> </li> <li> <a class="post-cover" href="/blog/2023/cpp/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/cpp.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2023/cpp/">reading C++ Primer</a></h4> <p>C++ Primer chapter by chapter, then Effective Modern C++ item by item</p> <p class="post-meta">January 08, 2023</p> </div> </li> <li> <a class="post-cover" href="/blog/2022/database/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/database.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2022/database/">database systems labs (CMU 15-445)</a></h4> <p>the BusTub projects, from the buffer pool to extendible hashing</p> <p class="post-meta">December 05, 2022</p> </div> </li> <li> <a class="post-cover" href="/blog/2022/distributed-systems/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/distributed-systems.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2022/distributed-systems/">distributed systems labs (MIT 6.824)</a></h4> <p>RPC, primary/backup and Paxos, lab by lab</p> <p class="post-meta">February 07, 2022</p> </div> </li> <li> <a class="post-cover" href="/blog/2021/csapp/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/csapp.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2021/csapp/">CSAPP labs, explained</a></h4> <p>the labs from Computer Systems: A Programmer’s Perspective</p> <p class="post-meta">October 31, 2021</p> </div> </li> <li> <a class="post-cover" href="/blog/2020/leetcode/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/leetcode.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2020/leetcode/">LeetCode by topic</a></h4> <p>one topic per video: DP, backtracking, binary search, monotonic stacks</p> <p class="post-meta">September 19, 2020</p> </div> </li> <li> <a class="post-cover" href="/blog/2020/cs-basics/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/cs-basics.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2020/cs-basics/">computer science basics</a></h4> <p>operating systems, sorting, C pointers and more, one topic per video</p> <p class="post-meta">March 14, 2020</p> </div> </li> </ul> </section> <section> <h3>interviews &amp; life</h3> <ul class="post-column"> <li> <a class="post-cover" href="/blog/2023/guo-show/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/guo-show.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2023/guo-show/">Guo Show: conversations</a></h4> <p>long conversations with engineers, designers, lawyers and PhDs</p> <p class="post-meta">September 11, 2023</p> </div> </li> <li> <a class="post-cover" href="/blog/2022/study-abroad/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/study-abroad.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2022/study-abroad/">applying to grad school abroad</a></h4> <p>test scores, personal statements, spoken English and choosing a major</p> <p class="post-meta">May 08, 2022</p> </div> </li> <li> <a class="post-cover" href="/blog/2021/life/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/life.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2021/life/">life as a programmer in the US</a></h4> <p>vlogs and thoughts on Silicon Valley, layoffs, AI and life abroad</p> <p class="post-meta">November 13, 2021</p> </div> </li> <li> <a class="post-cover" href="/blog/2021/interviews/" tabindex="-1" aria-hidden="true"><img src="/assets/video-covers/interviews.webp" loading="lazy" alt=""></a> <div> <h4><a class="post-title" href="/blog/2021/interviews/">mock interviews and job hunting</a></h4> <p>recorded coding and behavioral mock interviews, plus résumé and offer tips</p> <p class="post-meta">January 18, 2021</p> </div> </li> </ul> </section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Win Guo. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> </body> </html>
