@@ -2,26 +2,26 @@
 playlist: https://space.bilibili.com/479038960/lists/1960629?type=season
 start: BV1Gg4y117eV
 videos:
-  - { id: BV1Gg4y117eV, date: 2023-12-15, seconds: 137, cover: f18f5672b9c8, title: "00 项目介绍" }
-  - { id: BV17e411k7QU, date: 2023-12-15, seconds: 360, cover: f18f5672b9c8, title: "01 util sleep pingpong xargs实现" }
-  - { id: BV1W64y1V7Fx, date: 2023-12-15, seconds: 371, cover: f18f5672b9c8, title: "02 utils primes实现" }
-  - { id: BV1dg4y117fF, date: 2024-01-21, seconds: 318, cover: f18f5672b9c8, title: "03 lab 2 OS结构精讲" }
-  - { id: BV1pe411n7D7, date: 2024-01-21, seconds: 300, cover: f18f5672b9c8, title: "04 lab 2 进程结构剖析" }
-  - { id: BV1xC4y1r73C, date: 2024-01-21, seconds: 442, cover: f18f5672b9c8, title: "05 lab 2 trace 实现" }
-  - { id: BV1DQ4y1F7R1, date: 2024-01-21, seconds: 629, cover: f18f5672b9c8, title: "06 lab 2 sysinfo 实现" }
-  - { id: BV1e5411y7Sq, date: 2024-01-25, seconds: 447, cover: f18f5672b9c8, title: "07 lab 3 页表简介" }
-  - { id: BV1PZ4y1n7ov, date: 2024-01-25, seconds: 64, cover: f18f5672b9c8, title: "08 lab 3 地址映射" }
-  - { id: BV145411y7X4, date: 2024-01-25, seconds: 511, cover: f18f5672b9c8, title: "09 lab 3 指针本质剖析" }
-  - { id: BV1fC4y1r7yY, date: 2024-01-25, seconds: 839, cover: f18f5672b9c8, title: "10 lab 3 usyscall 实现" }
-  - { id: BV1DQ4y1F77n, date: 2024-01-25, seconds: 232, cover: f18f5672b9c8, title: "11 lab 3 Print table实现" }
-  - { id: BV1DN4y1J7oE, date: 2024-01-26, seconds: 952, cover: f18f5672b9c8, title: "12 lab 2 pagetable access实现" }
-  - { id: BV1KC411r7P4, date: 2024-02-03, seconds: 371, cover: f18f5672b9c8, title: "13 lab 4 backtrace" }
-  - { id: BV1d6421G7i8, date: 2024-02-03, seconds: 708, cover: f18f5672b9c8, title: "14 lab 4 alarm (1)" }
-  - { id: BV1UH4y1e7GK, date: 2024-02-03, seconds: 623, cover: f18f5672b9c8, title: "15 lab 4 alarm (2)" }
-  - { id: BV1fA4m1V71d, date: 2024-02-05, seconds: 515, cover: f18f5672b9c8, title: "16 lab 5 cow 讲解" }
-  - { id: BV1bZ421U75W, date: 2024-02-05, seconds: 459, cover: f18f5672b9c8, title: "17 lab 6 uthread" }
-  - { id: BV1AA4m157Kt, date: 2024-02-05, seconds: 236, cover: f18f5672b9c8, title: "18 lab 6 using threads" }
-  - { id: BV1FF4m1M7zV, date: 2024-02-05, seconds: 401, cover: f18f5672b9c8, title: "19 lab 6 barrier" }
-  - { id: BV1Au4m1N7e7, date: 2024-02-19, seconds: 601, cover: f18f5672b9c8, title: "21 lab 8 bigfile" }
-  - { id: BV1wC411t735, date: 2024-02-20, seconds: 405, cover: f18f5672b9c8, title: "22 lab 8 fs symlink" }
-  - { id: BV1yx4y1C7Jd, date: 2024-02-20, seconds: 685, cover: f18f5672b9c8, title: "23 lab 9 mmap" }
+  - { id: BV1Gg4y117eV, aid: 834799308, cids: [1367416960], date: 2023-12-15, seconds: 137, cover: f18f5672b9c8, title: "00 项目介绍" }
+  - { id: BV17e411k7QU, aid: 237252484, cids: [1367416967], date: 2023-12-15, seconds: 360, cover: f18f5672b9c8, title: "01 util sleep pingpong xargs实现" }
+  - { id: BV1W64y1V7Fx, aid: 579760118, cids: [1367416881], date: 2023-12-15, seconds: 371, cover: f18f5672b9c8, title: "02 utils primes实现" }
+  - { id: BV1dg4y117fF, aid: 836516793, cids: [1413720183], date: 2024-01-21, seconds: 318, cover: f18f5672b9c8, title: "03 lab 2 OS结构精讲" }
+  - { id: BV1pe411n7D7, aid: 241587112, cids: [1413720184], date: 2024-01-21, seconds: 300, cover: f18f5672b9c8, title: "04 lab 2 进程结构剖析" }
+  - { id: BV1xC4y1r73C, aid: 794092983, cids: [1413720191], date: 2024-01-21, seconds: 442, cover: f18f5672b9c8, title: "05 lab 2 trace 实现" }
+  - { id: BV1DQ4y1F7R1, aid: 709102665, cids: [1413728534], date: 2024-01-21, seconds: 629, cover: f18f5672b9c8, title: "06 lab 2 sysinfo 实现" }
+  - { id: BV1e5411y7Sq, aid: 454172059, cids: [1418618220], date: 2024-01-25, seconds: 447, cover: f18f5672b9c8, title: "07 lab 3 页表简介" }
+  - { id: BV1PZ4y1n7ov, aid: 369215475, cids: [1418618226], date: 2024-01-25, seconds: 64, cover: f18f5672b9c8, title: "08 lab 3 地址映射" }
+  - { id: BV145411y7X4, aid: 454146355, cids: [1418618180], date: 2024-01-25, seconds: 511, cover: f18f5672b9c8, title: "09 lab 3 指针本质剖析" }
+  - { id: BV1fC4y1r7yY, aid: 794171897, cids: [1418618234], date: 2024-01-25, seconds: 839, cover: f18f5672b9c8, title: "10 lab 3 usyscall 实现" }
+  - { id: BV1DQ4y1F77n, aid: 709129353, cids: [1418618240], date: 2024-01-25, seconds: 232, cover: f18f5672b9c8, title: "11 lab 3 Print table实现" }
+  - { id: BV1DN4y1J7oE, aid: 879373007, cids: [1419723763], date: 2024-01-26, seconds: 952, cover: f18f5672b9c8, title: "12 lab 2 pagetable access实现" }
+  - { id: BV1KC411r7P4, aid: 1950003041, cids: [1428641749], date: 2024-02-03, seconds: 371, cover: f18f5672b9c8, title: "13 lab 4 backtrace" }
+  - { id: BV1d6421G7i8, aid: 1400078152, cids: [1428641819], date: 2024-02-03, seconds: 708, cover: f18f5672b9c8, title: "14 lab 4 alarm (1)" }
+  - { id: BV1UH4y1e7GK, aid: 1050054121, cids: [1428641904], date: 2024-02-03, seconds: 623, cover: f18f5672b9c8, title: "15 lab 4 alarm (2)" }
+  - { id: BV1fA4m1V71d, aid: 1100315249, cids: [1430440020], date: 2024-02-05, seconds: 515, cover: f18f5672b9c8, title: "16 lab 5 cow 讲解" }
+  - { id: BV1bZ421U75W, aid: 1150404208, cids: [1430440103], date: 2024-02-05, seconds: 459, cover: f18f5672b9c8, title: "17 lab 6 uthread" }
+  - { id: BV1AA4m157Kt, aid: 1100295768, cids: [1430440024], date: 2024-02-05, seconds: 236, cover: f18f5672b9c8, title: "18 lab 6 using threads" }
+  - { id: BV1FF4m1M7zV, aid: 1200427762, cids: [1430440027], date: 2024-02-05, seconds: 401, cover: f18f5672b9c8, title: "19 lab 6 barrier" }
+  - { id: BV1Au4m1N7e7, aid: 1300686676, cids: [1442644532], date: 2024-02-19, seconds: 601, cover: f18f5672b9c8, title: "21 lab 8 bigfile" }
+  - { id: BV1wC411t735, aid: 1950593143, cids: [1442644364], date: 2024-02-20, seconds: 405, cover: f18f5672b9c8, title: "22 lab 8 fs symlink" }
+  - { id: BV1yx4y1C7Jd, aid: 1000620747, cids: [1442644446], date: 2024-02-20, seconds: 685, cover: f18f5672b9c8, title: "23 lab 9 mmap" }

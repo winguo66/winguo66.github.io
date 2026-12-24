@@ -31,7 +31,11 @@ document.querySelectorAll(".video-series").forEach((series) => {
     const row = rows.find((item) => item.dataset.bvid === id);
     const frame = document.createElement("iframe");
     // Same address as Bilibili's own embed code (Share > Embed code); autoplay because the visitor just pressed play.
-    frame.src = `https://player.bilibili.com/player.html?isOutside=true&bvid=${id}&p=${part}&autoplay=1`;
+    // aid and cid are required on phones: without them the mobile player asks Bilibili's API for them, is refused
+    // (HTTP 412) and plays an "unable to play" clip instead.
+    const cid = (row.dataset.cids || "").split(",")[part - 1];
+    const numbers = row.dataset.aid && cid ? `&aid=${row.dataset.aid}&cid=${cid}` : "";
+    frame.src = `https://player.bilibili.com/player.html?isOutside=true&bvid=${id}${numbers}&p=${part}&autoplay=1`;
     frame.title = row.querySelector(".vs-title").textContent;
     frame.allow = "autoplay; fullscreen";
     frame.allowFullscreen = true;

@@ -2,12 +2,12 @@
 playlist: https://space.bilibili.com/479038960/lists/1907512?type=season
 start: BV1hb4y1T73W
 videos:
-  - { id: BV1hb4y1T73W, date: 2023-11-26, seconds: 239, cover: 4c67ae95d42c, title: "0 环境搭建" }
-  - { id: BV1bb4y1T7XV, date: 2023-11-26, seconds: 482, cover: 890535f767ba, title: "1 p0 字节流实现" }
-  - { id: BV15c411Q7k8, date: 2023-11-26, seconds: 639, cover: 2dbd9125d012, title: "2 p1 组装者实现" }
-  - { id: BV1Be411C7Mj, date: 2023-12-08, seconds: 573, cover: 4c2338425e71, title: "3 p2 实验介绍" }
-  - { id: BV1vb4y1L7jA, date: 2023-12-08, seconds: 507, cover: 4c2338425e71, title: "4 p2 unwrap 精讲" }
-  - { id: BV1MN411578f, date: 2023-12-08, seconds: 307, cover: 4c2338425e71, title: "5 p2 p3 接收器和发送器实现" }
-  - { id: BV1Ec411U7PN, date: 2023-12-11, seconds: 277, cover: 4c2338425e71, title: "6 p4 ARP基本介绍" }
-  - { id: BV1eg4y1Z7XM, date: 2023-12-11, seconds: 358, cover: 4c2338425e71, title: "7 p4 具体方法实现" }
-  - { id: BV1hj411s7Lk, date: 2023-12-12, seconds: 323, cover: 4c2338425e71, title: "8 p5 构建路由表" }
+  - { id: BV1hb4y1T73W, aid: 621378014, cids: [1344363783], date: 2023-11-26, seconds: 239, cover: 4c67ae95d42c, title: "0 环境搭建" }
+  - { id: BV1bb4y1T7XV, aid: 621375256, cids: [1344363972], date: 2023-11-26, seconds: 482, cover: 890535f767ba, title: "1 p0 字节流实现" }
+  - { id: BV15c411Q7k8, aid: 278999012, cids: [1344368988], date: 2023-11-26, seconds: 639, cover: 2dbd9125d012, title: "2 p1 组装者实现" }
+  - { id: BV1Be411C7Mj, aid: 236983919, cids: [1358358953], date: 2023-12-08, seconds: 573, cover: 4c2338425e71, title: "3 p2 实验介绍" }
+  - { id: BV1vb4y1L7jA, aid: 621901624, cids: [1358358954], date: 2023-12-08, seconds: 507, cover: 4c2338425e71, title: "4 p2 unwrap 精讲" }
+  - { id: BV1MN411578f, aid: 494458032, cids: [1358359093], date: 2023-12-08, seconds: 307, cover: 4c2338425e71, title: "5 p2 p3 接收器和发送器实现" }
+  - { id: BV1Ec411U7PN, aid: 279505926, cids: [1362382722], date: 2023-12-11, seconds: 277, cover: 4c2338425e71, title: "6 p4 ARP基本介绍" }
+  - { id: BV1eg4y1Z7XM, aid: 834623265, cids: [1362382493], date: 2023-12-11, seconds: 358, cover: 4c2338425e71, title: "7 p4 具体方法实现" }
+  - { id: BV1hj411s7Lk, aid: 452110172, cids: [1363644557], date: 2023-12-12, seconds: 323, cover: 4c2338425e71, title: "8 p5 构建路由表" }

@@ -2,19 +2,19 @@
 playlist: https://space.bilibili.com/479038960/lists/1708349?type=season
 start: BV18u4y1k7Ed
 videos:
-  - { id: BV18u4y1k7Ed, date: 2023-09-11, seconds: 1743, cover: 02104feed27a, title: "北大天坑专业毕业，我选择到谷歌当码农" }
-  - { id: BV1fB4y1f7AF, date: 2023-10-05, seconds: 1266, cover: edf99a9a66d2, title: "从孟买到硅谷，计算机改变我的命运" }
-  - { id: BV1194y187rH, date: 2023-10-15, seconds: 2306, cover: 7fb4f2745acf, title: "美国地狱难度找工作，我却拿到脸书校招offer" }
-  - { id: BV19c41197aJ, date: 2023-11-06, seconds: 1627, cover: 58a0a0f1734f, title: "互联网老油条，在内卷中学会和解" }
-  - { id: BV1iw411b7gJ, date: 2023-12-09, seconds: 2244, cover: 82ea23687193, title: "从大厂程序员到顶尖房地产经纪人，我的职业转变" }
-  - { id: BV1kr421p7dK, date: 2024-02-24, seconds: 1354, cover: 02343328f1eb, title: "曾经重度抑郁 后战胜自我 现斯坦福博士 苹果年薪百万" }
-  - { id: BV1Si421Z7Kj, date: 2024-03-09, seconds: 1520, cover: 925271c25e81, title: "在美六年｜那些她希望留学前懂的道理" }
-  - { id: BV1wZ421t7rn, date: 2024-03-23, seconds: 1509, cover: dcf70ee7cbbf, title: "对话律师｜AI影响下的学习力" }
-  - { id: BV1ds421N7mp, date: 2024-05-01, seconds: 911, cover: b1ab35cc54b2, title: "密歇根本科毕业，上岸硅谷工程师" }
-  - { id: BV1hH4y1u7QG, date: 2024-05-19, seconds: 1425, cover: fb132f4a2cd8, title: "印度小伙转战美国，目标35岁挣200万美元" }
-  - { id: BV1Sf421X78C, date: 2024-06-15, seconds: 907, cover: daba40569b76, title: "华裔小伙热心公益 最终竟拿到名校全额奖学金" }
-  - { id: BV1pM4m117ox, date: 2024-08-10, seconds: 2923, cover: 7069ea0ea01b, title: "热爱与热门，选择自己热爱的真的是一意孤行吗" }
-  - { id: BV17jHDeDEmt, date: 2024-09-06, seconds: 1908, cover: 055a30851f8c, title: "#14 从机械到德语 只要不放弃都是在进步" }
-  - { id: BV1PQtUe6Eig, date: 2024-09-22, seconds: 1510, cover: adba1623effd, title: "苹果设计师｜像设计iphone一样设计房子" }
-  - { id: BV1azxferEBG, date: 2024-10-04, seconds: 1725, cover: 28b0cf959ba1, title: "加拿大变印拿大？现在是否还值得去加拿大留学" }
-  - { id: BV1zXPNe2En3, date: 2025-02-22, seconds: 903, cover: 15442e740871, title: "中科大美国博士｜六年读博教会我的道理" }
+  - { id: BV18u4y1k7Ed, aid: 915785325, cids: [1263597934], date: 2023-09-11, seconds: 1743, cover: 02104feed27a, title: "北大天坑专业毕业，我选择到谷歌当码农" }
+  - { id: BV1fB4y1f7AF, aid: 576834449, cids: [1289348861], date: 2023-10-05, seconds: 1266, cover: edf99a9a66d2, title: "从孟买到硅谷，计算机改变我的命运" }
+  - { id: BV1194y187rH, aid: 364634278, cids: [1299654021], date: 2023-10-15, seconds: 2306, cover: 7fb4f2745acf, title: "美国地狱难度找工作，我却拿到脸书校招offer" }
+  - { id: BV19c41197aJ, aid: 280560706, cids: [1322940691], date: 2023-11-06, seconds: 1627, cover: 58a0a0f1734f, title: "互联网老油条，在内卷中学会和解" }
+  - { id: BV1iw411b7gJ, aid: 324391192, cids: [1358578750], date: 2023-12-09, seconds: 2244, cover: 82ea23687193, title: "从大厂程序员到顶尖房地产经纪人，我的职业转变" }
+  - { id: BV1kr421p7dK, aid: 1401205581, cids: [1449406731], date: 2024-02-24, seconds: 1354, cover: 02343328f1eb, title: "曾经重度抑郁 后战胜自我 现斯坦福博士 苹果年薪百万" }
+  - { id: BV1Si421Z7Kj, aid: 1451451495, cids: [1458527457], date: 2024-03-09, seconds: 1520, cover: 925271c25e81, title: "在美六年｜那些她希望留学前懂的道理" }
+  - { id: BV1wZ421t7rn, aid: 1152181023, cids: [1479025940], date: 2024-03-23, seconds: 1509, cover: dcf70ee7cbbf, title: "对话律师｜AI影响下的学习力" }
+  - { id: BV1ds421N7mp, aid: 1853913049, cids: [1523924626], date: 2024-05-01, seconds: 911, cover: b1ab35cc54b2, title: "密歇根本科毕业，上岸硅谷工程师" }
+  - { id: BV1hH4y1u7QG, aid: 1054751339, cids: [1550841859], date: 2024-05-19, seconds: 1425, cover: fb132f4a2cd8, title: "印度小伙转战美国，目标35岁挣200万美元" }
+  - { id: BV1Sf421X78C, aid: 1205560959, cids: [1582519951], date: 2024-06-15, seconds: 907, cover: daba40569b76, title: "华裔小伙热心公益 最终竟拿到名校全额奖学金" }
+  - { id: BV1pM4m117ox, aid: 1306482076, cids: [1644220163], date: 2024-08-10, seconds: 2923, cover: 7069ea0ea01b, title: "热爱与热门，选择自己热爱的真的是一意孤行吗" }
+  - { id: BV17jHDeDEmt, aid: 113088703562536, cids: [25757680372], date: 2024-09-06, seconds: 1908, cover: 055a30851f8c, title: "#14 从机械到德语 只要不放弃都是在进步" }
+  - { id: BV1PQtUe6Eig, aid: 113179317247931, cids: [25956125556], date: 2024-09-22, seconds: 1510, cover: adba1623effd, title: "苹果设计师｜像设计iphone一样设计房子" }
+  - { id: BV1azxferEBG, aid: 113246879093521, cids: [26132219797], date: 2024-10-04, seconds: 1725, cover: 28b0cf959ba1, title: "加拿大变印拿大？现在是否还值得去加拿大留学" }
+  - { id: BV1zXPNe2En3, aid: 114045675900952, cids: [28516418549], date: 2025-02-22, seconds: 903, cover: 15442e740871, title: "中科大美国博士｜六年读博教会我的道理" }

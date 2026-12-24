@@ -2,11 +2,11 @@
 # "parts" is for videos with several parts (分 P) on Bilibili.
 start: BV183411k7VM
 videos:
-  - { id: BV183411k7VM, date: 2021-10-31, seconds: 5321, cover: 36a9cafbccde, parts: 12, title: "【深入理解计算机系统 实验1】datalab + 环境搭建 data lab" }
-  - { id: BV1vu411o7QP, date: 2021-11-05, seconds: 6703, cover: 06488ecb96a4, parts: 12, title: "【深入理解计算机系统 实验2】bomb lab 炸弹实验 CMU bomblab" }
-  - { id: BV1PF411Y7NM, date: 2021-11-09, seconds: 871, cover: 4b5c9b4a4898, parts: 3, title: "【深入理解计算机系统 实验3】cache lab 缓存实现 CMU cachelab" }
-  - { id: BV1EF411h791, date: 2021-11-16, seconds: 4650, cover: d92e53d9c05d, parts: 12, title: "【深入理解计算机系统 实验4】Shell Lab 实现 CMU 详细讲解 shelllab" }
-  - { id: BV1fT4y1f7gm, date: 2021-12-30, seconds: 2688, cover: 1ac05a7f1d63, parts: 5, title: "【UNIX IO 精讲】速读 CSAPP第10章&代码实现" }
-  - { id: BV1dY411h7Pu, date: 2022-01-04, seconds: 5358, cover: 6a6347f3c1d4, parts: 6, title: "【UNIX 网络编程】速读CSAPP第11章 & Socket编程精讲" }
-  - { id: BV1Hi4y1R7q3, date: 2022-01-07, seconds: 5876, cover: d681015da276, parts: 8, title: "【UNIX 并发精讲】速读 CSAPP第12章&代码实现" }
-  - { id: BV1zL4y1t7QM, date: 2022-01-08, seconds: 3925, cover: 4ef384ee38d1, parts: 6, title: "【深入理解计算机系统 实验5】Proxy Lab 实现 CMU 详细讲解 proxylab" }
+  - { id: BV183411k7VM, aid: 421418493, cids: [434134724, 434134983, 434135285, 434135591, 434135721, 434135915, 434136015, 434136401, 434136765, 434137043, 434137879, 434161421], date: 2021-10-31, seconds: 5321, cover: 36a9cafbccde, parts: 12, title: "【深入理解计算机系统 实验1】datalab + 环境搭建 data lab" }
+  - { id: BV1vu411o7QP, aid: 506395539, cids: [435413004, 435413090, 435413123, 435413443, 435413500, 435413575, 435413742, 435413828, 435413880, 435413934, 435413988, 435414025], date: 2021-11-05, seconds: 6703, cover: 06488ecb96a4, parts: 12, title: "【深入理解计算机系统 实验2】bomb lab 炸弹实验 CMU bomblab" }
+  - { id: BV1PF411Y7NM, aid: 294051681, cids: [438961956, 438961987, 438962017], date: 2021-11-09, seconds: 871, cover: 4b5c9b4a4898, parts: 3, title: "【深入理解计算机系统 实验3】cache lab 缓存实现 CMU cachelab" }
+  - { id: BV1EF411h791, aid: 294203127, cids: [443592189, 443592293, 443592595, 443592906, 443592950, 443593094, 443593302, 443593409, 443593599, 443593689, 443593823, 443594703], date: 2021-11-16, seconds: 4650, cover: d92e53d9c05d, parts: 12, title: "【深入理解计算机系统 实验4】Shell Lab 实现 CMU 详细讲解 shelllab" }
+  - { id: BV1fT4y1f7gm, aid: 935136757, cids: [469347673, 469348292, 469348721, 469348930, 469349040], date: 2021-12-30, seconds: 2688, cover: 1ac05a7f1d63, parts: 5, title: "【UNIX IO 精讲】速读 CSAPP第10章&代码实现" }
+  - { id: BV1dY411h7Pu, aid: 252747490, cids: [470105650, 470105674, 470105729, 470105819, 470105865, 470106305], date: 2022-01-04, seconds: 5358, cover: 6a6347f3c1d4, parts: 6, title: "【UNIX 网络编程】速读CSAPP第11章 & Socket编程精讲" }
+  - { id: BV1Hi4y1R7q3, aid: 550125092, cids: [472063045, 472063247, 472063921, 472064648, 472065459, 472065976, 472066350, 472066943], date: 2022-01-07, seconds: 5876, cover: d681015da276, parts: 8, title: "【UNIX 并发精讲】速读 CSAPP第12章&代码实现" }
+  - { id: BV1zL4y1t7QM, aid: 850404583, cids: [476301931, 476302189, 476302779, 476303088, 476304194, 476306290], date: 2022-01-08, seconds: 3925, cover: 4ef384ee38d1, parts: 6, title: "【深入理解计算机系统 实验5】Proxy Lab 实现 CMU 详细讲解 proxylab" }

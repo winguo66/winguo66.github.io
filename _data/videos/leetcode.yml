@@ -2,27 +2,27 @@
 # "parts" is for videos with several parts (分 P) on Bilibili.
 start: BV1Wp4y1Y7oe
 videos:
-  - { id: BV15A411J7E6, date: 2020-09-19, seconds: 670, cover: cdc0acbd54a0, title: "DP 股票买卖系列 状态转移 leetcode 188 123 122 121 714 309" }
-  - { id: BV15K4y1Y7Gz, date: 2020-09-26, seconds: 596, cover: a764e47291b1, title: "二叉树的前中后序非递归遍历 leetcode 94 144 145" }
-  - { id: BV1vz4y1Z7oM, date: 2020-09-26, seconds: 2004, cover: 778d990d354c, title: "动态规划-归纳框架-题型分类求解" }
-  - { id: BV1Wp4y1Y7oe, date: 2020-09-29, seconds: 1202, cover: bde05631a081, title: "前300题树的解题框架" }
-  - { id: BV1di4y1E7wG, date: 2020-10-05, seconds: 1979, cover: 8f413d844176, title: "回溯专题" }
-  - { id: BV1ia411A7vh, date: 2020-10-23, seconds: 892, cover: 42cd5df1f5b8, title: "广度遍历BFS" }
-  - { id: BV1Xv41147ZT, date: 2020-12-28, seconds: 239, cover: bdeee083387c, title: "多数求和 leetcode 15 16 18" }
-  - { id: BV1sK411u7ZY, date: 2021-01-16, seconds: 1048, cover: 2501b769a9c8, title: "打家劫舍 leetcode 198 213 337" }
-  - { id: BV1DT4y1N7RS, date: 2021-01-17, seconds: 2212, cover: fa8738cf13e1, title: "背包问题详细解答 416 474 322 518 494" }
-  - { id: BV1Hh411y7s4, date: 2021-01-18, seconds: 184, cover: caa2a51e3d25, title: "剑指Offer 51 数组中的逆序对" }
-  - { id: BV1pp4y1W7eZ, date: 2021-01-24, seconds: 1277, cover: 24863f19cc38, parts: 2, title: "详细剖析二分查找 leetcode 33 81 367 Search in Rotated Sorted Array" }
-  - { id: BV1Ty4y127Wa, date: 2021-01-31, seconds: 1142, cover: e1b7f2520dd3, title: "数据流处理 leetcode 239 295 480" }
-  - { id: BV12z4y1m7zx, date: 2021-02-03, seconds: 992, cover: f802f129f019, title: "记忆化递归与动态规划 leetcode 486 Predict the Winner" }
-  - { id: BV1eX4y157jr, date: 2021-02-17, seconds: 534, cover: 19234fdbf8ec, title: "并查集的典型应用 leetcode 547 Number of Provinces" }
-  - { id: BV1c5411E7LE, date: 2021-02-19, seconds: 632, cover: 425594a993d3, title: "二叉树结合全局变量 leetcode 124 549" }
-  - { id: BV1EK4y1D7gT, date: 2021-03-02, seconds: 748, cover: 91ef29ce3396, title: "线段树的典型应用 leetcode 307 Range Sum Query - Mutable" }
-  - { id: BV1d5411N7QZ, date: 2021-03-05, seconds: 373, cover: 6730a73c64fb, title: "一次遍历矩阵 leetcode 302 419" }
-  - { id: BV1Bz4y117Fr, date: 2021-03-11, seconds: 1847, cover: 75a512dfac26, parts: 3, title: "快速选择 优化时间复杂度 leetcode 215 324 347" }
-  - { id: BV1MA411T7YR, date: 2021-03-13, seconds: 3252, cover: 7f65368da376, parts: 6, title: "单调栈 让你刷题不单调 leetcode 402 321 316 42 84" }
-  - { id: BV1pA411T7mD, date: 2021-03-18, seconds: 847, cover: ae11df6d9b8e, parts: 3, title: "容器遍历并发问题 leetcode 332 356" }
-  - { id: BV1bX4y1G77Z, date: 2021-04-03, seconds: 898, cover: cc151f378c17, parts: 2, title: "快速幂的应用 leecode 50 372" }
-  - { id: BV1oV411n7ra, date: 2021-04-19, seconds: 1389, cover: b85b4a83d988, parts: 2, title: "正则表达式详细剖析 leetcode 10 44 regular expression matching" }
-  - { id: BV1LV411H7Au, date: 2021-04-20, seconds: 632, cover: 90e3e545153f, title: "树的序列与反序列化 leetcode 297 449" }
-  - { id: BV1Nb4y1z7hG, date: 2021-08-07, seconds: 1024, cover: f3d954f00644, parts: 2, title: "计算器 leetcode 224 227 772" }
+  - { id: BV15A411J7E6, aid: 329654656, cids: [236770338], date: 2020-09-19, seconds: 670, cover: cdc0acbd54a0, title: "DP 股票买卖系列 状态转移 leetcode 188 123 122 121 714 309" }
+  - { id: BV15K4y1Y7Gz, aid: 884718925, cids: [239257008], date: 2020-09-26, seconds: 596, cover: a764e47291b1, title: "二叉树的前中后序非递归遍历 leetcode 94 144 145" }
+  - { id: BV1vz4y1Z7oM, aid: 584735517, cids: [239298135], date: 2020-09-26, seconds: 2004, cover: 778d990d354c, title: "动态规划-归纳框架-题型分类求解" }
+  - { id: BV1Wp4y1Y7oe, aid: 969870920, cids: [240143904], date: 2020-09-29, seconds: 1202, cover: bde05631a081, title: "前300题树的解题框架" }
+  - { id: BV1di4y1E7wG, aid: 542352803, cids: [242538053], date: 2020-10-05, seconds: 1979, cover: 8f413d844176, title: "回溯专题" }
+  - { id: BV1ia411A7vh, aid: 202546429, cids: [248675413], date: 2020-10-23, seconds: 892, cover: 42cd5df1f5b8, title: "广度遍历BFS" }
+  - { id: BV1Xv41147ZT, aid: 245785800, cids: [272108291], date: 2020-12-28, seconds: 239, cover: bdeee083387c, title: "多数求和 leetcode 15 16 18" }
+  - { id: BV1sK411u7ZY, aid: 501184035, cids: [283287338], date: 2021-01-16, seconds: 1048, cover: 2501b769a9c8, title: "打家劫舍 leetcode 198 213 337" }
+  - { id: BV1DT4y1N7RS, aid: 928669045, cids: [283733493], date: 2021-01-17, seconds: 2212, cover: fa8738cf13e1, title: "背包问题详细解答 416 474 322 518 494" }
+  - { id: BV1Hh411y7s4, aid: 203699149, cids: [283933596], date: 2021-01-18, seconds: 184, cover: caa2a51e3d25, title: "剑指Offer 51 数组中的逆序对" }
+  - { id: BV1pp4y1W7eZ, aid: 971254265, cids: [286706478, 314445782], date: 2021-01-24, seconds: 1277, cover: 24863f19cc38, parts: 2, title: "详细剖析二分查找 leetcode 33 81 367 Search in Rotated Sorted Array" }
+  - { id: BV1Ty4y127Wa, aid: 798950322, cids: [290585372], date: 2021-01-31, seconds: 1142, cover: e1b7f2520dd3, title: "数据流处理 leetcode 239 295 480" }
+  - { id: BV12z4y1m7zx, aid: 586453538, cids: [291842919], date: 2021-02-03, seconds: 992, cover: f802f129f019, title: "记忆化递归与动态规划 leetcode 486 Predict the Winner" }
+  - { id: BV1eX4y157jr, aid: 714182135, cids: [298687807], date: 2021-02-17, seconds: 534, cover: 19234fdbf8ec, title: "并查集的典型应用 leetcode 547 Number of Provinces" }
+  - { id: BV1c5411E7LE, aid: 459176855, cids: [299075020], date: 2021-02-19, seconds: 632, cover: 425594a993d3, title: "二叉树结合全局变量 leetcode 124 549" }
+  - { id: BV1EK4y1D7gT, aid: 929468128, cids: [304746002], date: 2021-03-02, seconds: 748, cover: 91ef29ce3396, title: "线段树的典型应用 leetcode 307 Range Sum Query - Mutable" }
+  - { id: BV1d5411N7QZ, aid: 459411223, cids: [306400973], date: 2021-03-05, seconds: 373, cover: 6730a73c64fb, title: "一次遍历矩阵 leetcode 302 419" }
+  - { id: BV1Bz4y117Fr, aid: 587084839, cids: [308867279, 308872594, 310955421], date: 2021-03-11, seconds: 1847, cover: 75a512dfac26, parts: 3, title: "快速选择 优化时间复杂度 leetcode 215 324 347" }
+  - { id: BV1MA411T7YR, aid: 332016390, cids: [309222081, 309225964, 309226645, 309226688, 309228401, 309228622], date: 2021-03-13, seconds: 3252, cover: 7f65368da376, parts: 6, title: "单调栈 让你刷题不单调 leetcode 402 321 316 42 84" }
+  - { id: BV1pA411T7mD, aid: 332099110, cids: [310018256, 310018464, 312812472], date: 2021-03-18, seconds: 847, cover: ae11df6d9b8e, parts: 3, title: "容器遍历并发问题 leetcode 332 356" }
+  - { id: BV1bX4y1G77Z, aid: 714852265, cids: [315017721, 315024790], date: 2021-04-03, seconds: 898, cover: cc151f378c17, parts: 2, title: "快速幂的应用 leecode 50 372" }
+  - { id: BV1oV411n7ra, aid: 417465600, cids: [320555350, 320555904], date: 2021-04-19, seconds: 1389, cover: b85b4a83d988, parts: 2, title: "正则表达式详细剖析 leetcode 10 44 regular expression matching" }
+  - { id: BV1LV411H7Au, aid: 417554736, cids: [324784273], date: 2021-04-20, seconds: 632, cover: 90e3e545153f, title: "树的序列与反序列化 leetcode 297 449" }
+  - { id: BV1Nb4y1z7hG, aid: 632059719, cids: [380670862, 381758395], date: 2021-08-07, seconds: 1024, cover: f3d954f00644, parts: 2, title: "计算器 leetcode 224 227 772" }

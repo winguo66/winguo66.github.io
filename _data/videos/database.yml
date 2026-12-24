@@ -2,14 +2,14 @@
 playlist: https://space.bilibili.com/479038960/lists/888069?type=season
 start: BV1QD4y1Y7PV
 videos:
-  - { id: BV1QD4y1Y7PV, date: 2022-12-05, seconds: 87, cover: 1ee1660a990c, title: "00 整体介绍" }
-  - { id: BV11G4y1g7Nx, date: 2022-12-05, seconds: 413, cover: 1ee1660a990c, title: "01 环境搭建" }
-  - { id: BV1UD4y1Y73H, date: 2022-12-05, seconds: 301, cover: 7bf14a72e22a, title: "02 p0 c++primer" }
-  - { id: BV1ke411P7E4, date: 2022-12-11, seconds: 159, cover: 7bf14a72e22a, title: "03 project 1项目介绍" }
-  - { id: BV1H8411V7Qm, date: 2022-12-11, seconds: 381, cover: 7bf14a72e22a, title: "04 数据库页Page介绍" }
-  - { id: BV1zv4y1X7z3, date: 2022-12-11, seconds: 515, cover: 7bf14a72e22a, title: "05 LRU的作用和实现" }
-  - { id: BV1dM411m7DP, date: 2022-12-11, seconds: 504, cover: 7bf14a72e22a, title: "06 数据库缓冲池精讲" }
-  - { id: BV1z8411V7zz, date: 2022-12-11, seconds: 355, cover: 7bf14a72e22a, title: "07 p1 具体方法实现" }
-  - { id: BV1134y1F7ky, date: 2023-11-26, seconds: 714, cover: 6e64ad9dd290, title: "08 p2 extendible table" }
-  - { id: BV1Ac411Q76W, date: 2023-11-26, seconds: 701, cover: 311576f19457, title: "09 p3 整体介绍" }
-  - { id: BV1Cu4y1F7Sm, date: 2023-11-26, seconds: 1521, cover: e555b765c48f, title: "10 p3 代码深入讲解" }
+  - { id: BV1QD4y1Y7PV, aid: 733386422, cids: [912579678], date: 2022-12-05, seconds: 87, cover: 1ee1660a990c, title: "00 整体介绍" }
+  - { id: BV11G4y1g7Nx, aid: 818431424, cids: [912579725], date: 2022-12-05, seconds: 413, cover: 1ee1660a990c, title: "01 环境搭建" }
+  - { id: BV1UD4y1Y73H, aid: 733411396, cids: [912579727], date: 2022-12-05, seconds: 301, cover: 7bf14a72e22a, title: "02 p0 c++primer" }
+  - { id: BV1ke411P7E4, aid: 263660409, cids: [919564551], date: 2022-12-11, seconds: 159, cover: 7bf14a72e22a, title: "03 project 1项目介绍" }
+  - { id: BV1H8411V7Qm, aid: 221170581, cids: [919564553], date: 2022-12-11, seconds: 381, cover: 7bf14a72e22a, title: "04 数据库页Page介绍" }
+  - { id: BV1zv4y1X7z3, aid: 563674540, cids: [919564660], date: 2022-12-11, seconds: 515, cover: 7bf14a72e22a, title: "05 LRU的作用和实现" }
+  - { id: BV1dM411m7DP, aid: 521144765, cids: [919564557], date: 2022-12-11, seconds: 504, cover: 7bf14a72e22a, title: "06 数据库缓冲池精讲" }
+  - { id: BV1z8411V7zz, aid: 221196073, cids: [919564559], date: 2022-12-11, seconds: 355, cover: 7bf14a72e22a, title: "07 p1 具体方法实现" }
+  - { id: BV1134y1F7ky, aid: 833999470, cids: [1344369645], date: 2023-11-26, seconds: 714, cover: 6e64ad9dd290, title: "08 p2 extendible table" }
+  - { id: BV1Ac411Q76W, aid: 278961890, cids: [1344369646], date: 2023-11-26, seconds: 701, cover: 311576f19457, title: "09 p3 整体介绍" }
+  - { id: BV1Cu4y1F7Sm, aid: 921462589, cids: [1344369724], date: 2023-11-26, seconds: 1521, cover: e555b765c48f, title: "10 p3 代码深入讲解" }

@@ -1,6 +1,8 @@
 {% comment %}
   One player plus a list of episodes. Usage: {% raw %}{% include video_series.liquid series="cpp" %}{% endraw %}
   reads _data/videos/cpp.yml. Nothing is loaded from Bilibili until a visitor presses play.
+  Every video needs `aid` and `cids` (one number per part), or it will not play on phones. Both are in
+  https://api.bilibili.com/x/web-interface/view?bvid=<id>
   Logic lives in assets/js/video-series.js. Styles are inline so PurgeCSS keeps them.
 {% endcomment %}
 {% assign series = site.data.videos[include.series] %}
@@ -50,7 +52,7 @@
   <ol class="vs-list" lang="zh-CN">
     {% for v in series.videos %}
       {% assign s = v.seconds | modulo: 60 %}
-      <li><a href="https://www.bilibili.com/video/{{ v.id }}" target="_blank" rel="noopener" data-bvid="{{ v.id }}"{% if v.parts %} data-parts="{{ v.parts }}"{% endif %}{% if v.id == first.id %} aria-current="true"{% endif %}><img src="{{ v.cover | prepend: '/assets/video-covers/' | append: '.webp' | relative_url }}" loading="lazy" width="320" height="180" alt=""><span class="vs-title">{{ v.title | escape }}</span><span class="vs-meta"><span class="vs-date" style="color: inherit">{{ v.date }} &middot; </span>{{ v.seconds | divided_by: 60 }}:{% if s < 10 %}0{% endif %}{{ s }}</span></a></li>
+      <li><a href="https://www.bilibili.com/video/{{ v.id }}" target="_blank" rel="noopener" data-bvid="{{ v.id }}" data-aid="{{ v.aid }}" data-cids="{{ v.cids | join: ',' }}"{% if v.parts %} data-parts="{{ v.parts }}"{% endif %}{% if v.id == first.id %} aria-current="true"{% endif %}><img src="{{ v.cover | prepend: '/assets/video-covers/' | append: '.webp' | relative_url }}" loading="lazy" width="320" height="180" alt=""><span class="vs-title">{{ v.title | escape }}</span><span class="vs-meta"><span class="vs-date" style="color: inherit">{{ v.date }} &middot; </span>{{ v.seconds | divided_by: 60 }}:{% if s < 10 %}0{% endif %}{{ s }}</span></a></li>
     {% endfor %}
   </ol>
 </div>
