@@ -319,7 +319,37 @@
     window.addEventListener("resize", update);
     update();
   });
-</script> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Win</span> Guo </h1> <p class="desc"></p> </header> <article> <div class="profile float-right"> </div> <div class="clearfix"> <div class="lang-en"> <p>Builder at Google, passionate about AI, tech, and coding.<br> Big on execution. I turn ideas into reality.<br> Off the clock, I’m into sharp suits, cameras, and heavy lifts.</p> </div> <div class="lang-zh"> <p>在谷歌做工程师，热爱 AI、科技与编程。<br> 行动派，擅长把想法变成现实。<br> 工作之外，痴迷西装、摄影器材和大重量训练。</p> </div> </div> <style>
+</script> <style>
+    .profile figure {
+      margin: 0;
+    }
+    #experience {
+      clear: both;
+    }
+    @media (min-width: 576px) {
+      .post .profile {
+        width: 190px;
+        margin: -4.5rem 0 1.5rem 2rem;
+      }
+    }
+    @media (min-width: 768px) {
+      .post .post-header {
+        padding-top: 3.5rem; /* centres the text beside the photo */
+      }
+      .post .profile {
+        width: 280px;
+        margin-top: -8rem;
+      }
+    }
+    @media (max-width: 575.98px) {
+      .post .profile {
+        width: 80%;
+        max-width: 320px;
+        margin: 0 0 1.25rem;
+        float: none !important;
+      }
+    }
+  </style> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Win</span> Guo </h1> <p class="desc"></p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic-480.webp 480w,/assets/img/prof_pic-800.webp 800w,/assets/img/prof_pic-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/assets/img/prof_pic.jpg?v=5fa2fcd445ffc43214021bd70158c7a5" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="Win Guo" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> </div> <div class="clearfix"> <div class="lang-en"> <p>Builder at Google, passionate about AI, tech, and coding.<br> Big on execution. I turn ideas into reality.<br> Off the clock, I’m into sharp suits, cameras, and heavy lifts.</p> </div> <div class="lang-zh"> <p>在谷歌做工程师，热爱 AI、科技与编程。<br> 行动派，擅长把想法变成现实。<br> 工作之外，痴迷西装、摄影器材和大重量训练。</p> </div> </div> <style>
   .timeline {
     --timeline-node: 42px;
     --timeline-ring: 5px;
