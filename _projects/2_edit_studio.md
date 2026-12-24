@@ -61,3 +61,5 @@ Code and full instructions: [github.com/winguo66/edit-studio](https://github.com
 代码和完整说明：[github.com/winguo66/edit-studio](https://github.com/winguo66/edit-studio)
 
 </div>
+
+{% include disclaimer.liquid %}

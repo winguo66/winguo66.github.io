@@ -64,3 +64,5 @@ horizontal: false
   {% endif %}
 {% endif %}
 </div>
+
+{% include disclaimer.liquid %}
