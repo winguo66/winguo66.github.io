@@ -7,7 +7,6 @@ description: things I have built
 description_zh: 我做过的东西
 nav: true
 nav_order: 2
-display_categories: [work]
 horizontal: false
 ---
 
