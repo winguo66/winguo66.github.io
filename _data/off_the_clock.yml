@@ -1,0 +1,18 @@
+# The "off the clock" page: two groups per row, items in the order shown.
+# Put photos in assets/img/life/ and videos in assets/video/, with location data removed first.
+# `video` is optional; its `image` is the still shown before it plays. Captions are optional too:
+#   - image: assets/img/life/example.jpg
+#     video: assets/video/example.mp4
+#     caption: English caption
+#     caption_zh: 中文说明
+- title: cameras
+  title_zh: 相机
+  items:
+    - image: assets/img/life/cameras.jpg
+- title: heavy lifts
+  title_zh: 健身
+  items:
+    - image: assets/img/life/squat.jpg
+      video: assets/video/squat.mp4
+      caption: Squat, 355 lb (161 kg)
+      caption_zh: 深蹲 355 lb（161 kg）

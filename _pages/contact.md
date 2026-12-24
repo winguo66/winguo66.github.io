@@ -6,7 +6,7 @@ permalink: /contact/
 description: questions, ideas, or just hello
 description_zh: 有问题、想法，或者只是打个招呼
 nav: true
-nav_order: 3
+nav_order: 4
 ---
 
 <form id="contact-form" class="contact-form" action="{{ site.data.contact.endpoint }}" method="POST">

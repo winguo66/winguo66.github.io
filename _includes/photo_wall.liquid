@@ -1,0 +1,68 @@
+{% comment %}
+  Photos and videos, two groups per row, always shown whole, never cropped.
+  Entries come from _data/off_the_clock.yml. Groups without any are left out.
+{% endcomment %}
+<style>
+  .photo-wall {
+    display: grid;
+    gap: 2rem;
+  }
+  @media (min-width: 768px) {
+    .photo-wall {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem 1.5rem;
+    }
+  }
+  .photo-wall h2 {
+    margin: 0 0 1rem;
+    font-size: 1.6rem;
+  }
+  .photo-wall .photo {
+    margin: 0 0 1.25rem;
+  }
+  .photo-wall figure {
+    margin: 0;
+  }
+  .photo-wall img,
+  .photo-wall video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+  }
+  .photo-wall video {
+    width: auto;
+    max-width: 100%;
+    max-height: 36rem; /* upright videos stay on one screen */
+  }
+  .photo-wall .photo-caption {
+    margin: 0.4rem 0 0;
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+</style>
+<div class="photo-wall">
+  {% for group in include.groups %}
+    {% if group.items.size > 0 %}
+      <section>
+        <h2><span class="lang-en">{{ group.title }}</span><span class="lang-zh">{{ group.title_zh }}</span></h2>
+        {% for item in group.items %}
+          {% assign alt = item.caption | default: group.title %}
+          <div class="photo">
+            {% if item.video %}
+              <video controls playsinline preload="metadata" poster="{{ item.image | relative_url }}" aria-label="{{ alt }}">
+                <source src="{{ item.video | relative_url }}" type="video/mp4">
+              </video>
+            {% else %}
+              {% include figure.liquid loading="lazy" path=item.image sizes="(min-width: 768px) 300px, 95vw" alt=alt %}
+            {% endif %}
+            {% if item.caption %}
+              <p class="photo-caption"><span class="lang-en">{{ item.caption }}</span><span class="lang-zh">{{ item.caption_zh | default: item.caption }}</span></p>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </section>
+    {% endif %}
+  {% endfor %}
+</div>
