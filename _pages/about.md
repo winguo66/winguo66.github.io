@@ -6,7 +6,8 @@ permalink: /
 
 profile:
   align: right
-  image: # put a photo at assets/img/prof_pic.jpg and write prof_pic.jpg here
+  image: prof_pic.jpg # in assets/img/
+  alt: Win Guo
   image_circular: false
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
