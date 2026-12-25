@@ -30,7 +30,7 @@ post_columns: true # all posts in two columns, after the timeline
 
 <div class="lang-en" markdown="1">
 
-Builder at Google, passionate about AI, tech, and coding.<br>
+Builder in Silicon Valley, passionate about AI, tech, and coding.<br>
 Big on execution. I turn ideas into reality.<br>
 Off the clock, I’m into sharp suits, cameras, and heavy lifts.
 
@@ -38,7 +38,7 @@ Off the clock, I’m into sharp suits, cameras, and heavy lifts.
 
 <div class="lang-zh" markdown="1">
 
-在谷歌做工程师，热爱 AI、科技与编程。<br>
+在硅谷做工程师，热爱 AI、科技与编程。<br>
 行动派，擅长把想法变成现实。<br>
 工作之外，痴迷西装、摄影器材和大重量训练。
 
