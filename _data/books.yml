@@ -1,0 +1,257 @@
+# Finished books (deduplicated; no in-progress or re-reads).
+# Covers live in assets/img/books/.
+- title: "如水的野心"
+  year: 2026
+  cover: assets/img/books/b75.jpg
+  tone: 3
+- title: "钱图"
+  year: 2026
+  cover: assets/img/books/b73.jpg
+  tone: 1
+- title: "How to Live Better"
+  year: 2026
+  cover: assets/img/books/b69.jpg
+  tone: 4
+- title: "大道"
+  year: 2026
+  cover: assets/img/books/b71.jpg
+  tone: 2
+- title: "偏向虎山行"
+  year: 2026
+  cover: assets/img/books/b70.jpg
+  tone: 5
+- title: "Resonate"
+  year: 2026
+  cover: assets/img/books/b67.jpg
+  tone: 0
+- title: "李诞脱口秀工作手册"
+  year: 2026
+  cover: assets/img/books/b68.jpg
+  tone: 3
+- title: "金融的哲学"
+  year: 2026
+  cover: assets/img/books/b66.jpg
+  tone: 6
+- title: "资产定价学"
+  year: 2026
+  cover: assets/img/books/b64.jpg
+  tone: 1
+- title: "时间游戏"
+  year: 2026
+  cover: assets/img/books/b63.jpg
+  tone: 4
+- title: "Pre-suasion"
+  year: 2026
+  cover: assets/img/books/b61.jpg
+  tone: 2
+- title: "金线"
+  year: 2025
+  cover: assets/img/books/b60.jpg
+  tone: 4
+- title: "$100M Money Models"
+  year: 2025
+  cover: assets/img/books/b59.jpg
+  tone: 7
+- title: "Show Your Work!"
+  year: 2025
+  cover: assets/img/books/b58.jpg
+  tone: 2
+- title: "借势"
+  year: 2025
+  cover: assets/img/books/b57.jpg
+  tone: 5
+- title: "主角"
+  year: 2025
+  cover: assets/img/books/b56.jpg
+  tone: 0
+- title: "好好说话"
+  year: 2025
+  cover: assets/img/books/b55.jpg
+  tone: 3
+- title: "Good to Great"
+  year: 2025
+  cover: assets/img/books/b54.jpg
+  tone: 6
+- title: "The Bezos Letters"
+  year: 2025
+  cover: assets/img/books/b52.jpg
+  tone: 1
+- title: "$100M Offers · $100M Leads"
+  year: 2025
+  cover: assets/img/books/b50.jpg
+  tone: 4
+- title: "No B.S. Direct Marketing"
+  year: 2025
+  cover: assets/img/books/b51.jpg
+  tone: 7
+- title: "Dopamine Nation"
+  year: 2024
+  cover: assets/img/books/b49.jpg
+  tone: 1
+- title: "Poor Charlie's Almanack"
+  year: 2024
+  cover: assets/img/books/b48.jpg
+  tone: 4
+- title: "股权战略"
+  year: 2024
+  cover: assets/img/books/b47.jpg
+  tone: 7
+- title: "Writing Without Bullshit"
+  year: 2024
+  cover: assets/img/books/b46.jpg
+  tone: 2
+- title: "Elon Musk"
+  year: 2024
+  cover: assets/img/books/b44.jpg
+  tone: 5
+- title: "Long-Distance Real Estate Investing"
+  year: 2024
+  cover: assets/img/books/b41.jpg
+  tone: 0
+- title: "Atomic Habits"
+  year: 2024
+  cover: assets/img/books/b01.jpg
+  tone: 3
+- title: "The Essays of Warren Buffett"
+  year: 2024
+  cover: assets/img/books/b43.jpg
+  tone: 6
+- title: "Principles"
+  year: 2024
+  cover: assets/img/books/b42.jpg
+  tone: 1
+- title: "The Elements of Investing"
+  year: 2023
+  cover: assets/img/books/b40.jpg
+  tone: 3
+- title: "Limitless"
+  year: 2023
+  cover: assets/img/books/b39.jpg
+  tone: 6
+- title: "A Random Walk Down Wall Street"
+  year: 2023
+  cover: assets/img/books/b31.jpg
+  tone: 1
+- title: "The Secret Daily Teachings"
+  year: 2023
+  cover: assets/img/books/b38.jpg
+  tone: 4
+- title: "The Unfair Advantage"
+  year: 2023
+  cover: assets/img/books/b36.jpg
+  tone: 7
+- title: "Predictably Irrational"
+  year: 2023
+  cover: assets/img/books/b35b.jpg
+  tone: 2
+- title: "Freakonomics"
+  year: 2023
+  cover: assets/img/books/b35.jpg
+  tone: 5
+- title: "30-Day Stay"
+  year: 2023
+  cover: assets/img/books/b34.jpg
+  tone: 0
+- title: "The Book on Tax Strategies for the Savvy Real Estate Investor"
+  year: 2023
+  cover: assets/img/books/b45.jpg
+  tone: 3
+- title: "Real Estate by the Numbers"
+  year: 2023
+  cover: assets/img/books/b33.jpg
+  tone: 6
+- title: "What Every Real Estate Investor Needs to Know About Cash Flow"
+  year: 2023
+  cover: assets/img/books/b32.jpg
+  tone: 1
+- title: "The Tao of Warren Buffett"
+  year: 2023
+  cover: assets/img/books/b30.jpg
+  tone: 4
+- title: "Rich Dad's Conspiracy of the Rich"
+  year: 2023
+  cover: assets/img/books/b28.jpg
+  tone: 7
+- title: "The Intelligent Investor"
+  year: 2023
+  cover: assets/img/books/b27.jpg
+  tone: 2
+- title: "通往财富自由之路"
+  year: 2023
+  cover: assets/img/books/b25.jpg
+  tone: 5
+- title: "Tax-Free Wealth"
+  year: 2023
+  cover: assets/img/books/b26.jpg
+  tone: 0
+- title: "把时间当作朋友"
+  year: 2023
+  cover: assets/img/books/b24.jpg
+  tone: 3
+- title: "Design Is Storytelling"
+  year: 2023
+  cover: assets/img/books/b23.jpg
+  tone: 6
+- title: "Why Gold? Why Now?"
+  year: 2023
+  cover: assets/img/books/b22.jpg
+  tone: 1
+- title: "The Essential Guide to Investing in Precious Metals"
+  year: 2023
+  cover: assets/img/books/b21.jpg
+  tone: 4
+- title: "The Advanced Guide to Real Estate Investing"
+  year: 2023
+  cover: assets/img/books/b20.jpg
+  tone: 7
+- title: "The ABCs of Buying Rental Property"
+  year: 2023
+  cover: assets/img/books/b19.jpg
+  tone: 2
+- title: "Permanent Distortion"
+  year: 2023
+  cover: assets/img/books/b18.jpg
+  tone: 5
+- title: "Financial Accounting"
+  year: 2023
+  cover: assets/img/books/b16.jpg
+  tone: 0
+- title: "How to Win Friends & Influence People"
+  year: 2023
+  cover: assets/img/books/b15.jpg
+  tone: 3
+- title: "The Crowd"
+  year: 2023
+  cover: assets/img/books/b14.jpg
+  tone: 6
+- title: "The 7 Habits of Highly Effective People"
+  year: 2023
+  cover: assets/img/books/b13.jpg
+  tone: 1
+- title: "The New Trading for a Living"
+  year: 2023
+  cover: assets/img/books/b11.jpg
+  tone: 4
+- title: "The Business of the 21st Century"
+  year: 2023
+  cover: assets/img/books/b12.jpg
+  tone: 7
+- title: "CASHFLOW Quadrant"
+  year: 2023
+  cover: assets/img/books/b10.jpg
+  tone: 2
+- title: "Rich Dad's Guide to Investing"
+  year: 2023
+  cover: assets/img/books/b09.jpg
+  tone: 5
+- title: "Engineering Your Start-Up"
+  year: 2022
+  cover: assets/img/books/b08.jpg
+  tone: 7
+- title: "Yale Financial Markets"
+  year: 2022
+  tone: 2
+- title: "Rich Dad Poor Dad"
+  year: 2022
+  cover: assets/img/books/b03.jpg
+  tone: 3

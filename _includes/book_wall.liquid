@@ -1,0 +1,252 @@
+{% comment %}
+  Reading shelf shown below the photo wall on /off-the-clock/.
+  Entries come from _data/books.yml (unique finished books only).
+  Each card shows only the book cover image and title.
+  Styles and filter script are inline so PurgeCSS keeps every class.
+{% endcomment %}
+{% assign years = include.books | map: 'year' | uniq | sort | reverse %}
+<style>
+  .reading-wall {
+    margin-top: 2.75rem;
+    padding-top: 2.25rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+  .reading-wall .rw-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    margin-bottom: 1rem;
+  }
+  .reading-wall h2 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+  .reading-wall .rw-summary {
+    margin: 0;
+    color: var(--global-text-color-light);
+    font-size: 0.88rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .reading-wall .rw-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0 0 1.35rem;
+  }
+  .reading-wall .rw-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.32rem 0.82rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--global-text-color-light);
+    font: inherit;
+    font-size: 0.84rem;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  }
+  .reading-wall .rw-pill:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+  }
+  .reading-wall .rw-pill[aria-pressed="true"] {
+    border-color: var(--global-theme-color);
+    background: var(--global-theme-color);
+    color: #fff;
+  }
+  .reading-wall .rw-pill .rw-count {
+    font-size: 0.75rem;
+    opacity: 0.78;
+    font-variant-numeric: tabular-nums;
+  }
+  .reading-wall .rw-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+  @media (min-width: 640px) {
+    .reading-wall .rw-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+  }
+  @media (min-width: 960px) {
+    .reading-wall .rw-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+  }
+  .reading-wall .rw-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 14px;
+    background: var(--global-card-bg-color, var(--global-bg-color));
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .reading-wall .rw-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgb(0 0 0 / 0.09);
+    border-color: var(--global-theme-color);
+  }
+  .reading-wall .rw-card[hidden] {
+    display: none;
+  }
+  .reading-wall .rw-stage {
+    aspect-ratio: 4 / 5;
+    padding: 1.05rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(0 0 0 / 0.03);
+    overflow: hidden;
+  }
+  html[data-theme="dark"] .reading-wall .rw-stage {
+    background: rgb(255 255 255 / 0.03);
+  }
+  .reading-wall .rw-img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    border-radius: 3px 6px 6px 3px;
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.16), 0 1px 3px rgb(0 0 0 / 0.08);
+    transition: transform 0.22s ease;
+  }
+  .reading-wall .rw-card:hover .rw-img {
+    transform: scale(1.03);
+  }
+  .reading-wall .rw-typo {
+    position: relative;
+    width: 82%;
+    aspect-ratio: 2 / 3;
+    border-radius: 3px 6px 6px 3px;
+    padding: 0.9rem 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1f2328;
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.12);
+    overflow: hidden;
+  }
+  .reading-wall .rw-typo::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    background: rgb(0 0 0 / 0.08);
+  }
+  .reading-wall .rw-typo-title {
+    margin: 0;
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .reading-wall .rw-meta {
+    padding: 0.72rem 0.85rem 0.82rem;
+  }
+  .reading-wall .rw-title {
+    margin: 0;
+    color: var(--global-text-color);
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .reading-wall .rw-tone-0 { background: linear-gradient(155deg, #f4ece4 0%, #eadbc9 100%); }
+  .reading-wall .rw-tone-1 { background: linear-gradient(155deg, #e7efe9 0%, #d2e2d6 100%); }
+  .reading-wall .rw-tone-2 { background: linear-gradient(155deg, #e6edf5 0%, #cddbe9 100%); }
+  .reading-wall .rw-tone-3 { background: linear-gradient(155deg, #f2eaec 0%, #e4d3d8 100%); }
+  .reading-wall .rw-tone-4 { background: linear-gradient(155deg, #eeecf5 0%, #d8d3e8 100%); }
+  .reading-wall .rw-tone-5 { background: linear-gradient(155deg, #f3f0e4 0%, #e4dec5 100%); }
+  .reading-wall .rw-tone-6 { background: linear-gradient(155deg, #e6eff0 0%, #ccdfe2 100%); }
+  .reading-wall .rw-tone-7 { background: linear-gradient(155deg, #efefef 0%, #dedede 100%); }
+  html[data-theme="dark"] .reading-wall .rw-typo { color: #eceff4; }
+  html[data-theme="dark"] .reading-wall .rw-tone-0 { background: linear-gradient(155deg, #3c332b 0%, #2b241e 100%); }
+  html[data-theme="dark"] .reading-wall .rw-tone-1 { background: linear-gradient(155deg, #28362e 0%, #1d2822 100%); }
+  html[data-theme="dark"] .reading-wall .rw-tone-2 { background: linear-gradient(155deg, #273240 0%, #1d2530 100%); }
+  html[data-theme="dark"] .reading-wall .rw-tone-3 { background: linear-gradient(155deg, #3a2d33 0%, #291f24 100%); }
+  html[data-theme="dark"] .reading-wall .rw-tone-4 { background: linear-gradient(155deg, #302d40 0%, #23202f 100%); }
+  html[data-theme="dark"] .reading-wall .rw-tone-5 { background: linear-gradient(155deg, #383526 0%, #28261b 100%); }
+  html[data-theme="dark"] .reading-wall .rw-tone-6 { background: linear-gradient(155deg, #263537 0%, #1b2628 100%); }
+  html[data-theme="dark"] .reading-wall .rw-tone-7 { background: linear-gradient(155deg, #323438 0%, #242629 100%); }
+</style>
+
+<section class="reading-wall" id="reading">
+  <div class="rw-head">
+    <h2><span class="lang-en">reading</span><span class="lang-zh">读书</span></h2>
+    <p class="rw-summary">
+      <span class="lang-en">{{ include.books | size }} books</span>
+      <span class="lang-zh">共 {{ include.books | size }} 本</span>
+    </p>
+  </div>
+
+  <div class="rw-filters" role="group" aria-label="Filter books by year">
+    <button type="button" class="rw-pill" data-year="all" aria-pressed="true">
+      <span class="lang-en">All</span><span class="lang-zh">全部</span>
+      <span class="rw-count">{{ include.books | size }}</span>
+    </button>
+    {% for y in years %}
+      {% assign yc = include.books | where: 'year', y | size %}
+      <button type="button" class="rw-pill" data-year="{{ y }}" aria-pressed="false">
+        {{ y }}
+        <span class="rw-count">{{ yc }}</span>
+      </button>
+    {% endfor %}
+  </div>
+
+  <div class="rw-grid">
+    {% for book in include.books %}
+      <article class="rw-card" data-year="{{ book.year }}">
+        <div class="rw-stage">
+          {% if book.cover %}
+            <img class="rw-img" loading="lazy" src="{{ book.cover | relative_url }}" alt="{{ book.title | escape }}">
+          {% else %}
+            <div class="rw-typo rw-tone-{{ book.tone }}">
+              <p class="rw-typo-title">{{ book.title | escape }}</p>
+            </div>
+          {% endif %}
+        </div>
+        <div class="rw-meta">
+          <h3 class="rw-title">{{ book.title | escape }}</h3>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.getElementById('reading');
+    if (!root) return;
+    var pills = root.querySelectorAll('.rw-pill');
+    var cards = root.querySelectorAll('.rw-card');
+    pills.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var year = btn.getAttribute('data-year');
+        pills.forEach(function (p) {
+          p.setAttribute('aria-pressed', p === btn ? 'true' : 'false');
+        });
+        cards.forEach(function (card) {
+          card.hidden = year !== 'all' && card.getAttribute('data-year') !== year;
+        });
+      });
+    });
+  })();
+</script>
