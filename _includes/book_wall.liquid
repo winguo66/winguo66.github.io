@@ -1,7 +1,7 @@
 {% comment %}
   Reading shelf shown below the photo wall on /off-the-clock/.
   Entries come from _data/books.yml (unique finished books only).
-  Each card shows only the book cover image and title.
+  Each card shows the book cover image, title, and author.
   Styles and filter script are inline so PurgeCSS keeps every class.
 {% endcomment %}
 {% assign years = include.books | map: 'year' | uniq | sort | reverse %}
@@ -169,6 +169,16 @@
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
+  .reading-wall .rw-author {
+    margin: 0.25rem 0 0;
+    color: var(--global-text-color-light);
+    font-size: 0.76rem;
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
   .reading-wall .rw-tone-0 { background: linear-gradient(155deg, #f4ece4 0%, #eadbc9 100%); }
   .reading-wall .rw-tone-1 { background: linear-gradient(155deg, #e7efe9 0%, #d2e2d6 100%); }
   .reading-wall .rw-tone-2 { background: linear-gradient(155deg, #e6edf5 0%, #cddbe9 100%); }
@@ -225,6 +235,9 @@
         </div>
         <div class="rw-meta">
           <h3 class="rw-title">{{ book.title | escape }}</h3>
+          {% if book.author %}
+            <p class="rw-author">{{ book.author | escape }}</p>
+          {% endif %}
         </div>
       </article>
     {% endfor %}

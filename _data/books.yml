@@ -1,265 +1,331 @@
 # Finished books (deduplicated; no in-progress or re-reads).
 # Covers live in assets/img/books/.
 - title: "文明、现代化、价值投资与中国"
+  author: "李录"
   year: 2026
   cover: assets/img/books/b79.jpg
   tone: 5
 - title: "如水的野心"
+  author: "谢胜子"
   year: 2026
   cover: assets/img/books/b75.jpg
   tone: 3
 - title: "时势"
+  author: "小Lin"
   year: 2026
   cover: assets/img/books/b74.jpg
   tone: 1
 - title: "钱图"
+  author: "小Lin"
   year: 2026
   cover: assets/img/books/b73.jpg
   tone: 1
 - title: "How to Live Better"
+  author: "eternity4719"
   year: 2026
   cover: assets/img/books/b69.jpg
   tone: 4
 - title: "大道"
+  author: "段永平"
   year: 2026
   cover: assets/img/books/b71.jpg
   tone: 2
 - title: "偏向虎山行"
+  author: "刘煜暄"
   year: 2026
   cover: assets/img/books/b70.jpg
   tone: 5
 - title: "Resonate"
+  author: "Nancy Duarte"
   year: 2026
   cover: assets/img/books/b67.jpg
   tone: 0
 - title: "李诞脱口秀工作手册"
+  author: "李诞"
   year: 2026
   cover: assets/img/books/b68.jpg
   tone: 3
 - title: "金融的哲学"
+  author: "周洛华"
   year: 2026
   cover: assets/img/books/b66.jpg
   tone: 6
 - title: "资产定价学"
+  author: "周洛华"
   year: 2026
   cover: assets/img/books/b64.jpg
   tone: 1
 - title: "时间游戏"
+  author: "周洛华"
   year: 2026
   cover: assets/img/books/b63.jpg
   tone: 4
 - title: "Pre-suasion"
+  author: "Robert Cialdini"
   year: 2026
   cover: assets/img/books/b61.jpg
   tone: 2
 - title: "金线"
+  author: "冯唐"
   year: 2025
   cover: assets/img/books/b60.jpg
   tone: 4
 - title: "$100M Money Models"
+  author: "Alex Hormozi"
   year: 2025
   cover: assets/img/books/b59.jpg
   tone: 7
 - title: "Show Your Work!"
+  author: "Austin Kleon"
   year: 2025
   cover: assets/img/books/b58.jpg
   tone: 2
 - title: "借势"
+  author: "金枪大叔"
   year: 2025
   cover: assets/img/books/b57.jpg
   tone: 5
 - title: "主角"
+  author: "陈彦"
   year: 2025
   cover: assets/img/books/b56.jpg
   tone: 0
 - title: "好好说话"
+  author: "马薇薇、黄执中、周玄毅 等"
   year: 2025
   cover: assets/img/books/b55.jpg
   tone: 3
 - title: "Good to Great"
+  author: "Jim Collins"
   year: 2025
   cover: assets/img/books/b54.jpg
   tone: 6
 - title: "The Bezos Letters"
+  author: "Steve Anderson"
   year: 2025
   cover: assets/img/books/b52.jpg
   tone: 1
 - title: "$100M Offers · $100M Leads"
+  author: "Alex Hormozi"
   year: 2025
   cover: assets/img/books/b50.jpg
   tone: 4
 - title: "No B.S. Direct Marketing"
+  author: "Dan S. Kennedy"
   year: 2025
   cover: assets/img/books/b51.jpg
   tone: 7
 - title: "Dopamine Nation"
+  author: "Anna Lembke"
   year: 2024
   cover: assets/img/books/b49.jpg
   tone: 1
 - title: "Poor Charlie's Almanack"
+  author: "Charles T. Munger"
   year: 2024
   cover: assets/img/books/b48.jpg
   tone: 4
 - title: "股权战略"
+  author: "马方"
   year: 2024
   cover: assets/img/books/b47.jpg
   tone: 7
 - title: "Writing Without Bullshit"
+  author: "Josh Bernoff"
   year: 2024
   cover: assets/img/books/b46.jpg
   tone: 2
 - title: "Elon Musk"
+  author: "Walter Isaacson"
   year: 2024
   cover: assets/img/books/b44.jpg
   tone: 5
 - title: "Long-Distance Real Estate Investing"
+  author: "David Greene"
   year: 2024
   cover: assets/img/books/b41.jpg
   tone: 0
 - title: "Atomic Habits"
+  author: "James Clear"
   year: 2024
   cover: assets/img/books/b01.jpg
   tone: 3
 - title: "The Essays of Warren Buffett"
+  author: "Warren E. Buffett & Lawrence A. Cunningham"
   year: 2024
   cover: assets/img/books/b43.jpg
   tone: 6
 - title: "Principles"
+  author: "Ray Dalio"
   year: 2024
   cover: assets/img/books/b42.jpg
   tone: 1
 - title: "The Elements of Investing"
+  author: "Burton G. Malkiel & Charles D. Ellis"
   year: 2023
   cover: assets/img/books/b40.jpg
   tone: 3
 - title: "Limitless"
+  author: "Jim Kwik"
   year: 2023
   cover: assets/img/books/b39.jpg
   tone: 6
 - title: "A Random Walk Down Wall Street"
+  author: "Burton G. Malkiel"
   year: 2023
   cover: assets/img/books/b31.jpg
   tone: 1
 - title: "The Secret Daily Teachings"
+  author: "Rhonda Byrne"
   year: 2023
   cover: assets/img/books/b38.jpg
   tone: 4
 - title: "The Unfair Advantage"
+  author: "Ash Ali & Hasan Kubba"
   year: 2023
   cover: assets/img/books/b36.jpg
   tone: 7
 - title: "Predictably Irrational"
+  author: "Dan Ariely"
   year: 2023
   cover: assets/img/books/b35b.jpg
   tone: 2
 - title: "Freakonomics"
+  author: "Steven D. Levitt & Stephen J. Dubner"
   year: 2023
   cover: assets/img/books/b35.jpg
   tone: 5
 - title: "30-Day Stay"
+  author: "Zeona McIntyre & Sarah Weaver"
   year: 2023
   cover: assets/img/books/b34.jpg
   tone: 0
 - title: "The Book on Tax Strategies for the Savvy Real Estate Investor"
+  author: "Amanda Han & Matthew MacFarland"
   year: 2023
   cover: assets/img/books/b45.jpg
   tone: 3
 - title: "Real Estate by the Numbers"
+  author: "J Scott"
   year: 2023
   cover: assets/img/books/b33.jpg
   tone: 6
 - title: "What Every Real Estate Investor Needs to Know About Cash Flow"
+  author: "Frank Gallinelli"
   year: 2023
   cover: assets/img/books/b32.jpg
   tone: 1
 - title: "The Tao of Warren Buffett"
+  author: "Mary Buffett & David Clark"
   year: 2023
   cover: assets/img/books/b30.jpg
   tone: 4
 - title: "Rich Dad's Conspiracy of the Rich"
+  author: "Robert T. Kiyosaki"
   year: 2023
   cover: assets/img/books/b28.jpg
   tone: 7
 - title: "The Intelligent Investor"
+  author: "Benjamin Graham"
   year: 2023
   cover: assets/img/books/b27.jpg
   tone: 2
 - title: "通往财富自由之路"
+  author: "李笑来"
   year: 2023
   cover: assets/img/books/b25.jpg
   tone: 5
 - title: "Tax-Free Wealth"
+  author: "Tom Wheelwright"
   year: 2023
   cover: assets/img/books/b26.jpg
   tone: 0
 - title: "把时间当作朋友"
+  author: "李笑来"
   year: 2023
   cover: assets/img/books/b24.jpg
   tone: 3
 - title: "Design Is Storytelling"
+  author: "Ellen Lupton"
   year: 2023
   cover: assets/img/books/b23.jpg
   tone: 6
 - title: "Why Gold? Why Now?"
+  author: "E.B. Tucker"
   year: 2023
   cover: assets/img/books/b22.jpg
   tone: 1
 - title: "The Essential Guide to Investing in Precious Metals"
+  author: "David L. Ganz"
   year: 2023
   cover: assets/img/books/b21.jpg
   tone: 4
 - title: "The Advanced Guide to Real Estate Investing"
+  author: "Ken McElroy"
   year: 2023
   cover: assets/img/books/b20.jpg
   tone: 7
 - title: "The ABCs of Buying Rental Property"
+  author: "Ken McElroy"
   year: 2023
   cover: assets/img/books/b19.jpg
   tone: 2
 - title: "Permanent Distortion"
+  author: "Nomi Prins"
   year: 2023
   cover: assets/img/books/b18.jpg
   tone: 5
 - title: "Financial Accounting"
+  author: "Robert Libby, Patricia A. Libby & Daniel G. Short"
   year: 2023
   cover: assets/img/books/b16.jpg
   tone: 0
 - title: "How to Win Friends & Influence People"
+  author: "Dale Carnegie"
   year: 2023
   cover: assets/img/books/b15.jpg
   tone: 3
 - title: "The Crowd"
+  author: "Gustave Le Bon"
   year: 2023
   cover: assets/img/books/b14.jpg
   tone: 6
 - title: "The 7 Habits of Highly Effective People"
+  author: "Stephen R. Covey"
   year: 2023
   cover: assets/img/books/b13.jpg
   tone: 1
 - title: "The New Trading for a Living"
+  author: "Alexander Elder"
   year: 2023
   cover: assets/img/books/b11.jpg
   tone: 4
 - title: "The Business of the 21st Century"
+  author: "Robert T. Kiyosaki"
   year: 2023
   cover: assets/img/books/b12.jpg
   tone: 7
 - title: "CASHFLOW Quadrant"
+  author: "Robert T. Kiyosaki"
   year: 2023
   cover: assets/img/books/b10.jpg
   tone: 2
 - title: "Rich Dad's Guide to Investing"
+  author: "Robert T. Kiyosaki"
   year: 2023
   cover: assets/img/books/b09.jpg
   tone: 5
 - title: "Engineering Your Start-Up"
+  author: "James A. Swanson & Michael L. Baird"
   year: 2022
   cover: assets/img/books/b08.jpg
   tone: 7
 - title: "Yale Financial Markets"
+  author: "Robert J. Shiller"
   year: 2022
   tone: 2
 - title: "Rich Dad Poor Dad"
+  author: "Robert T. Kiyosaki"
   year: 2022
   cover: assets/img/books/b03.jpg
   tone: 3
