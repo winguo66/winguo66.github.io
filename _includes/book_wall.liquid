@@ -2,7 +2,8 @@
   Reading shelf shown below the photo wall on /off-the-clock/.
   Entries come from _data/books.yml (unique finished books only).
   Each card shows the book cover image, title, and author.
-  Books with a notes page open it in a new tab.
+  Books with a notes page show it in a floating panel over the blurred shelf.
+  The panel loads the notes page itself, so each note is written only once.
   Styles and filter script are inline so PurgeCSS keeps every class.
 {% endcomment %}
 {% assign years = include.books | map: 'year' | uniq | sort | reverse %}
@@ -116,6 +117,79 @@
   .reading-wall .rw-link:focus-visible::after {
     outline: 2px solid var(--global-theme-color);
     outline-offset: -2px;
+  }
+  .rw-dialog {
+    width: min(48rem, calc(100vw - 2rem));
+    max-width: none;
+    max-height: min(85vh, 60rem);
+    margin: auto;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 18px;
+    background: var(--global-bg-color);
+    color: var(--global-text-color);
+    box-shadow: 0 24px 70px rgb(0 0 0 / 0.3);
+  }
+  .rw-dialog[open] {
+    display: flex;
+    animation: rw-dialog-in 0.22s ease-out;
+  }
+  .rw-dialog::backdrop {
+    background: rgb(0 0 0 / 0.28);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+  .rw-dialog-body {
+    flex: 1;
+    min-width: 0;
+    padding: 1rem 2.5rem 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .rw-dialog-body:focus {
+    outline: none;
+  }
+  .rw-dialog-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 1;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--global-bg-color);
+    color: var(--global-text-color);
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .rw-dialog-close:hover {
+    color: var(--global-theme-color);
+  }
+  .rw-dialog-close:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+  }
+  html:has(.rw-dialog[open]) {
+    overflow: hidden;
+  }
+  @keyframes rw-dialog-in {
+    from {
+      opacity: 0;
+      transform: translateY(14px) scale(0.98);
+    }
+  }
+  @media (max-width: 575.98px) {
+    .rw-dialog-body {
+      padding: 0.5rem 1.25rem 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .rw-dialog[open] {
+      animation: none;
+    }
   }
   .reading-wall .rw-notes {
     margin: 0.4rem 0 0;
@@ -263,7 +337,7 @@
         <div class="rw-meta">
           <h3 class="rw-title">
             {% if book.notes %}
-              <a class="rw-link" href="{{ book.notes | relative_url }}" target="_blank" rel="noopener">{{ book.title | escape }}</a>
+              <a class="rw-link" href="{{ book.notes | relative_url }}">{{ book.title | escape }}</a>
             {% else %}
               {{ book.title | escape }}
             {% endif %}
@@ -272,13 +346,18 @@
             <p class="rw-author">{{ book.author | escape }}</p>
           {% endif %}
           {% if book.notes %}
-            <p class="rw-notes"><span class="lang-en">Notes ↗</span><span class="lang-zh">读书笔记 ↗</span></p>
+            <p class="rw-notes"><span class="lang-en">Notes</span><span class="lang-zh">读书笔记</span></p>
           {% endif %}
         </div>
       </article>
     {% endfor %}
   </div>
 </section>
+
+<dialog class="rw-dialog" id="book-notes-dialog">
+  <button class="rw-dialog-close" type="button" aria-label="Close">&times;</button>
+  <div class="rw-dialog-body" tabindex="-1" autofocus></div>
+</dialog>
 
 <script>
   (function () {
@@ -296,6 +375,36 @@
           card.hidden = year !== 'all' && card.getAttribute('data-year') !== year;
         });
       });
+    });
+
+    var dialog = document.getElementById('book-notes-dialog');
+    var body = dialog.querySelector('.rw-dialog-body');
+    root.addEventListener('click', function (event) {
+      var link = event.target.closest('.rw-link');
+      // Keep the normal link for open-in-new-tab clicks and browsers without <dialog>.
+      if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+      event.preventDefault();
+      // Revalidate, so an old cached copy of the notes is never shown.
+      fetch(link.href, { cache: 'no-cache' })
+        .then(function (response) {
+          if (!response.ok) throw new Error(response.status);
+          return response.text();
+        })
+        .then(function (html) {
+          var notes = new DOMParser().parseFromString(html, 'text/html').querySelector('.book-notes');
+          if (!notes) throw new Error('No notes found');
+          body.replaceChildren(notes);
+          dialog.setAttribute('aria-label', link.textContent.trim());
+          if (!dialog.open) dialog.showModal();
+          body.scrollTop = 0;
+        })
+        .catch(function () {
+          location.href = link.href;
+        });
+    });
+    dialog.addEventListener('click', function (event) {
+      // A click on the dialog element itself is a click on the backdrop.
+      if (event.target === dialog || event.target.closest('.rw-dialog-close')) dialog.close();
     });
   })();
 </script>

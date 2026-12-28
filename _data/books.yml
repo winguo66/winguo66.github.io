@@ -1,6 +1,6 @@
 # Finished books (deduplicated; no in-progress or re-reads).
 # Covers live in assets/img/books/.
-# notes (optional): notes page that the card opens in a new tab.
+# notes (optional): notes page that the card shows in a floating panel.
 - title: "文明、现代化、价值投资与中国"
   author: "李录"
   year: 2026
