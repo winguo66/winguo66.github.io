@@ -2,6 +2,7 @@
   Reading shelf shown below the photo wall on /off-the-clock/.
   Entries come from _data/books.yml (unique finished books only).
   Each card shows the book cover image, title, and author.
+  Books with a notes page open it in a new tab.
   Styles and filter script are inline so PurgeCSS keeps every class.
 {% endcomment %}
 {% assign years = include.books | map: 'year' | uniq | sort | reverse %}
@@ -94,6 +95,32 @@
     transform: translateY(-3px);
     box-shadow: 0 12px 26px rgb(0 0 0 / 0.09);
     border-color: var(--global-theme-color);
+  }
+  .reading-wall .rw-card:has(.rw-link) {
+    position: relative;
+  }
+  .reading-wall .rw-link {
+    color: inherit;
+    text-decoration: none;
+  }
+  /* The title link covers the whole card. */
+  .reading-wall .rw-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+  }
+  .reading-wall .rw-link:focus-visible {
+    outline: none;
+  }
+  .reading-wall .rw-link:focus-visible::after {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: -2px;
+  }
+  .reading-wall .rw-notes {
+    margin: 0.4rem 0 0;
+    color: var(--global-theme-color);
+    font-size: 0.76rem;
   }
   .reading-wall .rw-card[hidden] {
     display: none;
@@ -234,9 +261,18 @@
           {% endif %}
         </div>
         <div class="rw-meta">
-          <h3 class="rw-title">{{ book.title | escape }}</h3>
+          <h3 class="rw-title">
+            {% if book.notes %}
+              <a class="rw-link" href="{{ book.notes | relative_url }}" target="_blank" rel="noopener">{{ book.title | escape }}</a>
+            {% else %}
+              {{ book.title | escape }}
+            {% endif %}
+          </h3>
           {% if book.author %}
             <p class="rw-author">{{ book.author | escape }}</p>
+          {% endif %}
+          {% if book.notes %}
+            <p class="rw-notes"><span class="lang-en">Notes ↗</span><span class="lang-zh">读书笔记 ↗</span></p>
           {% endif %}
         </div>
       </article>

@@ -1,5 +1,6 @@
 # Finished books (deduplicated; no in-progress or re-reads).
 # Covers live in assets/img/books/.
+# notes (optional): notes page that the card opens in a new tab.
 - title: "文明、现代化、价值投资与中国"
   author: "李录"
   year: 2026
@@ -7,6 +8,7 @@
   tone: 5
 - title: "如水的野心"
   author: "谢胜子"
+  notes: /reading/ru-shui-de-ye-xin/
   year: 2026
   cover: assets/img/books/b75.jpg
   tone: 3
