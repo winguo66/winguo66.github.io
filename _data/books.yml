@@ -3,6 +3,7 @@
 # notes (optional): notes page that the card shows in a floating panel.
 - title: "文明、现代化、价值投资与中国"
   author: "李录"
+  notes: /reading/wen-ming-xian-dai-hua/
   year: 2026
   cover: assets/img/books/b79.jpg
   tone: 5

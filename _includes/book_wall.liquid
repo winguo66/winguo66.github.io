@@ -397,6 +397,16 @@
           dialog.setAttribute('aria-label', link.textContent.trim());
           if (!dialog.open) dialog.showModal();
           body.scrollTop = 0;
+          // Scripts in fetched HTML do not run, so notes name the module that makes their figures playable.
+          if (notes.dataset.figures) {
+            import(notes.dataset.figures)
+              .then(function (module) {
+                module.default(notes);
+              })
+              .catch(function (error) {
+                console.error('Figures stay as pictures', error);
+              });
+          }
         })
         .catch(function () {
           location.href = link.href;

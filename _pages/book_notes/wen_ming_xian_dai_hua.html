@@ -1,0 +1,334 @@
+---
+layout: default
+title: 文明、现代化、价值投资与中国
+permalink: /reading/wen-ming-xian-dai-hua/
+nav: false
+---
+
+<article class="book-notes" lang="zh-CN" data-figures="{{ '/assets/book_notes/wen_ming/figures.js' | relative_url }}">
+  <style>
+    .book-notes {
+      max-width: 60rem;
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    .book-notes h1 {
+      margin: 0;
+      padding-right: 2.5rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .book-notes .bn-author {
+      margin: 0.2rem 0 0;
+      color: var(--global-text-color-light);
+      font-size: 0.9rem;
+    }
+    .book-notes section {
+      margin-top: 2.5rem;
+    }
+    .book-notes h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .book-notes h2 span {
+      display: block;
+      color: var(--global-theme-color);
+      font-size: 0.9rem;
+    }
+    .book-notes ol {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
+      gap: 1rem;
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .book-notes li {
+      min-width: 0;
+      margin: 0;
+      padding: 1rem 1.1rem 1.1rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 14px;
+    }
+    .book-notes h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .book-notes .bn-stage {
+      position: relative;
+      aspect-ratio: 8 / 7;
+      margin-top: 0.7rem;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #12303a;
+      cursor: pointer;
+    }
+    .book-notes [data-figure='bering'] .bn-stage {
+      aspect-ratio: 640 / 410;
+    }
+    .book-notes [data-figure='drift'] .bn-stage {
+      aspect-ratio: 1;
+    }
+    .book-notes .bn-stage > * {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .book-notes .bn-stage > img {
+      object-fit: contain;
+    }
+    .book-notes .bn-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-top: 0.7rem;
+    }
+    .book-notes .bn-controls button {
+      flex: none;
+      min-width: 4.5rem;
+      min-height: 2.5rem;
+      border: 0;
+      border-radius: 999px;
+      background: var(--global-theme-color);
+      color: var(--global-bg-color);
+      font: inherit;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .book-notes .bn-controls button:focus-visible {
+      outline: 2px solid var(--global-text-color);
+      outline-offset: 2px;
+    }
+    .book-notes .bn-controls input {
+      flex: 1;
+      min-width: 0;
+      accent-color: var(--global-theme-color);
+    }
+    .book-notes .bn-source {
+      margin: 2.5rem 0 0;
+      color: var(--global-text-color-light);
+      font-size: 0.85rem;
+    }
+    .book-notes li p {
+      margin: 0.5rem 0 0;
+      font-size: 0.98rem;
+      line-height: 1.75;
+    }
+    .book-notes .civ-1 {
+      --civ: #b98a3c;
+    }
+    .book-notes .civ-2 {
+      --civ: #4f9a5f;
+    }
+    .book-notes .civ-3 {
+      --civ: #d9583f;
+    }
+    .book-notes section[class^='civ-'] {
+      padding-left: 1rem;
+      border-left: 4px solid var(--civ);
+    }
+    .book-notes section[class^='civ-'] h2 span {
+      color: var(--civ);
+    }
+    .book-notes .bn-eras > p {
+      margin: 0.5rem 0 0;
+      line-height: 1.75;
+    }
+    .book-notes .bn-bar {
+      display: flex;
+      height: 3rem;
+      margin-top: 1.25rem;
+      overflow: hidden;
+      border-radius: 8px;
+      animation: bn-grow 1.6s ease-out;
+    }
+    .book-notes .bn-bar i {
+      flex: none;
+      min-width: 3px;
+      background: var(--civ);
+      color: #fff;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 3rem;
+      text-align: center;
+    }
+    .book-notes .bn-bar .civ-1 {
+      flex: 1;
+    }
+    .book-notes .bn-ends {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 0.35rem;
+      color: var(--global-text-color-light);
+      font-size: 0.85rem;
+    }
+    .book-notes .bn-ends b {
+      color: var(--civ);
+    }
+    .book-notes li .bn-when {
+      margin: 0 0 0.15rem;
+      color: var(--global-text-color-light);
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+    @keyframes bn-grow {
+      from {
+        clip-path: inset(0 100% 0 0);
+      }
+      to {
+        clip-path: inset(0);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .book-notes .bn-bar {
+        animation: none;
+      }
+    }
+  </style>
+
+  <h1>文明、现代化、价值投资与中国</h1>
+  <p class="bn-author">李录</p>
+
+  <section class="bn-eras" aria-label="三代文明各占多长时间">
+    <h2>三代文明，各占多久？</h2>
+    <p>采集狩猎文明或 1.0 文明，农业畜牧业文明或 2.0 文明，以及以工业革命为先导的科技文明或 3.0 文明。</p>
+    <div class="bn-bar" aria-hidden="true"><i class="civ-1" style="width: 83.40%">1.0</i><i class="civ-2" style="width: 16.25%">2.0</i><i class="civ-3" style="width: 0.36%"></i></div>
+    <div class="bn-ends" aria-hidden="true"><span>约 7 万年前</span><span><b class="civ-3">3.0</b> 今天</span></div>
+  </section>
+
+  <section id="earth">
+    <h2><span>45 亿年前起</span>人类出现之前</h2>
+    <ol>
+      <li class="bn-figure" data-figure="clock">
+        <p class="bn-when">45 亿年前 → 今天</p>
+        <h3>如果地球历史是一天</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/one-day.webp' | relative_url }}" width="1097" height="956" alt="如果地球历史是一天" loading="lazy"></div>
+      </li>
+      <li class="bn-figure" data-figure="pangaea">
+        <p class="bn-when">10 亿年前 → 今天</p>
+        <h3>10 亿年，大陆的聚与散</h3>
+        <div class="bn-stage" aria-label="10 亿年前到今天，大陆的聚与散"></div>
+        <p>越早的位置越靠推测，5 亿年以前争议很大。轮廓画的是今天的海岸线，当时还没形成的陆地没有画。</p>
+      </li>
+      <li class="bn-figure" data-figure="drift">
+        <p class="bn-when">6000 万年前 → 今天</p>
+        <h3>大陆漂移改变了气候</h3>
+        <div class="bn-stage"></div>
+        <p>陆地移到北边，两极先后有了终年积雪，地球开始在冷和暖之间来回循环。约 7 万年前非洲又变得温暖湿润，人类才走了出去。曲线越靠近今天，时间放得越大；积雪范围是示意。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="civ-1" class="civ-1">
+    <h2><span>约 7 万年前起</span>1.0 采集狩猎：人怎么走遍全球？</h2>
+    <ol>
+      <li class="bn-figure" data-figure="migration">
+        <p class="bn-when">约 6 万年前 → 1.2 万年前</p>
+        <h3>四五万年走遍全球</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/migration.webp' | relative_url }}" width="1095" height="824" alt="四五万年走遍全球" loading="lazy"></div>
+      </li>
+      <li class="bn-figure" data-figure="bering">
+        <p class="bn-when">公元前 15000 年 → 前 12000 年</p>
+        <h3>今天隔着海，古人怎么走过去？</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/bering.webp' | relative_url }}" width="1097" height="696" alt="今天隔着海，古人怎么走过去？" loading="lazy"></div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="civ-2" class="civ-2">
+    <h2><span>公元前 9600 年起</span>2.0 农业：为什么有些地方先发展起来？</h2>
+    <ol>
+      <li class="bn-figure" data-figure="latitudes">
+        <p class="bn-when">公元前 12700 年以后</p>
+        <h3>幸运纬度带</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/lucky-latitudes.webp' | relative_url }}" width="1095" height="774" alt="幸运纬度带" loading="lazy"></div>
+      </li>
+      <li class="bn-figure" data-figure="centers">
+        <p class="bn-when">公元前 9600 年起</p>
+        <h3>最幸运的两个中心</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/two-centers.webp' | relative_url }}" width="1097" height="956" alt="最幸运的两个中心" loading="lazy"></div>
+      </li>
+      <li>
+        <p class="bn-when">农业出现以后</p>
+        <p>文明的传播形式有两种，一种是先进文明的殖民，另一种是生活在落后文明地区的当地人模仿学习新的生产方式。</p>
+      </li>
+      <li class="bn-figure" data-figure="plain">
+        <p class="bn-when">农业文明时代</p>
+        <h3>两河之间的大平原</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/plain.webp' | relative_url }}" width="1119" height="956" alt="两河之间的大平原" loading="lazy"></div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="limit" class="civ-2">
+    <h2><span>农业文明的几千年里</span>撞到上限：为什么跳不出循环？</h2>
+    <ol>
+      <li>
+        <p>农作物产生于光合作用，牲畜也要消耗植物，动物产出的热量和消耗的植物能量比例是 10：1，所以最终光合作用能够产生的能量上限受制于土地面积和土地的单位产出，在这两者都有上限的情况下，自然资源也就有了上限。</p>
+      </li>
+      <li>
+        <p>2.0 农业文明时代的基本特点是，人们摄取能量的主要方式是通过光合作用机制，所以非常需要土地。土地的争夺是 2.0 农业文明时代的核心问题。</p>
+      </li>
+      <li class="bn-figure" data-figure="cycle">
+        <h3>五个挑战怎么连在一起</h3>
+        <div class="bn-stage"></div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="atlantic" class="civ-2">
+    <h2><span>16 世纪起</span>突破：上限是怎么被打破的？</h2>
+    <ol>
+      <li class="bn-figure" data-figure="atlantic">
+        <p class="bn-when">16 世纪起</p>
+        <h3>环大西洋贸易圈</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/atlantic.webp' | relative_url }}" width="1097" height="956" alt="环大西洋贸易圈" loading="lazy"></div>
+      </li>
+      <li>
+        <p>3.0 科技文明诞生的最根本原因是大西洋经济的形成，其最大的特点就是在几乎无政府的状态下发展起来的自由市场经济。</p>
+        <p>这种经济体制和以往任何文明、国家所诞生的经济体制都截然不同，因为私人资本在其中所起的核心作用，及有限政府的保障作用：保障私人财富、私人资本以及自由市场经济运行的基本规则。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="civ-3" class="civ-3">
+    <h2><span>1776 年起</span>3.0 科技：打破之后发生了什么？</h2>
+    <ol>
+      <li>
+        <p class="bn-when">1776 年</p>
+        <p>1776 年，美国建立起的是一个实行宪政的有限政府，政府的根本目的在保护财产，政府的合法性来源于民众的授权，主权在民，而政府非常小，目标、手段、授权都非常有限，完全为了维护自由市场的秩序和扩大自由市场、保护商人的利益、保护私人财产及公民个人自由而存在。</p>
+      </li>
+      <li class="bn-figure" data-figure="machine">
+        <p class="bn-when">19 世纪</p>
+        <h3>一台机器顶 4000 万人</h3>
+        <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/machine.webp' | relative_url }}" width="1095" height="684" alt="一台机器顶 4000 万人" loading="lazy"></div>
+      </li>
+      <li class="bn-figure" data-figure="institutions">
+        <p class="bn-when">农业文明时代 → 3.0 时代</p>
+        <h3>两次最伟大的制度创新</h3>
+        <div class="bn-stage"></div>
+      </li>
+      <li>
+        <p>人类就本性而言情感上追求结果平等，理性上追求机会平等。</p>
+      </li>
+      <li>
+        <p>但在 3.0 科技文明的时代，在自由市场经济的时代，人与人之间的关系很多都是陌生人之间的关系。</p>
+      </li>
+    </ol>
+  </section>
+
+  <p class="bn-source">地图数据：GPlates（Müller 2019、Merdith 2021）、Natural Earth。路线和范围均为示意。气温和海平面：Hansen 等，2013，按深海沉积物推算。</p>
+</article>
+
+<script type="module">
+  // The floating panel on the reading page loads the same file itself.
+  import setUpFigures from "{{ '/assets/book_notes/wen_ming/figures.js' | relative_url }}";
+  setUpFigures(document.querySelector('.book-notes'));
+</script>
