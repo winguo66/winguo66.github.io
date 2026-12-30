@@ -308,7 +308,21 @@
   .contact-link { padding: 0; border: 0; background: none; color: var(--global-theme-color); }
   @keyframes contact-draw { from { stroke-dashoffset: 151; } to { stroke-dashoffset: 0; } }
   @media (prefers-reduced-motion: reduce) { .contact-done circle, .contact-done path { animation: none; } }
-</style> <script src="/assets/js/contact.js" defer></script> </article> </div> </div> <script>
+</style> <script src="/assets/js/contact.js" defer></script> </article> </div> </div> <style>
+      body {
+        min-height: 100vh;
+        padding-bottom: 1.5rem;
+      }
+      .site-copyright {
+        position: sticky;
+        top: 100vh; /* keeps it at the bottom on pages shorter than the window */
+        padding-top: 3rem;
+        color: var(--global-text-color-light);
+        opacity: 0.65; /* fainter than the theme gray, in light and dark mode */
+        font-size: 0.875rem;
+        text-align: center;
+      }
+    </style> <footer class="site-copyright">© 2026 Win Guo</footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };

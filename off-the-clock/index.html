@@ -670,7 +670,21 @@
       if (event.target === dialog || event.target.closest('.rw-dialog-close')) dialog.close();
     });
   })();
-</script> </article> </div> </div> <script>
+</script> </article> </div> </div> <style>
+      body {
+        min-height: 100vh;
+        padding-bottom: 1.5rem;
+      }
+      .site-copyright {
+        position: sticky;
+        top: 100vh; /* keeps it at the bottom on pages shorter than the window */
+        padding-top: 3rem;
+        color: var(--global-text-color-light);
+        opacity: 0.65; /* fainter than the theme gray, in light and dark mode */
+        font-size: 0.875rem;
+        text-align: center;
+      }
+    </style> <footer class="site-copyright">© 2026 Win Guo</footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
