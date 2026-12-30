@@ -111,6 +111,71 @@ nav: false
       min-width: 0;
       accent-color: var(--global-theme-color);
     }
+    .book-notes .bn-engine {
+      grid-column: 1 / -1;
+    }
+    .book-notes .bn-engine .bn-stage {
+      aspect-ratio: 680 / 410;
+      background: #f3f6f7;
+    }
+    .book-notes .bn-engine text {
+      fill: #33474d;
+      font-size: 12px;
+    }
+    .book-notes .bn-engine .bn-push {
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .book-notes .bn-legend,
+    .book-notes .bn-steps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      margin-top: 0.7rem;
+      font-size: 0.85rem;
+    }
+    .book-notes .bn-legend i {
+      display: inline-block;
+      width: 0.7rem;
+      height: 0.7rem;
+      margin-right: 0.35rem;
+      border: 1px solid #878787;
+    }
+    .book-notes .bn-engine .bn-caption {
+      min-height: 3.5em;
+    }
+    .book-notes .bn-count {
+      min-width: 6.2rem;
+      font-size: 0.85rem;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+    .book-notes .bn-steps {
+      gap: 0.5rem;
+    }
+    .book-notes .bn-steps button {
+      min-height: 2.5rem;
+      padding: 0 0.9rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 999px;
+      background: none;
+      color: var(--global-text-color);
+      font: inherit;
+      cursor: pointer;
+    }
+    .book-notes .bn-steps button:focus-visible {
+      outline: 2px solid var(--global-text-color);
+      outline-offset: 2px;
+    }
+    @media (max-width: 575.98px) {
+      .book-notes .bn-engine text,
+      .book-notes .bn-engine .bn-push {
+        font-size: 21px;
+      }
+      .book-notes .bn-engine .bn-minor {
+        display: none;
+      }
+    }
     .book-notes .bn-source {
       margin: 2.5rem 0 0;
       color: var(--global-text-color-light);
@@ -310,6 +375,11 @@ nav: false
         <h3>一台机器顶 4000 万人</h3>
         <div class="bn-stage"><img src="{{ '/assets/img/book_notes/wen_ming/machine.webp' | relative_url }}" width="1095" height="684" alt="一台机器顶 4000 万人" loading="lazy"></div>
       </li>
+      <li class="bn-engine">
+        <p class="bn-when">18 世纪起</p>
+        <h3>蒸汽机是怎么动起来的</h3>
+        <div class="bn-stage"></div>
+      </li>
       <li class="bn-figure" data-figure="institutions">
         <p class="bn-when">农业文明时代 → 3.0 时代</p>
         <h3>两次最伟大的制度创新</h3>
@@ -324,7 +394,7 @@ nav: false
     </ol>
   </section>
 
-  <p class="bn-source">地图数据：GPlates（Müller 2019、Merdith 2021）、Natural Earth。路线和范围均为示意。气温和海平面：Hansen 等，2013，按深海沉积物推算。</p>
+  <p class="bn-source">地图数据：GPlates（Müller 2019、Merdith 2021）、Natural Earth。路线和范围均为示意。气温和海平面：Hansen 等，2013，按深海沉积物推算。蒸汽机动画为原理示意。</p>
 </article>
 
 <script type="module">
