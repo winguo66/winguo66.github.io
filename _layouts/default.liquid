@@ -79,6 +79,24 @@
       {% endif %}
     </div>
 
+    <!-- Copyright line (local addition): last line of the page, not fixed to the window -->
+    <style>
+      body {
+        min-height: 100vh;
+        padding-bottom: 1.5rem;
+      }
+      .site-copyright {
+        position: sticky;
+        top: 100vh; /* keeps it at the bottom on pages shorter than the window */
+        padding-top: 3rem;
+        color: var(--global-text-color-light);
+        opacity: 0.65; /* fainter than the theme gray, in light and dark mode */
+        font-size: 0.875rem;
+        text-align: center;
+      }
+    </style>
+    <footer class="site-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}</footer>
+
     <!-- JavaScripts -->
     {% include scripts.liquid %}
   </body>
